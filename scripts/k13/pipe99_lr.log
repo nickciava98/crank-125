@@ -1,0 +1,1 @@
+pipe_lr.sh: line 7: 43248 Segmentation fault: 11  ./p15check d${n}core.bin $2 $p >> $4 2>> $z/check$2.log

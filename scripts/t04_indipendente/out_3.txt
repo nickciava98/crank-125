@@ -1,0 +1,30 @@
+== controllo 3a parti+max: T=25 z=25 K=0 n=24 |W_n|=75025 (F(n+1)=75025)
+  celle=1 partizione/chiusura OK=True T|C per tutte=True
+  taglie celle: {75025: 1}
+  max ordinate/m = 0.5248  tutte valide=True
+  |O_n|=1575 |E_n|=73450
+  classi sigma su O_n: [24, 0, 0, 0, 0, 0, 0, 0, 0, 0, 3, 26, 74, 138, 178, 204, 194, 180, 147, 128, 93, 76, 51, 38, 21]
+  classi s_sigma su E_n: [2977, 3001, 3001, 3001, 3001, 3001, 3001, 3001, 3001, 3001, 2998, 2975, 2927, 2863, 2823, 2797, 2807, 2821, 2854, 2873, 2908, 2925, 2950, 2963, 2980]
+  identita T(#sigma=i + #s=i)=F(n+1) per ogni i: True
+  ritorno: validita=True, stesso multinsieme in ogni cella=True
+  ESITO: OK
+== controllo 3b indice (ordine lessicografico decrescente): T=25 z=25 K=0 n=24 |W_n|=75025 (F(n+1)=75025)
+  celle=1 partizione/chiusura OK=True T|C per tutte=True
+  taglie celle: {75025: 1}
+  max ordinate/m = 0.5248  tutte valide=True
+  |O_n|=1575 |E_n|=73450
+  classi sigma su O_n: [63, 63, 63, 63, 63, 63, 63, 63, 63, 63, 63, 63, 63, 63, 63, 63, 63, 63, 63, 63, 63, 63, 63, 63, 63]
+  classi s_sigma su E_n: [2938, 2938, 2938, 2938, 2938, 2938, 2938, 2938, 2938, 2938, 2938, 2938, 2938, 2938, 2938, 2938, 2938, 2938, 2938, 2938, 2938, 2938, 2938, 2938, 2938]
+  identita T(#sigma=i + #s=i)=F(n+1) per ogni i: True
+  ritorno: validita=True, stesso multinsieme in ogni cella=True
+  ESITO: OK
+== controllo 3c indice (ordine casuale, seed 12345): T=25 z=25 K=0 n=24 |W_n|=75025 (F(n+1)=75025)
+  celle=1 partizione/chiusura OK=True T|C per tutte=True
+  taglie celle: {75025: 1}
+  max ordinate/m = 0.5248  tutte valide=True
+  |O_n|=1575 |E_n|=73450
+  classi sigma su O_n: [63, 63, 63, 63, 63, 63, 63, 63, 63, 63, 63, 63, 63, 63, 63, 63, 63, 63, 63, 63, 63, 63, 63, 63, 63]
+  classi s_sigma su E_n: [2938, 2938, 2938, 2938, 2938, 2938, 2938, 2938, 2938, 2938, 2938, 2938, 2938, 2938, 2938, 2938, 2938, 2938, 2938, 2938, 2938, 2938, 2938, 2938, 2938]
+  identita T(#sigma=i + #s=i)=F(n+1) per ogni i: True
+  ritorno: validita=True, stesso multinsieme in ogni cella=True
+  ESITO: OK

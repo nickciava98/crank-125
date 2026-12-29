@@ -1,0 +1,5 @@
+(1) [q^S]C^2 ≢ 0 mod 25 con S ≡ 23 (mod 25), S ≤ 4100: 0
+    3120·(qC)^2 = E4 − E4(5τ) − 240·Δ5 in Z/5^6 fino a q^4100: OK
+    a(5) di Δ5 = -5; a(25k) = 25·a(k): True
+(2) [q^N] C·S·C(q^5) ≢ 0 mod 5 con N ≡ 14, 19, 24 (mod 25), N ≤ 4100 (Sturm: n = N + 6 ≤ 375): 0
+    S ≡ (qC)⊗(·/5) (mod 5) fino a 4100 : True

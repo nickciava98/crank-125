@@ -1,0 +1,8 @@
+n = [24, 49]: 200 nonzero vectors (a, b) in Z
+  projective lines in Z: 50
+   exact: [[0, 0, 1, 4]] [[4, 0, 0, 0]]
+   exact: [[0, 0, 1, 4]] [[4, 0, 1, 0]]
+   exact: [[0, 0, 1, 4]] [[4, 0, 2, 0]]
+   exact: [[0, 0, 1, 4]] [[4, 0, 3, 0]]
+   exact: [[0, 0, 1, 4]] [[4, 0, 4, 0]]
+exact solutions (bases, with repetitions): 50

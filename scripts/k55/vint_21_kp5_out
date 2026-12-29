@@ -1,0 +1,21 @@
+nb=6 pesi=None indice 625: |Aut(L)| = 1920000000 = {2: 13, 3: 1, 5: 7}, generatori 9
+classe (0, 4, 0, 1): orbita del centro 2500000, stabilizzatore di ordine 768 = {2: 8, 3: 1}
+classe (0, 4, 0, 2): orbita del centro 2500000, stabilizzatore di ordine 768 = {2: 8, 3: 1}
+classe (0, 4, 0, 3): orbita del centro 2500000, stabilizzatore di ordine 768 = {2: 8, 3: 1}
+classe (0, 4, 0, 4): orbita del centro 2500000, stabilizzatore di ordine 768 = {2: 8, 3: 1}
+classe (0, 4, 0, 0): orbita del centro 1250000, stabilizzatore di ordine 1536 = {2: 9, 3: 1}
+classe (1, 3, 0, 2): orbita del centro 3750000, stabilizzatore di ordine 512 = {2: 9}
+classe (1, 3, 0, 3): orbita del centro 3750000, stabilizzatore di ordine 512 = {2: 9}
+classe (1, 3, 0, 4): orbita del centro 3750000, stabilizzatore di ordine 512 = {2: 9}
+classe (1, 3, 0, 0): orbita del centro 1875000, stabilizzatore di ordine 1024 = {2: 10}
+classe (1, 3, 0, 1): orbita del centro 3750000, stabilizzatore di ordine 512 = {2: 9}
+classe (2, 2, 0, 3): orbita del centro 3750000, stabilizzatore di ordine 512 = {2: 9}
+classe (2, 2, 0, 4): orbita del centro 3750000, stabilizzatore di ordine 512 = {2: 9}
+classe (2, 2, 0, 0): orbita del centro 1875000, stabilizzatore di ordine 1024 = {2: 10}
+classe (2, 2, 0, 1): orbita del centro 3750000, stabilizzatore di ordine 512 = {2: 9}
+classe (2, 2, 0, 2): orbita del centro 3750000, stabilizzatore di ordine 512 = {2: 9}
+classe (3, 1, 0, 4): orbita del centro 2500000, stabilizzatore di ordine 768 = {2: 8, 3: 1}
+classe (3, 1, 0, 0): orbita del centro 1250000, stabilizzatore di ordine 1536 = {2: 9, 3: 1}
+classe (3, 1, 0, 1): orbita del centro 2500000, stabilizzatore di ordine 768 = {2: 8, 3: 1}
+classe (3, 1, 0, 2): orbita del centro 2500000, stabilizzatore di ordine 768 = {2: 8, 3: 1}
+classe (3, 1, 0, 3): orbita del centro 2500000, stabilizzatore di ordine 768 = {2: 8, 3: 1}

@@ -1,0 +1,14 @@
+  ***   Warning: new stack size = 4000000000 (3814.697 Mbytes).
+dim M5(625,chi) = 265  polinomio del campo: t^2 + 1
+rango reale: 530 (Sturm per G(625), peso 5: 625; coefficienti usati: 0..900)
+G00: 1   P00: 1
+G01: 1   P01: 1
+G10: 1   P10: 1
+G11: 1   P11: 1
+G20: 1   P20: 1
+G21: 1   P21: 1
+G30: 1   P30: 1
+G31: 1   P31: 1
+G40: 1   P40: 1
+G41: 1   P41: 1
+controllo negativo (G11 alterato a q^800): 0

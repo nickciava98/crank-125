@@ -1,0 +1,8 @@
+N=244 (n=1224): |R1| = 5239488759375, mod 25 = 0
+zeri (due primi): 240 su 48828124
+zeri con ν = k = 0 e senza π (controllo: a 14, 19, 24 devono essere 80): 240; le 16 di C125: 16
+N=244: coppie (L0, L′) con piano: 0
+
+real	1m39.529s
+user	0m56.109s
+sys	0m0.643s

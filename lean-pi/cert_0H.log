@@ -1,0 +1,39 @@
+⚠ [18262/18267] Replayed Pi.Theta
+warning: Pi/Theta.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Pi/Theta.lean:140:6: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+⚠ [18263/18267] Ran Pi.Theta:irArts
+warning: Pi/Theta.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18264/18267] Replayed Pi.Reduce
+warning: Pi/Reduce.lean:38:24: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Pi/Reduce.lean:38:24: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Pi/Reduce.lean:155:6: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+✔ [18266/18267] Built Pi.Cert0H (492s)
+Build completed successfully (18267 jobs).
+      498.99 real       215.05 user         5.45 sys
+          5785534464  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              534464  page reclaims
+                 897  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+               14069  voluntary context switches
+              337028  involuntary context switches
+         52696908900  instructions retired
+         23960297217  cycles elapsed
+           307263256  peak memory footprint

@@ -1,0 +1,5 @@
+t=7 n=23 |W|=46368 |E|=45113 ordinate=1255
+celle=96 max_ordinate/m=19/21 (0.904762) celle_con_piu_di_m=0
+classi=[6445, 6445, 6444, 6445, 6445, 6444, 6445] somma=45113
+sha256=55617ef71a754f0eb72a697ad8ddc6bd0970181c7df9b9b79f4fd652af195a4c
+anomalie=0

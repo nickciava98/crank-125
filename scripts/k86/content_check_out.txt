@@ -1,0 +1,1 @@
+n <= 30: 57258 coppie (partizione, numero di perle); discordanze (1)..(4) = [0, 0, 0, 0]; controllo negativo (eps riflesso): 248498 discordanze

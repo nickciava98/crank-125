@@ -1,0 +1,34 @@
+name = "pi"
+version = "0.1.0"
+defaultTargets = ["Pi"]
+
+[leanOptions]
+relaxedAutoImplicit = false
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.36.0"
+
+[[lean_lib]]
+name = "PiFast"
+precompileModules = true
+
+[[lean_lib]]
+name = "Pi"
+
+[[lean_exe]]
+name = "bench"
+root = "PiFast.Bench"
+
+[[lean_lib]]
+name = "GFast"
+precompileModules = true
+
+[[lean_exe]]
+name = "gbench"
+root = "GFast.Bench"
+
+[[lean_exe]]
+name = "gbench2"
+root = "GFast.Bench2"

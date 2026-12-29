@@ -1,0 +1,26 @@
+=== k39: certificato mod 5 condizionato celle di Garvan, n=74 (enum esatta) ===
+validazione C vs ctk (n=24,49): OK (cella garvan25 e vettore (c,m) identici)
+n=74: p=7089500, 25 celle Garvan uguali da 283580
+forme lineari a.c+b.m equidistribuite GLOBALMENTE mod 5: 87700
+forme lineari equidistribuite in OGNI cella (terza coordinata lineare): 0
+margine: min per-cella max-|DFT| tra i global-good = 762.29 (0 = equidist); float ~0.3
+verifica esatta in interi sui 50 global-good col margine minimo: nessuno equidist in tutte 25 celle
+
+=== n=99 (secondo target, giro 47) ===
+n=99: p=169229875, 25 celle Garvan uguali da 6769195
+forme lineari equidistribuite GLOBALMENTE mod 5: 87700
+forme lineari equidistribuite in OGNI cella: 0
+margine min per-cella max-|DFT| tra i global-good = 5630.81 (0 = equidist)
+verifica esatta in interi sui 50 piu' vicini: nessuno equidist in tutte 25 celle
+
+=== validazione coordinata m vs ctk.quotient_sizes (RN-001 giro 47, limite 2) ===
+n=24: m_pen == ctk.quotient_sizes (mod5) esatto 1575/1575
+n=49: m_pen == ctk.quotient_sizes (mod5) esatto 173525/173525
+(la coordinata m dell'abaco penum coincide esattamente con l'implementazione indipendente del toolkit)
+
+=== n=124 (terzo target, giro 47) ===
+n=124: p=2841940500, 25 celle Garvan uguali da 113677620
+forme lineari equidistribuite GLOBALMENTE mod 5: 87700
+forme lineari equidistribuite in OGNI cella: 0
+margine min per-cella max-|DFT| tra i global-good = 33316.97 (0 = equidist)
+verifica esatta in interi sui 50 piu' vicini: nessuno equidist in tutte 25 celle

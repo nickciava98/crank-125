@@ -1,0 +1,10 @@
+== controllo 1 crank: T=7 z=8 K=2 n=23 |W_n|=46368 (F(n+1)=46368)
+  celle=96 partizione/chiusura OK=True T|C per tutte=True
+  taglie celle: {441: 81, 3549: 2, 273: 13}
+  max ordinate/m = 0.9048  tutte valide=True
+  |O_n|=1255 |E_n|=45113
+  classi sigma su O_n: [179, 179, 180, 179, 179, 180, 179]
+  classi s_sigma su E_n: [6445, 6445, 6444, 6445, 6445, 6444, 6445]
+  identita T(#sigma=i + #s=i)=F(n+1) per ogni i: True
+  ritorno: validita=True, stesso multinsieme in ogni cella=True
+  ESITO: OK

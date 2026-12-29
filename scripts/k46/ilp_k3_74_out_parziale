@@ -1,0 +1,50 @@
+(c1,c2,c3) infeasible (sovraccarico)
+(c1,c2,c4) infeasible (sovraccarico)
+(c1,c2,m0) infeasible
+(c1,c2,m1) infeasible
+(c1,c2,m2) infeasible
+(c1,c2,m3) infeasible
+(c1,c2,m4) infeasible
+(c1,c2,r0) infeasible
+(c1,c2,r1) infeasible
+(c1,c2,r2) infeasible
+(c1,c2,r3) infeasible
+(c1,c2,r4) infeasible
+(c1,c2,g0) infeasible (sovraccarico)
+(c1,c2,g1) infeasible (sovraccarico)
+(c1,c2,g2) infeasible (sovraccarico)
+(c1,c2,g3) infeasible (sovraccarico)
+(c1,c2,g4) infeasible (sovraccarico)
+(c1,c3,c4) infeasible (sovraccarico)
+(c1,c3,m0) infeasible
+(c1,c3,m1) infeasible
+(c1,c3,m2) infeasible
+(c1,c3,m3) infeasible
+(c1,c3,m4) infeasible
+(c1,c3,r0) infeasible
+(c1,c3,r1) infeasible
+(c1,c3,r2) infeasible
+(c1,c3,r3) infeasible
+(c1,c3,r4) infeasible
+(c1,c3,g0) infeasible (sovraccarico)
+(c1,c3,g1) infeasible (sovraccarico)
+(c1,c3,g2) infeasible (sovraccarico)
+(c1,c3,g3) infeasible (sovraccarico)
+(c1,c3,g4) infeasible (sovraccarico)
+(c1,c4,m0) infeasible
+(c1,c4,m1) infeasible
+(c1,c4,m2) infeasible
+(c1,c4,m3) infeasible
+(c1,c4,m4) infeasible
+(c1,c4,r0) infeasible
+(c1,c4,r1) infeasible
+(c1,c4,r2) infeasible
+(c1,c4,r3) infeasible
+(c1,c4,r4) infeasible
+(c1,c4,g0) infeasible (sovraccarico)
+(c1,c4,g1) infeasible (sovraccarico)
+(c1,c4,g2) infeasible (sovraccarico)
+(c1,c4,g3) infeasible (sovraccarico)
+(c1,c4,g4) infeasible (sovraccarico)
+(c1,m0,m1) status=1
+(c1,m0,m2) status=1

@@ -1,0 +1,11 @@
+Lemma N per enumerazione, k <= 44, 5 non | k: discordanze []
+pi a torre costante: [1, 1, 2, 3, 5, 2, 6, 5, 7]
+K=0 |R1'|=37 terne (a,j,beta) equidistribuite 0/80; con beta != 0: 0
+K=1 |R1'|=679 terne (a,j,beta) equidistribuite 0/80; con beta != 0: 0
+K=2 |R1'|=4990 terne (a,j,beta) equidistribuite 80/80; con beta != 0: 64
+K=3 |R1'|=22625 terne (a,j,beta) equidistribuite 80/80; con beta != 0: 64
+K=4 |R1'|=80160 terne (a,j,beta) equidistribuite 80/80; con beta != 0: 64
+K=5 |R1'|=227447 terne (a,j,beta) equidistribuite 0/80; con beta != 0: 0
+K=6 |R1'|=580940 terne (a,j,beta) equidistribuite 0/80; con beta != 0: 0
+K=7 |R1'|=1303830 terne (a,j,beta) equidistribuite 80/80; con beta != 0: 64
+K=8 |R1'|=2738625 terne (a,j,beta) equidistribuite 80/80; con beta != 0: 64

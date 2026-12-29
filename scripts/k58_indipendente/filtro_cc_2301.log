@@ -1,0 +1,8 @@
+QB done 190.7800772190094
+half 0 done 39734
+half 1 done 79548
+distribution of #solutions: {0: 78036, 13841287201: 1260, 96889010407: 252}
+how: {'const': 78036, 'k1 d=13': 1260, 'k0': 252}
+pending (k>=2, d>7): 0
+discrepancies vs file: 0 file survivors not in level-7 list: 0
+cross-check with V21 exact counts: 36 lifts, 0 mismatches

@@ -1,0 +1,2 @@
+L(v_k) mod 5 = [3, 1, 4, 2, 0] = 3 - 2k: OK
+Teorema 3 = 2 * Proposizione 1 (mod 5) su tutte le partizioni di n <= 25: 9295 partizioni, 0 eccezioni

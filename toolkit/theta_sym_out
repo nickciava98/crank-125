@@ -1,0 +1,6 @@
+theta_0: sum=0, size identity residual=0, crank = 3i mod 5: True, det of 4x4 linear part=25
+theta_1: sum=0, size identity residual=0, crank = 3i mod 5: True, det of 4x4 linear part=25
+theta_2: sum=0, size identity residual=0, crank = 3i mod 5: True, det of 4x4 linear part=25
+theta_3: sum=0, size identity residual=0, crank = 3i mod 5: True, det of 4x4 linear part=25
+theta_4: sum=0, size identity residual=0, crank = 3i mod 5: True, det of 4x4 linear part=25
+ALL OK

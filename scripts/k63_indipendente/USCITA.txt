@@ -1,0 +1,88 @@
+VERIFICA INDIPENDENTE k63 — crank mod 125, R1'(5K+4)
+Data: 16/12/2026. Codice scritto da zero da k63_indipendente/ (nessun file di k60, k62, ramo-F, articolo, preprint letto).
+Dir: Matematica/scripts/k63_indipendente/
+
+COMANDI
+  python3 punti123.py > out123.txt          (punti 0-3, ~8 s)
+  cc -O2 -o s125 s125.c -lpthread -lm
+  ./s125 2000 3   > out_s125_2000.txt                          (punto 4, K<=2000, 1.5 s)
+  ./s125 15625 3  > out_s125_15625.txt                         (punto 4, K<=15625, vedi sotto)
+  python3 punto5_controlli.py > out_punto5.txt
+
+METODO (indipendente)
+  - 5-nuclei: enumerazione diretta di c in Z^5, Sigma c=0, con taglia (5/2)Sigma c^2 + Sigma i c_i, conteggio per classe
+    r = Sigma i^2 c_i mod 5. Controllo: #nuclei di taglia n == a5(n) = Sigma_{d|n+1} (d/5)(n+1)/d.
+    PASS per n<=204 (Python) e per n<=10004 e n<=78129 (C).
+  - Collane: DP su m in N^5 con stato (Sigma i m_i, Sigma i^2 m_i) mod 5, poi min=0 togliendo lo shift (1,1,1,1,1)
+    (sposta Sigma m di 5, Sigma i m di 10, Sigma i^2 m di 30: invariante mod 5). Controllo contro enumerazione diretta k<=30.
+  - Punto 2 usa le distribuzioni VERE delle collane (non il Lemma N) e il terminale F = Prod_j C(q^{25^j}) vero.
+  - Punto 4 usa il Lemma N (eccesso) come da enunciato, in Z[Z/5] (conteggi per classe), con __int128.
+    Zero in Z[omega] <=> le 5 classi uguali (nucleo di Z[Z/5] -> Z[omega] = multipli di 1+x+..+x^4).
+
+1. CARDINALITA' R1'(5K+4), K=0..4: [37, 679, 4990, 22625, 80160]  -> PASS
+   (controllo a mano K=0: a5(3)B(1)+a5(2)B(2)+a5(1)B(3)+a5(0)B(4) = 3*1+2*4+1*8+1*18 = 37, B(t)=Sigma_{k|t} (k^3+5k)/6)
+   Collane: #{m} = (k^3+5k)/6 per k<=30 -> PASS. Prova: #= (1/5)[x^k](1-x^5)Sigma_s Prod_i 1/(1-x w^{si});
+   s!=0 da' (1-x^5)/(1-x^5)=1 (contributo nullo per k>=1), s=0 da' C(k+4,4)-C(k-1,4) = (20k^3+100k)/24, /5 = (k^3+5k)/6.
+
+2. EQUIDISTRIBUZIONE L_{a,j} su R1'(5K+4), K<=40, tutte le 16 coppie -> PASS
+   K = 2,3,4 mod 5: 0/16 coppie non equidistribuite (equidistribuite per tutte).
+   K = 0,1 mod 5: 16/16 coppie NON equidistribuite, per ogni K<=40.
+   Esempi (a,j)=(1,1): K=0 [8,7,7,9,6]; K=1 [134,136,137,134,138]; K=40 [12413850194,12413850576,12413850576,12413849812,12413850958].
+   |R1'(204)| = 62069252116. Tabella completa in out123.txt.
+
+3. LEMMA N -> PASS (enumerazione k<=30, DP k<=204) e DIMOSTRATO.
+   Prova. Sia G_j(x) = Sigma_k (Sigma_v N_k(v) w^{jv}) x^k = (1-x^5)(1/5) Sigma_s Prod_i 1/(1-x w^{si+ji^2}), j!=0.
+   (i) Completando il quadrato, il multinsieme {si+ji^2 : i in F5} = {c + j u^2} = c + j{0,1,1,4,4}, c = -s^2(4j)^{-1}
+       (controllato per tutti s, j: PASS). Quindi, con 1-x^5 = Prod_u (1-x w^{c+ju}),
+       (1-x^5)/Prod_i(1-x w^{si+ji^2}) = (1-x w^{c+2j})(1-x w^{c+3j}) / ((1-x w^{c+j})(1-x w^{c+4j})).
+   (ii) Moltiplicando per (1-x^5) si ottiene un polinomio di grado <= 5: G_j(x) = P_j(x)/(1-x^5), deg P_j <= 5.
+       Allora [x^k]G_j = Sigma_{i<=k, i=k (5)} p_i e' 5-periodico per k>=1 (per k=1..4 vale p_k, per k+5 ancora p_k).
+   (iii) Le trasformate psi_j(k) dell'eccesso dichiarato coincidono con [x^k]G_j per k=1..4 (enumerazione): per (ii)
+       coincidono per ogni k>=1 con 5 non | k. Dunque N_k - e_{k mod 5} ha trasformata nulla per j=1..4, cioe' e'
+       costante in v; la costante e' ((k^3+5k)/6 - Sigma e)/5, intera (verificata). QED.
+   Nota: psi_j(k) e' reale e dispari: psi(1)=1, psi(4)=-1, psi(2)=-psi(3)=1+2cos(4 pi j/5).
+
+4. IDENTITA' S125: [q^K](V C) = 0 per K = 2,3,4 mod 5, 16 coppie, aritmetica esatta.
+   K<=2000: PASS, 0 fallimenti; controllo: per K=0,1 mod 5 il coefficiente e' NON nullo in 12816/12816 casi (coppia,K).
+   K<=15625: PASS, 0 fallimenti su 16 coppie (copre anche il limite di Sturm 15625 della versione proposta, K<=15623); nuclei vs a5 PASS fino a n=78129; controllo K=0,1 mod 5: non nullo in 100016/100016 casi. Tempo 1:49 su 3 thread.
+   Legame con R1': Sigma_{R1'(5K+4)} w^{L_{a,j}} = [q^{5K+4}] A_a(q) B_j(q) F(q^5) = [q^K] V(q) F(q), e
+   F = C(q) * (serie in q^25): moltiplicare per una serie in q^25 preserva l'annullamento sulle classi K mod 5. OK.
+
+5. CRITICA DELL'ARGOMENTO MODULARE
+   (a) REGGE. Q(c+v) = (5/2)|c|^2 + Sigma(i-2)c_i + (5/2)|v|^2 = |kappa(c)| + 1 (perche' Sigma c = 0 e (5/2)|v|^2 = 1).
+       Il peso w^{a Sigma i^2 c_i} e' un carattere di Lambda/5Lambda, quindi qA_a = Sigma_{mu in (v+Lambda)/5Lambda} lambda(mu) theta_{mu+5Lambda}.
+       L = 5Lambda con Q pari (Q(5l) = 125|l|^2/2, |l|^2 pari); L^# = (1/25)Lambda^*, norme di Lambda^*=A4^* in {4/5,6/5}+2Z
+       => Q(L^#) in (1/625)Z: livello 625 corretto; rango 4 => peso 2, theta_mu in M_2(Gamma(625)); v in (1/5)A4^* in L^#.
+       Gamma(625)<T> = Gamma1(625) (a meno di +-1), quindi esponenti interi => M_2(Gamma1(625)): OK.
+       Per gamma in Gamma0(625): theta_mu|gamma = chi_D(d) e(ab Q(mu)) theta_{a mu} (Schoeneberg; Ebeling "Lattices and codes" Thm 3.2/
+       Shimura-type formula). Q(mu) intero su v+Lambda => e(abQ)=1; per a = d = 1 (5): a mu in v+Lambda e lambda(a mu) = lambda(mu)*w^{8 alpha (a-1)} = lambda(mu)
+       (w.v = Sigma i^2 (i-2)/5 = 8). chi_D(d) = (5^13/d) = (d/5) = 1. Quindi qA_a e' INVARIANTE (carattere banale) su
+       G := Gamma0(625) cap Gamma1(5). Il carattere "generico" dichiarato e' ok ma in realta' e' banale.
+       Su d != 1 mod 5 il coset v+Lambda va in dv+Lambda (altra "carica"): la restrizione a d=1 (5) e' necessaria.
+   (b) REGGE CON UNA CORREZIONE. psi_j e' dispari su (Z/5)^* (verificato), quindi entrano solo i due caratteri DISPARI
+       chi, chibar (ordine 4) mod 5 — condizione necessaria perche' E_1^{1,chi} esista: OK. Ma psi_j e' reale con psi(2) != 0,
+       quindi B_j = c E^{chi} + cbar E^{chibar} con c = (1 - i psi(2))/2 != 0: B_j NON sta in M_1(Gamma0(25), chi) per un solo chi,
+       ma in M_1(Gamma0(25),chi) (+) M_1(Gamma0(25),chibar), cioe' in M_1(Gamma0(25) cap Gamma1(5)). Su G entrambi i caratteri
+       sono banali, quindi per l'argomento finale non cambia nulla; va solo scritto giusto.
+       E(tau)-E(5tau) toglie esattamente i t con 5|t (sigma_chi(5^a t') = sigma_chi(t')) e la costante: OK, livello 25.
+   (c) REGGE. Prod(1-q^{5n})^5/(1-q^n) = Sigma a5(n)q^n (verificato n<=400). Eta-quoziente: Sigma d r_d = 24, Sigma (5/d) r_d = 0,
+       peso 2, carattere (5^5/d) = (d/5), ordine 0 al cusp 0 e 1 a infinito: in M_2(Gamma0(5),(./5)) (non cuspidale). OK.
+   (d) REGGE, MA IL LIVELLO 15625 E' SOVRADIMENSIONATO.
+       - U_5 preserva M_k(Gamma0(N),eps) per 5|N, quindi M_k(Gamma_H(N)) con H = {d = 1 (5)}: OK.
+       - U_5(qA B) = q V(q) (coefficiente M' = [q^{5M'-1}]AB), g = U_5(qAB) qC = q^2 V C, peso 3+2 = 5:
+         [q^K](VC) = [q^{K+2}]g, K = 2,3,4 <=> esponente = 4,0,1 mod 5: la proiezione su {0,1,4} e' quella giusta. OK.
+       - La proiezione e' (1/5)Sigma_s w^{-rs} g(tau+s/5). Con S = (1 s/5; 0 1): S gamma S^-1 =
+         (a+cs/5, b+(d-a)s/5-cs^2/25; c, d-cs/5) e' intera se 25|c e a=d (5), e sta ancora in G (c invariato, d' = d mod 125).
+         Quindi G e' normalizzato dalle traslazioni di 1/5 e la proiezione resta in M_5(G), livello 625: NON serve 15625.
+         (Regola generale: torcere per un carattere additivo mod M porta al livello lcm(N, M^2); qui M^2 = 25 | 625.)
+       - Indici: [SL2:Gamma0(625)] = 750, [Gamma0(625):G] = 4, -I non in G => [PSL2:G] = 1500.
+         Sturm (peso 5, larghezza 1 a infinito, carattere banale; per peso dispari si applica a g^2): 5*1500/12 = 625.
+         Basta [q^n]=0 per n <= 625, cioe' K <= 623.
+       - La versione proposta (Gamma0(15625) cap Gamma1(5), indice 37500 in PSL2, limite 15625) e' aritmeticamente
+         coerente e VALIDA (sottogruppo di G), ma richiede di verificare fino a esponente 15625, cioe' K <= 15623:
+         la verifica K <= 2000 NON basterebbe per quel limite. Con il livello 625 basta K <= 623, ampiamente coperto.
+       - Se si tiene il carattere "generico" di (a): un carattere di (Z/625)^* non banale su H non sarebbe invariante sotto
+         d -> d - cs/5; qui non succede perche' tutti i caratteri sono banali su G (calcolato sopra). Va detto nel testo.
+   Riferimenti: Diamond-Shurman, A First Course in Modular Forms, Thm 4.5.2/4.8.1 (Eisenstein E_k^{psi,phi}), Prop. 5.2.2 (U_p);
+   Ono, The Web of Modularity, Thm 1.64 (eta-quozienti), Thm 2.58 (Sturm); Stein, Modular Forms: A Computational Approach,
+   Cor. 9.20 (Sturm con carattere); Shimura 1973 / Schoeneberg, Elliptic Modular Functions cap. IX (theta di classi laterali).

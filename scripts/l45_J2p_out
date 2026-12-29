@@ -1,0 +1,18 @@
+t = 7 p = 8 M2 = 112 coordinate n vettori di residui distinti: 2000 
+righe 2000 rango 283
+phi costante forzata: 1
+t = 7 p = 8 M2 = 112 coordinate D vettori di residui distinti: 2000 
+righe 2000 rango 248
+phi costante forzata: 1
+t = 11 p = 10 M2 = 220 coordinate n vettori di residui distinti: 2500 
+righe 2500 rango 424
+phi costante forzata: 1
+t = 11 p = 10 M2 = 220 coordinate D vettori di residui distinti: 2500 
+righe 2500 rango 381
+phi costante forzata: 1
+t = 7 p = 8 M2 = 112 coordinate D vettori di residui distinti: 2000 (CONTROLLO)
+righe 2000 rango 241
+phi costante forzata: 0
+t = 11 p = 10 M2 = 220 coordinate n vettori di residui distinti: 2500 (CONTROLLO)
+righe 2500 rango 415
+phi costante forzata: 0

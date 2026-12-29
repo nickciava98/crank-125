@@ -1,0 +1,21 @@
+n=24: p=1575, 25 celle uguali=True, |cella|=63, |cella| mod5=3, p mod125=75
+n=49: p=173525, 25 celle uguali=True, |cella|=6941, |cella| mod5=1, p mod125=25
+--- target 125|p(n): cardinalita' cella = p(n)/25, mod 5 ---
+n=74: p mod125=0, |cella|=283580, |cella| mod5=0  -> nessuna ostruzione
+n=99: p mod125=0, |cella|=6769195, |cella| mod5=0  -> nessuna ostruzione
+n=124: p mod125=0, |cella|=113677620, |cella| mod5=0  -> nessuna ostruzione
+n=174: p mod125=0, |cella|=15885002990, |cella| mod5=0  -> nessuna ostruzione
+n=199: p mod125=0, |cella|=145842897285, |cella| mod5=0  -> nessuna ostruzione
+n=224: p mod125=0, |cella|=1178181997670, |cella| mod5=0  -> nessuna ostruzione
+n=249: p mod125=0, |cella|=8545476792825, |cella| mod5=0  -> nessuna ostruzione
+n=324: p mod125=0, |cella|=1960225745409515, |cella| mod5=0  -> nessuna ostruzione
+n=349: p mod125=0, |cella|=10463156294045765, |cella| mod5=0  -> nessuna ostruzione
+n=374: p mod125=0, |cella|=52780423989098940, |cella| mod5=0  -> nessuna ostruzione
+--- controprova: 25|p ma 125 non|p => |cella| non multipla di 5 ---
+n=24: p mod25=0, p mod125=75, (p/25) mod5=3
+n=49: p mod25=0, p mod125=25, (p/25) mod5=1
+n=74: p mod25=0, p mod125=0, (p/25) mod5=0
+n=99: p mod25=0, p mod125=0, (p/25) mod5=0
+n=124: p mod25=0, p mod125=0, (p/25) mod5=0
+n=149: p mod25=0, p mod125=75, (p/25) mod5=3
+n=174: p mod25=0, p mod125=0, (p/25) mod5=0

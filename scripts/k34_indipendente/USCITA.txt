@@ -1,0 +1,30 @@
+VERIFICA INDIPENDENTE V15 (giro 43, 14/12/2026) - codice scritto da zero in scripts/k34_indipendente/
+
+METODO
+- Leggi di K_F: programmazione dinamica esatta (leggi.py, kf_dp). Per ogni ω si scompone λ = 1^ω ∪ α ∪ β,
+  α = parti in [2, ω], β = parti > ω (cosi g = #β); due DP su (taglia, #parti mod 5, parte massima mod 5).
+- Legge di K_rw: biiezione GKS (leggi.py, krw_gks): 5-nuclei enumerati dai vettori di carica dell'abaco
+  (|c_j| ≤ 9), r-vettore dalle celle del nucleo, 5-uple di partizioni contate per (s, Σ i·m_i mod 5).
+- Validazioni: forza bruta Python con le definizioni letterali (abaco con B = 5⌈ℓ/5⌉): K_F n = 0..60 e
+  K_rw n = 0..55, 0 divergenze contro DP/GKS. Enumerazione esaustiva in C (enum.c, 4 thread, abaco
+  incrementale) a n = 1,2,5,13,30,47,60 (uguale a DP e GKS) e a n = 124: legge di K_F identica alla DP,
+  legge di K_rw identica a GKS, cella per cella.
+- Subset-sum: bitset esatto su intero Python (punto 2); meet-in-the-middle esaustivo su ≤ 4 celle distinte
+  (punto 3); testimoni espliciti ricostruiti e ricontrollati per somma (punto 5).
+
+1. CONFERMATO. n = 124: 650 celle non vuote, somma 2 841 940 500 = p(124); cella massima (0,1,1,1,0)
+   con 14 859 669 (DP = enumerazione C).
+2. CONFERMATO. t = 22 735 524, t − |c| = 7 875 855; subset-sum esatto (bitset) sulle 649 altre celle:
+   NON raggiungibile. (Controllo incrociato: anche la ricerca esaustiva su ≤ 4 celle dà non raggiungibile;
+   cella minima 1 798 808.)
+3. CONFERMATO. n = 224: 650 celle, somma 29 454 549 941 750; |c| = 130 277 865 280; t = 235 636 399 534;
+   t − |c| = 105 358 534 254; m = min delle altre celle = 26 187 677 831, quindi al più ⌊…/m⌋ = 4 celle;
+   ricerca esaustiva su 1–4 celle distinte fra le 649: nessuna somma uguale.
+4. CONFERMATO. n = 124: legge di K_rw con 3125 celle non vuote, somma p(124); cella massima
+   (s,r,w) = (4; 1,1,1,1,0; 0) con 26 998 573 > t = 22 735 524 (25 celle su 3125 superano t). GKS = enumerazione C.
+5. CONFERMATO. t = p(124)/5 = 568 388 100: per tutte le 650 celle c si trova un insieme esplicito di altre
+   celle con somma t − |c| (testimone verificato), quindi nessun certificato. Rank (λ₁ − ℓ) e crank
+   (λ₁ se ω = 0, altrimenti g − ω) mod 5 sono funzioni di K_F per definizione.
+
+File: leggi.py, valida_piccoli.py (+ .log), enum.c, certificati.py, f_124_dp.txt, f_124_enum.txt,
+f_224_dp.txt, r_124_gks.txt, r_124_enum.txt.

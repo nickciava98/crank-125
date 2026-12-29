@@ -1,0 +1,4 @@
+name = "k6bench"
+[[lean_exe]]
+name = "bench"
+root = "Bench"

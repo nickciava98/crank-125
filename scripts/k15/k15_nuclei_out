@@ -1,0 +1,4 @@
+5-cores with |kappa| <= 124 : 5594
+|kappa| = sum i c_i mod 5 for all: True
+core counts agree with the product formula up to 60 : True
+distinct C_alpha mod y^25 over 625 alpha: 325

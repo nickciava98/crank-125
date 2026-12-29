@@ -1,0 +1,3 @@
+partizioni fino a n=30: 28629; discordanze (indipendenza, convenzione dell'articolo, taglia, iniettività): 0; conteggio nucleo×quoziente contro p(n): 0 discordanze
+controllo negativo: fili rovesciati cambiano il quoziente su 25924 partizioni
+OK

@@ -1,0 +1,8 @@
+nuclei vs gf fino a 210 discordanze: []
+primi conteggi: [1, 1, 2, 3, 5, 2, 6, 5, 7, 5, 12, 6, 12, 6, 10]
+partizioni controllate: 4508 formula violata: 0 nuclei con 5-uncino: 0
+cariche senza nucleo (size<=22): 0
+collane (k^3+5k)/6, k<=60, 5∤k, discordanze: []
+collane esplicite vs DP (k<=30): discordanze []
+distribuzione Q(m) collane k=1..9: [(1, [1, 0, 0, 0, 0]), (2, [1, 0, 1, 1, 0]), (3, [1, 2, 1, 1, 2]), (4, [2, 3, 3, 3, 3]), (6, [9, 8, 8, 8, 8]), (7, [13, 12, 13, 13, 12]), (8, [18, 19, 18, 18, 19]), (9, [25, 26, 26, 26, 26])]
+collane: dist Q(m) - e_{k mod 5} costante per ogni k<=204, 5∤k: True

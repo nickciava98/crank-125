@@ -1,0 +1,2 @@
+multisets=118755 groups=126 cores=60 P=268434401,268433551
+n=24 tested_pairs=1942250000 modP_candidates=480000 exact_equidistributed_mod25=480000 of_which_a_not_0_mod5=0

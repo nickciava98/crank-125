@@ -1,0 +1,9 @@
+(1) |Aut(L0)| = 240; |G_s| per s = 0..4: [12, 8, 8, 12, 10]
+(2) S = 14: |X'_S| = 45720, classi 159, formula diversa dal conteggio: 0, classi con numero multiplo di 5: 0
+    taglie delle G-orbite dei nuclei con residuo <= 3: [(1, 7), (2, 16), (4, 19), (6, 19), (8, 4), (12, 2)]
+(1) |Aut(L0)| = 240; |G_s| per s = 0..4: [12, 8, 8, 12, 10]
+(2) S = 19: |X'_S| = 443130, classi 535, formula diversa dal conteggio: 0, classi con numero multiplo di 5: 0
+    taglie delle G-orbite dei nuclei con residuo <= 3: [(1, 7), (2, 16), (4, 19), (6, 19), (8, 4), (12, 2)]
+(1) |Aut(L0)| = 240; |G_s| per s = 0..4: [12, 8, 8, 12, 10]
+(2) S = 24: |X'_S| = 3024330, classi 1565, formula diversa dal conteggio: 0, classi con numero multiplo di 5: 0
+    taglie delle G-orbite dei nuclei con residuo <= 3: [(1, 7), (2, 16), (4, 19), (6, 19), (8, 4), (12, 2)]

@@ -1,0 +1,17 @@
+multinsieme (0, 1, 1, 2, 3) equidistribuito a tutti gli n = 24, 49, ..., 1024 ; disposizioni 60
+multinsieme (0, 1, 1, 3, 4) equidistribuito a tutti gli n = 24, 49, ..., 1024 ; disposizioni 60
+multinsieme (0, 1, 2, 2, 3) equidistribuito a tutti gli n = 24, 49, ..., 1024 ; disposizioni 60
+multinsieme (0, 1, 2, 2, 4) equidistribuito a tutti gli n = 24, 49, ..., 1024 ; disposizioni 60
+multinsieme (0, 1, 2, 4, 4) equidistribuito a tutti gli n = 24, 49, ..., 1024 ; disposizioni 60
+multinsieme (0, 1, 3, 3, 4) equidistribuito a tutti gli n = 24, 49, ..., 1024 ; disposizioni 60
+multinsieme (0, 2, 3, 3, 4) equidistribuito a tutti gli n = 24, 49, ..., 1024 ; disposizioni 60
+multinsieme (0, 2, 3, 4, 4) equidistribuito a tutti gli n = 24, 49, ..., 1024 ; disposizioni 60
+multinsieme (1, 1, 2, 2, 4) equidistribuito a tutti gli n = 24, 49, ..., 1024 ; disposizioni 30
+multinsieme (1, 1, 2, 3, 3) equidistribuito a tutti gli n = 24, 49, ..., 1024 ; disposizioni 30
+multinsieme (1, 1, 2, 4, 4) equidistribuito a tutti gli n = 24, 49, ..., 1024 ; disposizioni 30
+multinsieme (1, 1, 3, 4, 4) equidistribuito a tutti gli n = 24, 49, ..., 1024 ; disposizioni 30
+multinsieme (1, 2, 2, 3, 3) equidistribuito a tutti gli n = 24, 49, ..., 1024 ; disposizioni 30
+multinsieme (1, 3, 3, 4, 4) equidistribuito a tutti gli n = 24, 49, ..., 1024 ; disposizioni 30
+multinsieme (2, 2, 3, 3, 4) equidistribuito a tutti gli n = 24, 49, ..., 1024 ; disposizioni 30
+multinsieme (2, 2, 3, 4, 4) equidistribuito a tutti gli n = 24, 49, ..., 1024 ; disposizioni 30
+multinsiemi buoni: 16 forme (disposizioni) in tutto: 720

@@ -1,0 +1,21 @@
+t=5 mod 25 n=24 p(n) mod 25 = 0: fibres not divisible: 0 of 5; first []
+t=5 mod 25 n=49 p(n) mod 25 = 0: fibres not divisible: 0 of 10; first []
+t=5 mod 25 n=74 p(n) mod 25 = 0: fibres not divisible: 0 of 15; first []
+t=5 mod 25 n=99 p(n) mod 25 = 0: fibres not divisible: 0 of 20; first []
+t=5 mod 125 n=74 p(n) mod 125 = 0: fibres not divisible: 13 of 15; first [(0, 50), (1, 25), (2, 75), (3, 75), (4, 25), (5, 25)]
+t=5 mod 125 n=99 p(n) mod 125 = 0: fibres not divisible: 15 of 20; first [(0, 75), (2, 75), (3, 75), (4, 75), (5, 50), (6, 75)]
+t=5 mod 125 n=124 p(n) mod 125 = 0: fibres not divisible: 17 of 25; first [(2, 75), (3, 25), (4, 25), (5, 75), (7, 25), (8, 75)]
+t=5 mod 125 n=224 p(n) mod 125 = 0: fibres not divisible: 33 of 45; first [(0, 50), (1, 25), (2, 75), (3, 25), (4, 25), (6, 50)]
+t=5 mod 125 n=249 p(n) mod 125 = 0: fibres not divisible: 33 of 50; first [(1, 75), (2, 75), (3, 75), (4, 25), (5, 50), (6, 75)]
+t=5 mod 125 n=349 p(n) mod 125 = 0: fibres not divisible: 46 of 70; first [(0, 25), (1, 100), (2, 50), (3, 75), (4, 50), (5, 50)]
+t=5 mod 125 n=374 p(n) mod 125 = 0: fibres not divisible: 49 of 75; first [(1, 25), (2, 75), (4, 25), (5, 25), (6, 50), (7, 100)]
+t=5 mod 625 n=599 p(n) mod 625 = 0: fibres not divisible: 111 of 120; first [(0, 250), (1, 525), (2, 375), (3, 425), (4, 500), (5, 175)]
+t=5 mod 625 n=1224 p(n) mod 625 = 0: fibres not divisible: 216 of 245; first [(0, 450), (1, 275), (2, 75), (3, 100), (4, 525), (5, 175)]
+t=7 mod 49 n=47 p(n) mod 49 = 0: fibres not divisible: 0 of 7; first []
+t=7 mod 49 n=96 p(n) mod 49 = 0: fibres not divisible: 0 of 14; first []
+t=7 mod 49 n=145 p(n) mod 49 = 0: fibres not divisible: 0 of 21; first []
+t=11 mod 121 n=116 p(n) mod 121 = 0: fibres not divisible: 0 of 11; first []
+t=11 mod 121 n=237 p(n) mod 121 = 0: fibres not divisible: 0 of 22; first []
+t=7 mod 343 n=2301 p(n) mod 343 = 0: fibres not divisible by 343: 92 of 329; first [(3, 245), (5, 147), (7, 245), (10, 147)]; not divisible by 49: 0
+t=11 mod 1331 n=721 p(n) mod 1331 = 0: fibres not divisible by 1331: 61 of 66; first [(0, 363), (1, 121), (2, 363), (3, 484)]; not divisible by 121: 0
+t=5 mod 3125 n=2474 p(n) mod 3125 = 0: fibres not divisible by 3125: 482 of 495; first [(0, 2100), (1, 2875), (2, 1125), (3, 650)]; not divisible by 25: 0

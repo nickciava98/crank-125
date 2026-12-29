@@ -1,0 +1,91 @@
+VERIFICA INDIPENDENTE DI V8 (k16_DEFINIZIONI.md) — 12/12/2026
+Letto solo k16_DEFINIZIONI.md. Codice scritto da zero in questa cartella. 1 core alla volta, picco di memoria 4,9 GB.
+
+ESITO
+(a) CONFERMATA. Gli a != 0 in F_5^15 con s_a equidistribuita mod 5 su P_99 sono esattamente 700 vettori, cioè
+    175 rette. Fra queste c'è la retta del crank (1,0,...,0). Ogni vettore è confermato con un conteggio intero
+    esatto: 33 845 975 partizioni in ciascuna classe, cioè p(99)/5.
+(b) CONFERMATA. Nessun a in (Z/25)^15 dà s_a equidistribuita mod 25 su P_99. Ne segue che nessun a la dà mod 125,
+    perché l'equidistribuzione mod 125 implica quella mod 25 di a mod 25.
+    Ogni non-annullamento è rigoroso: un valore != 0 in F_p implica un valore != 0 in Z[zeta]. I pochi zeri mod p
+    sono stati eliminati con un secondo primo e con un conteggio esatto.
+
+FILE
+  ref.py       riferimento Python con le definizioni dirette. Il 5-nucleo si calcola togliendo uncini di bordo di
+               lunghezza 5 sul diagramma.
+  enum.c       enumeratore C (ZS1), compilato con clang -O3. Calcola le 15 statistiche (5-nucleo con l'abaco) e ha
+               le modalità span, check, dist, fft5, fft25, fft25h.
+  test_fft.py, test_vals.py, test_h.py, valid_h.py    controlli del codice.
+  pipeline.py, confirm5.py, confirm25.py              calcolo. Le uscite sono in span99.txt, fft5_p*.txt,
+                                                      confirm5.txt, run99.txt, confirm25.txt, valid24.txt.
+
+1. CONTROLLI DEL CODICE C
+ - S(λ) da C identico, riga per riga, al riferimento Python per ogni n = 1..30 (5604 partizioni a n=30).
+   Il riferimento calcola il 5-nucleo togliendo uncini; il C lo ricava dalle cariche dell'abaco.
+ - Trasformata mod p (fft5, fft25): ogni valore del C coincide con una valutazione diretta in Python a n=20 e n=24,
+   su sottoinsiemi di 5 coordinate (3125 valori per prova, 0 discrepanze). Gli zeri del C coincidono con la forza
+   bruta sui conteggi a n=24.
+ - fft25h, la trasformata ristretta usata per (b): valori identici alla valutazione diretta a n=24 e n=29
+   (4 prove × 3125 valori, 0 discrepanze).
+ - p(99) = 169 229 875 partizioni enumerate (valore di F(0) nella trasformata = 169229875).
+
+2. STRUTTURA LINEARE MOD 5 (calcolata, non presa dal suggerimento)
+ - Lo span affine di {S(λ) mod 5 : λ ⊢ 99} è calcolato esattamente su TUTTE le partizioni ed ha dimensione d = 13.
+   Pivot: coordinate 1..12 e 15 (cioè crank, ℓ, λ1, durfee, ω, distinti, BG, dispari, nlam, sumsq, c0, c1, ℓ(κ)).
+ - Esattamente 2 relazioni indipendenti, verificate con il conteggio sulle 169 M partizioni (bad = 0):
+     nlam + 2·sumsq +   c0 + 3·c1 + c2 ≡ 2 (mod 5)
+     3·nlam + sumsq + 2·c0 + 2·c1 + c3 ≡ 2 (mod 5)
+   Mod 25 non valgono: la prima prende 5 valori, ≡ 2 mod 5, quasi uniformi.
+ - Quindi l'insieme degli a buoni mod 5 è unione di classi a + R, con |R| = 25. Basta cercare nello spazio
+   quoziente F_5^13 (a supportato sui pivot).
+
+3. (a) — METODO E NUMERI
+ - Istogramma H(x) delle classi x ∈ F_5^13 (4,9 GB in uint32), poi trasformata di Fourier 5-adica a 13 dimensioni
+   in F_p con ζ5 = g^((p-1)/5). F(b) = Σ H(x) ζ^{b·x}. s_a è equidistribuita ⇔ F(a) = 0 in Z[ζ5]: i coniugati
+   di Galois danno gli altri multipli.
+ - p1 = 4294966651 dà 29 zeri, p2 = 4294966001 ne dà 28. Ogni run dura circa 75 s (enumerazione 35 s più
+   trasformata).
+ - Conteggio esatto mod 5 dei 29 candidati: 28 hanno le classi tutte uguali a 33 845 975. L'unico zero solo mod p1,
+   a = (3,4,1,3,2,2,0,4,4,1,3,0,0,0,1), è falso: classi 33864945/33839844/33858143/33825557/33841386.
+ - Controllo a campione della struttura a classi: 9 vettori a+v con v ∈ R, verificati con conteggio esatto, sono
+   tutti equidistribuiti.
+ - 28 vettori = 7 rette nel quoziente. 28 × 25 = 700 vettori in F_5^15, cioè 700/4 = 175 rette. Rappresentanti
+   delle 7 rette del quoziente:
+     crank;   ℓ − λ1;   Q := nlam + 2·sumsq;   BG + c·Q per c = 1,2,3,4.
+
+4. (b) — METODO E NUMERI
+ - Se a ∈ (Z/25)^15 è equidistribuita mod 25, ā = a mod 5 deve stare fra i 700 vettori. A meno di unità di Z/25,
+   a = r̃ + 5u, con r̃ sollevamento in {0..4} di uno dei 175 rappresentanti di retta (rep. del quoziente + v, v ∈ R)
+   e u ∈ F_5^15.
+ - Riduzione usata, dimostrata e poi verificata numericamente. Sia H_i = {λ : ā·S ≡ i mod 5}. s_a è
+   equidistribuita mod 25 se e solo se, per ogni i, la cifra ((a·S − i) mod 25)/5 è uniforme su H_i. Questo
+   equivale a E_i(u) = Σ_{λ∈H_i} ζ5^{t_i(λ) + u·S(λ)} = 0 per ogni i, con t_i = ((r̃·S − i) mod 25)/5.
+   Su H_i la coordinata pivot k* (con coefficiente proiettato ≠ 0) è funzione delle altre 12. Quindi E_i(u) è,
+   a meno di una radice dell'unità, una trasformata Ê_i(w) su F_5^12, con w = w(u) lineare e suriettiva.
+   CONDIZIONE NECESSARIA: Ê_0(w) = 0.
+ - Calcolo: per ciascuna delle 175 rette, istogramma pesato su H_0 (5^12 celle, 1 GB, 5 rette per passata) e
+   trasformata mod p1. 35 passate, 57 min in totale.
+   Risultato: 164 rette senza nessuno zero, quindi nessun a su quelle rette (rigoroso). 11 rette hanno 1 zero
+   ciascuna mod p1 (righe 10, 20, 50, 75, 80, 96, 99, 109, 140, 143, 145), in linea con l'atteso per caso:
+   175 × 5^12/p ≈ 10.
+ - Gli 11 candidati (confirm25.txt, 12 min): nessuno è zero mod p2. Per ogni w candidato (anche i 2 zeri solo mod p2
+   della riga 80) il conteggio esatto mod 25 di un a = r̃ + 5u con w(u) = w dà classi diseguali (min circa 6,76 M,
+   max circa 6,77 M; p(99)/25 = 6 769 195). Siccome tutti gli u con lo stesso w hanno lo stesso stato, ogni
+   candidato è escluso.
+ - Conclusione: nessun a in (Z/25)^15 è equidistribuito mod 25 su P_99.
+ - Verifica della riduzione (valid24.txt e valid_h.py, n = 24, dove gli zeri sono migliaia):
+     · per 3 coppie (retta, classe), 300 zeri campionati di Ê_i sono TUTTI uniformi al conteggio esatto e 300
+       non-zeri campionati sono TUTTI non uniformi;
+     · su 5 rette di n=24, l'intersezione dei 5 Ê_i (×5) coincide con gli zeri della trasformata diretta completa
+       su F_5^13 (fft25, validata a parte). Lì è 0 = 0 per tutte e 5: controllo debole, ma coerente.
+
+TEMPI (1 core)
+  span 99: 33 s · check di una relazione: 13 s · dist: 13 s · fft5 (5^13): 75-83 s
+  (a) completa: circa 10 min · (b) passata principale: 57 min · conferma degli 11 candidati: 12 min
+  validazioni a n ≤ 30: circa 15 min
+
+LIMITI
+  La riduzione al quoziente e quella all'iperpiano H_0 sono argomenti algebrici scritti sopra, controllati
+  numericamente a n=24 ma non dimostrati formalmente in un documento a parte.
+  Primi usati: 4294966651 e 4294966001, entrambi ≡ 1 mod 25; radice primitiva 3.
+  Nessun file binario grande lasciato. Gli array da 1-4,9 GB erano solo in memoria; l'eseguibile enum pesa 34 KB.

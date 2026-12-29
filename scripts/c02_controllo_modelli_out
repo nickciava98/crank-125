@@ -1,0 +1,13 @@
+(a) n 9 parole con P o Q fuori forma 0
+(a) n 14 parole con P o Q fuori forma 0
+(a) n 19 parole con P o Q fuori forma 0
+(a) n 24 parole con P o Q fuori forma 0
+(a) n 29 parole con P o Q fuori forma 0
+(b) n 9 celle con ordinate per classe {'C0': 1, 'U': 5} contesti fuori lista 0 discordanze modello/reale 0
+(b) n 14 celle con ordinate per classe {'C0': 6, 'C1': 5, 'D': 7, 'U': 12} contesti fuori lista 0 discordanze modello/reale 0
+(b) n 19 celle con ordinate per classe {'C0': 16, 'C1': 29, 'D': 102, 'U': 14} contesti fuori lista 0 discordanze modello/reale 0
+(b) n 24 celle con ordinate per classe {'C0': 25, 'C1': 66, 'D': 579, 'U': 14} contesti fuori lista 0 discordanze modello/reale 0
+(b) n 29 celle con ordinate per classe {'C0': 32, 'C1': 111, 'D': 2180, 'U': 14} contesti fuori lista 0 discordanze modello/reale 0
+(b) n 34 celle con ordinate per classe {'C0': 39, 'C1': 166, 'D': 6718, 'U': 14} contesti fuori lista 0 discordanze modello/reale 0
+(b) n 39 celle con ordinate per classe {'C0': 46, 'C1': 234, 'D': 18462, 'U': 14} contesti fuori lista 0 discordanze modello/reale 0
+(b) n 44 celle con ordinate per classe {'C0': 53, 'C1': 314, 'D': 46872, 'U': 14} contesti fuori lista 0 discordanze modello/reale 0

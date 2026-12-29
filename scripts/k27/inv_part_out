@@ -1,0 +1,9 @@
+n = 124: p(n) = 2841940500 (0 mod 125); mult5 fibres 126, not mult. of 125 47 e.g. [((0, 0, 0, 0, 1), 75), ((0, 0, 0, 0, 2), 100), ((0, 0, 0, 0, 3), 75)]; S25 fibres 25, not mult. of 125 17 e.g. [(2, 75), (3, 25), (4, 25)]
+n = 99: p(n) = 169229875 (0 mod 125); mult5 fibres 125, not mult. of 125 48 e.g. [((0, 0, 0, 0, 0), 75), ((0, 0, 0, 0, 1), 25), ((0, 0, 0, 0, 2), 75)]; S25 fibres 20, not mult. of 125 15 e.g. [(0, 75), (2, 75), (3, 75)]
+n = 249: p(n) = 213636919820625 (0 mod 125); mult5 fibres 126, not mult. of 125 0 e.g. []; S25 fibres 25, not mult. of 125 17 e.g. [(1, 75), (4, 100), (6, 75)]
+n = 224: p(n) = 29454549941750 (0 mod 125); mult5 fibres 126, not mult. of 125 48 e.g. [((0, 0, 0, 0, 0), 75), ((0, 0, 0, 0, 1), 25), ((0, 0, 0, 0, 2), 75)]; S25 fibres 25, not mult. of 125 21 e.g. [(0, 75), (1, 25), (3, 50)]
+n = 374: p(n) = 1319510599727473500 (0 mod 125); mult5 fibres 126, not mult. of 125 47 e.g. [((0, 0, 0, 0, 1), 25), ((0, 0, 0, 0, 2), 75), ((0, 0, 0, 0, 3), 25)]; S25 fibres 25, not mult. of 125 18 e.g. [(1, 75), (3, 75), (4, 100)]
+n = 349: p(n) = 261578907351144125 (0 mod 125); mult5 fibres 126, not mult. of 125 48 e.g. [((0, 0, 0, 0, 0), 25), ((0, 0, 0, 0, 1), 50), ((0, 0, 0, 0, 2), 25)]; S25 fibres 25, not mult. of 125 20 e.g. [(0, 25), (1, 75), (2, 100)]
+brute force n = 24: agrees (1575 partitions)
+brute force n = 30: agrees (5604 partitions)
+brute force n = 36: agrees (17977 partitions)

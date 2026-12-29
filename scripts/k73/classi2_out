@@ -1,0 +1,10 @@
+m=5 L=25 N=3000: classi senza testimone (m|c su tutta la classe fino a N): 5 [4, 9, 14, 19, 24]; testimone max 50; 32 ms
+m=25 L=125 N=5000: classi senza testimone (m|c su tutta la classe fino a N): 5 [24, 49, 74, 99, 124]; testimone max 369; 12 ms
+m=125 L=625 N=20000: classi senza testimone (m|c su tutta la classe fino a N): 5 [124, 249, 374, 499, 624]; testimone max 1234; 42 ms
+m=7 L=392 N=20000: classi senza testimone (m|c su tutta la classe fino a N): 7 [47, 103, 159, 215, 271, 327, 383]; testimone max 1148; 52 ms
+m=11 L=1210 N=20000: classi senza testimone (m|c su tutta la classe fino a N): 11 [39, 149, 259, 369, 479, 589, 699, 809, 919, 1029, 1139]; testimone max 3629; 65 ms
+m=49 L=392 N=20000: classi senza testimone (m|c su tutta la classe fino a N): 0 []; testimone max 788; 8 ms
+m=121 L=13310 N=140000: classi senza testimone (m|c su tutta la classe fino a N): 0 []; testimone max 39309; 1216 ms
+m=625 L=15625 N=200000: classi senza testimone (m|c su tutta la classe fino a N): 0 []; testimone max 45624; 1559 ms
+m=343 L=19208 N=200000: classi senza testimone (m|c su tutta la classe fino a N): 0 []; testimone max 38364; 2082 ms
+m=1331 L=146410 N=1500000: classi senza testimone (m|c su tutta la classe fino a N): 0 []; testimone max 285819; 56433 ms

@@ -1,0 +1,4 @@
+old124.bin: 1000000 codici; new124.bin: 1000000 codici
+discordanze: 0 su 1000000; per (g1, g2, T) diversi: {}
+classi A: [7760, 7810, 7816] ... 125 classi
+classi B: [7760, 7810, 7816] ... 125 classi

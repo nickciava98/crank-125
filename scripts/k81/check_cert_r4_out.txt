@@ -1,0 +1,3 @@
+cert_r4H.json r 4 H relazioni 0 non valide 0 orbite discordi 0 -> PASS
+cert_r4G.json r 4 G relazioni 88 non valide 0 orbite discordi 0 -> PASS
+TUTTI PASS

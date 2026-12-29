@@ -1,0 +1,25 @@
+V21 - verifica indipendente (codice scritto da zero: nuclei.c, verifica.py, test_piccoli.py, principale.py; log in principale.log, conteggi in risultati_2301.json)
+Controllo preliminare: pipeline (nuclei in C per cariche + lato quoziente per f.g. mod 7 primi + CRT) confrontata con l'enumerazione diretta delle partizioni per n=30,33 (t=7) e n=24,26 (t=5), 29 statistiche (incluse 9 righe dei file): N_w, L_v, Q_v identici; verificati anche |kappa| = (t/2)Sum c^2 + Sum r c_r, |lambda| = |kappa| + t Sum m, e che il nucleo da abaco non ha uncini divisibili per t.
+p(2301) = 17022871133751761754598643267756804218108498650480; mod 343 = 0, mod 2401 = 1372; 24n = 1 mod 2401. In tutti i 36 casi Sum_w N_w = p(2301) esatto.
+Nuclei: 556.784.447 7-nuclei di taglia <= 2301, di cui 79.863.182 con taglia = 2301 mod 7 (quelli che servono: sono questi i ~8e7).
+
+(1) Lemma CC: CONFERMATO. Su X_v: s = s0 + 7s' (mod 49), s0 mod 49 = v + 7e, quindi s mod 49 = v + 7((e+s') mod 7): corretto. #{X_v: e+s'=u} = N_{v+7u}; con equidistribuzione N_w = p(n)/49 = 0 mod 7 perche' 7^3 | p(n). Sum_{X_v}((e+s') mod 7)^k = Sum_u u^k N_{v+7u} e' un'identita' tra interi, quindi = 0 mod 7. Nota: la prova usa solo 7 | N_w per ogni w (ipotesi piu' debole dell'equidistribuzione). Nessuna obiezione. Identita' L_v,Q_v-da-definizione = L_v,Q_v-da-conteggi controllata anche numericamente sui casi piccoli.
+(2) Campioni esclusi: CONFERMATO. 30/30 righe: L_v = 0 per ogni v e Q_v identici a quelli del file; ogni riga ha almeno un Q_v != 0.
+(3) Conteggi esatti: CONFERMATO. 36/36 righe (30 escluse + 6 superstiti): i 49 N_w non sono tutti uguali (max-min da ~6.1e18 a ~1.7e28). Righe escluse: N_w mod 7 non tutti 0 e L,Q ricavati dai conteggi = file.
+    Osservazione: anche i 6 lift "superstiti" scritti nel file hanno N_w mod 7 non tutti 0; L=0, Q_v costante in v: Q=0 (righe 1 e 3), Q=5,2,2,4 (righe 2,4,5,6). Quindi 4 dei 6 lift elencati non superano CC: "superstite" va letto come coppia (a0,b0) che ha qualche lift che passa CC, non come proprieta' del lift riportato. Le righe 1 e 3 sono non equidistribuite pur con L=Q=0 (CC e' solo condizione necessaria).
+(4) Caso noto t=5, n=124: CONFERMATO. p(124)=2841940500 = 0 mod 125. Le 4 statistiche date: N_w = 113677620 per tutti i 25 w, L=Q=0. 4 sollevamenti casuali (seed 2026) delle stesse (a0,b0): tutti con Q != 0 (es. [2,0,3,1,4]), L=0, N_w non uniformi e non tutti = 0 mod 5 (es. N_0=113709569, N_1=113627621). Coerente.
+(5) Riduzione per simmetria: REGGE, con precisazioni.
+    - Basta l'argomento elementare: N_w(k s) = N_{k^-1 w}(s), permutazione dei conteggi; l'equidistribuzione e' invariante (Galois non serve).
+    - k = 1+7h manda anche b0+7beta in b0+7(beta + h b0): l'enunciato cita solo a; la riduzione vale perche' beta corre su tutto (Z/7)^7. Scelta h = -alpha_i0/a0_i0 mod 7 richiede a0_i0 != 0 mod 7; se a0 = 0 serve un indice di b0 non nullo.
+    - k in {1..6}: k(a0+7alpha) = (k a0 mod 7) + 7(k alpha + floor(k a0/7)) e' una biiezione fra tutti i lift di (a0,b0) e tutti i lift di (k a0 mod 7, k b0 mod 7); b0 va riordinato portando con se' le beta (lecito: fili del quoziente intercambiabili). a_0 = 0 resta 0. Le due riduzioni sono compatibili.
+Tempo di calcolo: ~72 s totali (1 core).
+
+V21-bis - filtro CC rifatto per intero a n = 2301 (tutte le 79 548 coppie, nessun campionamento)
+Codice: nuclei_momenti.c (per ogni a0, momenti mod 7 di 1, c_i, c_i c_k sui 79.863.182 nuclei, per taglia e a0.c mod 49), cc_filtro.py (lato quoziente con momenti 1, m_i, m_i m_k via f.g. a "jet" con FFT esatta, ridotta mod 7 a ogni fattore; combinazione; sistema L_v, Q_v; conteggio esatto), test_cc.py, filtro_cc_2301.py; log filtro_cc_2301.log; elenco risultati_cc_2301.txt.
+Metodo di conteggio: si risolvono le 7 equazioni affini L_v; si sostituisce nelle Q_v; si riduce a scalini lo spazio delle Q (combinazioni con parte quadratica nulla danno nuove equazioni affini o una costante != 0, cioe' 0 soluzioni), si itera; con una sola quadrica restante si usa la formula chiusa (rango, discriminante, Legendre); con >= 2 quadriche si enumera (caso mai capitato).
+Controlli: contatore confrontato con la forza bruta su 400 sistemi casuali (d <= 5): identico. Momenti e polinomi L_v, Q_v confrontati con l'enumerazione diretta delle partizioni per n = 30, 37 (t = 7) e n = 24 (t = 5), anche valutati in lift casuali: identici. A n = 2301 i polinomi valutati nei 36 lift di V21 riproducono gli L_v, Q_v ricavati dai conteggi esatti (36/36).
+Esito: CONFERMATO.
+  - 78 036 coppie con 0 soluzioni (in tutte la riduzione produce una costante non nulla).
+  - 1 512 coppie con soluzioni: 1 260 con 7^12 = 13 841 287 201 (una sola quadrica restante, in 13 variabili) e 252 con 7^13 = 96 889 010 407 (le 14 condizioni sono identicamente nulle).
+  - Confronto con coppie_superstiti_CC.txt: 0 discordanze, sia sull'insieme delle 1 512 coppie sia sul numero di soluzioni; tutte le altre coppie del livello 7 hanno 0 soluzioni come dichiarato.
+Tempo: circa 16 min di nuclei in C (2 processi) + circa 5 min in Python.

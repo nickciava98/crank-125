@@ -1,0 +1,4 @@
+✔ [14/17] Built PiFast.Bench (185ms)
+✔ [16/17] Built PiFast.Bench:c.o (379ms)
+✔ [17/17] Built bench:exe (439ms)
+Build completed successfully (17 jobs).

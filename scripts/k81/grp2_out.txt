@@ -1,0 +1,7 @@
+n (1, 1, 1, 1) Q(n) 8 isometria True ordine <G, s_n>: None 
+n (2, 1, 0, 1) Q(n) 10 isometria True ordine <G, s_n>: None 
+n (1, 0, 0, 1) Q(n) 6 isometria True ordine <G, s_n>: None 
+n (2, 0, 0, 1) Q(n) 9 isometria True ordine <G, s_n>: None 
+n (1, 1, 1, 0) Q(n) 3 isometria True ordine <G, s_n>: None 
+
+[exited with code 0]

@@ -1,0 +1,42 @@
+n=24 span: d=13 pivots=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 14] relations(u, const)=[([0, 0, 0, 0, 0, 0, 0, 0, 1, 2, 1, 3, 1, 0, 0], 2), ([0, 0, 0, 0, 0, 0, 0, 0, 3, 1, 2, 2, 0, 1, 0], 2)] [0s]
+fft5 p=4294966651: 792 zeros [63s]
+fft5 p=4294966001: 792 zeros [62s]
+(a) exact-confirmed pivot-supported vectors: 792; lines in quotient: 198; |R|=25; vectors in F5^15: 19800; lines: 4950
+(b) 4950 lines, processing 5 (classes [0, 1, 2, 3, 4], batch 5)
+  line 0 abar=000000001200000 class 0: zeros mod p1 = 3706
+  line 1 abar=000000001212340 class 0: zeros mod p1 = 3588
+  line 2 abar=000000001224130 class 0: zeros mod p1 = 3608
+  line 3 abar=000000001231420 class 0: zeros mod p1 = 3445
+  line 4 abar=000000001243210 class 0: zeros mod p1 = 3358
+  batch done [45s]
+  line 0 abar=000000001200000 class 1: zeros mod p1 = 3630
+  line 1 abar=000000001212340 class 1: zeros mod p1 = 3521
+  line 2 abar=000000001224130 class 1: zeros mod p1 = 3450
+  line 3 abar=000000001231420 class 1: zeros mod p1 = 3441
+  line 4 abar=000000001243210 class 1: zeros mod p1 = 3572
+  batch done [49s]
+  line 0 abar=000000001200000 class 2: zeros mod p1 = 3508
+  line 1 abar=000000001212340 class 2: zeros mod p1 = 3445
+  line 2 abar=000000001224130 class 2: zeros mod p1 = 3385
+  line 3 abar=000000001231420 class 2: zeros mod p1 = 3597
+  line 4 abar=000000001243210 class 2: zeros mod p1 = 3629
+  batch done [48s]
+  line 0 abar=000000001200000 class 3: zeros mod p1 = 3434
+  line 1 abar=000000001212340 class 3: zeros mod p1 = 3569
+  line 2 abar=000000001224130 class 3: zeros mod p1 = 3616
+  line 3 abar=000000001231420 class 3: zeros mod p1 = 3640
+  line 4 abar=000000001243210 class 3: zeros mod p1 = 3550
+  batch done [46s]
+  line 0 abar=000000001200000 class 4: zeros mod p1 = 3468
+  line 1 abar=000000001212340 class 4: zeros mod p1 = 3519
+  line 2 abar=000000001224130 class 4: zeros mod p1 = 3727
+  line 3 abar=000000001231420 class 4: zeros mod p1 = 3503
+  line 4 abar=000000001243210 class 4: zeros mod p1 = 3437
+  batch done [48s]
+(b) lines with candidate zeros (class 0 mod p1): [0, 1, 2, 3, 4]
+  line 0: hyperplane intersection 0 (x5 = 0) vs direct 0 AGREE
+  line 1: hyperplane intersection 0 (x5 = 0) vs direct 0 AGREE
+  line 2: hyperplane intersection 0 (x5 = 0) vs direct 0 AGREE
+  line 3: hyperplane intersection 0 (x5 = 0) vs direct 0 AGREE
+  line 4: hyperplane intersection 0 (x5 = 0) vs direct 0 AGREE
+OMP_NUM_THREADS=1 python3 pipeline.py 24 --full --only 0-5  529.65s user 106.69s system 97% cpu 10:52.59 total

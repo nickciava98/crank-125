@@ -1,0 +1,121 @@
+k82_indipendente - verifica indipendente del Teorema Pi (codice scritto da zero, k79/k81 non letti)
+Data: 2026-12-17
+
+== (1) Serie, aritmetica intera esatta, x^0..x^2000 (v1_serie.py 2000) ==
+r=0 N_v0-N_v0+2 = P_H: PASS (coeff x^0..x^2000); primi coeff [1, 0, -3, -3, 3, 6, 2, -3] ; max|coef|=183
+r=0 N_v0+1-N_v0+2 = P_G: PASS (coeff x^0..x^2000); primi coeff [0, 1, 0, -3, -3, 3, 5, 2] ; max|coef|=171
+  neg r=0 N_v0-N_v0+1 vs P_H: DIVERSO (atteso) prima diff x^1
+  neg r=0 N_v0-N_v0+1 vs -P_H: DIVERSO (atteso) prima diff x^0
+  neg r=0 N_v0-N_v0+1 vs P_G: DIVERSO (atteso) prima diff x^0
+  neg r=0 N_v0-N_v0+1 vs -P_G: DIVERSO (atteso) prima diff x^0
+r=1 N_v0-N_v0+2 = P_H: PASS (coeff x^0..x^2000); primi coeff [1, -1, -2, 0, 2, 1, 1, 2] ; max|coef|=106
+r=1 N_v0+1-N_v0+2 = P_G: PASS (coeff x^0..x^2000); primi coeff [0, 1, -1, -2, 0, 2, 0, 2] ; max|coef|=132
+  neg r=1 N_v0-N_v0+1 vs P_H: DIVERSO (atteso) prima diff x^1
+  neg r=1 N_v0-N_v0+1 vs -P_H: DIVERSO (atteso) prima diff x^0
+  neg r=1 N_v0-N_v0+1 vs P_G: DIVERSO (atteso) prima diff x^0
+  neg r=1 N_v0-N_v0+1 vs -P_G: DIVERSO (atteso) prima diff x^0
+r=2 N_v0+1-N_v0+2 = -P_H: PASS (coeff x^0..x^2000); primi coeff [-1, 2, 0, -1, 1, -1, -2, -2] ; max|coef|=114
+r=2 N_v0-N_v0+1 = -P_G: PASS (coeff x^0..x^2000); primi coeff [0, -1, 2, 0, -1, 1, 0, -4] ; max|coef|=132
+  neg r=2 N_v0-N_v0+2 vs P_H: DIVERSO (atteso) prima diff x^0
+  neg r=2 N_v0-N_v0+2 vs -P_H: DIVERSO (atteso) prima diff x^1
+  neg r=2 N_v0-N_v0+2 vs P_G: DIVERSO (atteso) prima diff x^0
+  neg r=2 N_v0-N_v0+2 vs -P_G: DIVERSO (atteso) prima diff x^0
+r=3 N_v0+1-N_v0+2 = P_H: PASS (coeff x^0..x^2000); primi coeff [1, -3, 3, -1, -3, 6, -3, 3] ; max|coef|=162
+r=3 N_v0-N_v0+1 = P_G: PASS (coeff x^0..x^2000); primi coeff [0, 1, -3, 3, -1, -3, 5, 0] ; max|coef|=171
+  neg r=3 N_v0-N_v0+2 vs P_H: DIVERSO (atteso) prima diff x^1
+  neg r=3 N_v0-N_v0+2 vs -P_H: DIVERSO (atteso) prima diff x^0
+  neg r=3 N_v0-N_v0+2 vs P_G: DIVERSO (atteso) prima diff x^0
+  neg r=3 N_v0-N_v0+2 vs -P_G: DIVERSO (atteso) prima diff x^0
+maxabs c = 56, box R=70, M=2000
+TUTTO PASS
+python3 v1_serie.py 2000  8.81s user 0.08s system 43% cpu 20.593 total
+
+== (2) Prova (v2_prova.py 40; v1_lib.py) ==
+(a) 8(|k|+1) - (U^2+A^2+B^2+5v^2) = 0  -> PASS
+(a) Q - v = 5*c2 + 10*c3 + 15*c4, coefficienti tutti = 0 mod 5 -> PASS
+(a) det della mappa c->(U,A,B,v) lineare = -400 (iniettiva: PASS)
+(c) codifica Z^4/K (y mod 40 + bit di parita'): K-periodica True, rep coerente True; |Z^4/K| = 5120000 (atteso 20^4*32=5120000)
+(c) K contenuto nel reticolo immagine (phi_L K-periodica): PASS
+(c) Q mod 80 costante sulle classi K: PASS
+(c) G96 (96 elementi): isometrie di Q e K stabile: PASS
+(c) riflessioni s_n (8 vettori n): isometrie, involuzioni, L_n e 20L_n stabili, K in 20L_n, [20L_n:K]=8: PASS
+(b) r=0 H (ja=0,jb=2,eps=+1): theta(phi_L)=q^(r+1)(N_a-N_b)(q^5) e theta(phi_R)=q^(r+1)P(q^5) fino a q^205: PASS
+(b) r=0 G (ja=1,jb=2,eps=+1): theta(phi_L)=q^(r+1)(N_a-N_b)(q^5) e theta(phi_R)=q^(r+1)P(q^5) fino a q^205: PASS
+(b) r=1 H (ja=0,jb=2,eps=+1): theta(phi_L)=q^(r+1)(N_a-N_b)(q^5) e theta(phi_R)=q^(r+1)P(q^5) fino a q^205: PASS
+(b) r=1 G (ja=1,jb=2,eps=+1): theta(phi_L)=q^(r+1)(N_a-N_b)(q^5) e theta(phi_R)=q^(r+1)P(q^5) fino a q^205: PASS
+(b) r=2 H (ja=1,jb=2,eps=-1): theta(phi_L)=q^(r+1)(N_a-N_b)(q^5) e theta(phi_R)=q^(r+1)P(q^5) fino a q^205: PASS
+(b) r=2 G (ja=0,jb=1,eps=-1): theta(phi_L)=q^(r+1)(N_a-N_b)(q^5) e theta(phi_R)=q^(r+1)P(q^5) fino a q^205: PASS
+(b) r=3 H (ja=1,jb=2,eps=+1): theta(phi_L)=q^(r+1)(N_a-N_b)(q^5) e theta(phi_R)=q^(r+1)P(q^5) fino a q^205: PASS
+(b) r=3 G (ja=0,jb=1,eps=+1): theta(phi_L)=q^(r+1)(N_a-N_b)(q^5) e theta(phi_R)=q^(r+1)P(q^5) fino a q^205: PASS
+(b) complessivo: PASS
+(d) r=0: classi con Q=8(r+1) mod 40: 76800, G96-orbite: 1276, relazioni s_n grezze 409600, distinte non banali 376  [6.0s]
+(d) r=0: controllo relazioni contro coefficienti theta reali (w_N . rel = 0, N<= 205): max |w.rel| = 0 -> PASS
+(d) r=0: rango mod p = 338, rango esatto su Q delle 338 colonne pivot = 338 (su dim 1276; codim span = 938)
+    [PASS] r=0 H delta=phi_L(v0+0,v0+2) - (+1)phi_R: supporto 566 orbite, nello span = True (atteso True); w_N.delta = 0 per tutti N<= 205: True
+    [PASS] NEG r=0 H segno sbagliato: phi_L + (+1)phi_R: supporto 566 orbite, nello span = False (atteso False); testimone theta: w_N.delta != 0 per N=[1, 11, 16]
+    [PASS] NEG r=0 H prodotto scambiato: phi_L - (+1)phi_R[G]: supporto 566 orbite, nello span = False (atteso False); testimone theta: w_N.delta != 0 per N=[1, 6, 11]
+    [PASS] NEG r=0 solo phi_L(H): supporto 406 orbite, nello span = False (atteso False); testimone theta: w_N.delta != 0 per N=[1, 11, 16]
+    [PASS] r=0 G delta=phi_L(v0+1,v0+2) - (+1)phi_R: supporto 680 orbite, nello span = True (atteso True); w_N.delta = 0 per tutti N<= 205: True
+    [PASS] NEG r=0 G segno sbagliato: phi_L + (+1)phi_R: supporto 680 orbite, nello span = False (atteso False); testimone theta: w_N.delta != 0 per N=[6, 16, 21]
+    [PASS] NEG r=0 G prodotto scambiato: phi_L - (+1)phi_R[H]: supporto 680 orbite, nello span = False (atteso False); testimone theta: w_N.delta != 0 per N=[1, 6, 11]
+    [PASS] NEG r=0 solo phi_L(G): supporto 520 orbite, nello span = False (atteso False); testimone theta: w_N.delta != 0 per N=[6, 16, 21]
+    [PASS] NEG r=0 terza differenza phi_L(v0+0,v0+1) - (+1)phi_R[H]: supporto 566 orbite, nello span = False (atteso False); testimone theta: w_N.delta != 0 per N=[6, 16, 21]
+    [PASS] NEG r=0 terza differenza phi_L(v0+0,v0+1) - (-1)phi_R[H]: supporto 566 orbite, nello span = False (atteso False); testimone theta: w_N.delta != 0 per N=[1, 6, 11]
+    [PASS] NEG r=0 terza differenza phi_L(v0+0,v0+1) - (+1)phi_R[G]: supporto 566 orbite, nello span = False (atteso False); testimone theta: w_N.delta != 0 per N=[1, 6, 11]
+    [PASS] NEG r=0 terza differenza phi_L(v0+0,v0+1) - (-1)phi_R[G]: supporto 566 orbite, nello span = False (atteso False); testimone theta: w_N.delta != 0 per N=[1, 11, 16]
+(d) r=1: classi con Q=8(r+1) mod 40: 115200, G96-orbite: 1652, relazioni s_n grezze 614400, distinte non banali 486  [8.7s]
+(d) r=1: controllo relazioni contro coefficienti theta reali (w_N . rel = 0, N<= 205): max |w.rel| = 0 -> PASS
+(d) r=1: rango mod p = 433, rango esatto su Q delle 433 colonne pivot = 433 (su dim 1652; codim span = 1219)
+    [PASS] r=1 H delta=phi_L(v0+0,v0+2) - (+1)phi_R: supporto 0 orbite, nello span = True (atteso True); w_N.delta = 0 per tutti N<= 205: True
+    [PASS] NEG r=1 H segno sbagliato: phi_L + (+1)phi_R: supporto 320 orbite, nello span = False (atteso False); testimone theta: w_N.delta != 0 per N=[2, 7, 12]
+    [PASS] NEG r=1 H prodotto scambiato: phi_L - (+1)phi_R[G]: supporto 640 orbite, nello span = False (atteso False); testimone theta: w_N.delta != 0 per N=[2, 7, 12]
+    [PASS] NEG r=1 solo phi_L(H): supporto 320 orbite, nello span = False (atteso False); testimone theta: w_N.delta != 0 per N=[2, 7, 12]
+    [PASS] r=1 G delta=phi_L(v0+1,v0+2) - (+1)phi_R: supporto 900 orbite, nello span = True (atteso True); w_N.delta = 0 per tutti N<= 205: True
+    [PASS] NEG r=1 G segno sbagliato: phi_L + (+1)phi_R: supporto 900 orbite, nello span = False (atteso False); testimone theta: w_N.delta != 0 per N=[7, 12, 17]
+    [PASS] NEG r=1 G prodotto scambiato: phi_L - (+1)phi_R[H]: supporto 580 orbite, nello span = False (atteso False); testimone theta: w_N.delta != 0 per N=[2, 7, 12]
+    [PASS] NEG r=1 solo phi_L(G): supporto 580 orbite, nello span = False (atteso False); testimone theta: w_N.delta != 0 per N=[7, 12, 17]
+    [PASS] NEG r=1 terza differenza phi_L(v0+0,v0+1) - (+1)phi_R[H]: supporto 580 orbite, nello span = False (atteso False); testimone theta: w_N.delta != 0 per N=[7, 12, 17]
+    [PASS] NEG r=1 terza differenza phi_L(v0+0,v0+1) - (-1)phi_R[H]: supporto 740 orbite, nello span = False (atteso False); testimone theta: w_N.delta != 0 per N=[2, 7, 12]
+    [PASS] NEG r=1 terza differenza phi_L(v0+0,v0+1) - (+1)phi_R[G]: supporto 900 orbite, nello span = False (atteso False); testimone theta: w_N.delta != 0 per N=[2, 7, 17]
+    [PASS] NEG r=1 terza differenza phi_L(v0+0,v0+1) - (-1)phi_R[G]: supporto 900 orbite, nello span = False (atteso False); testimone theta: w_N.delta != 0 per N=[2, 7, 12]
+(d) r=2: classi con Q=8(r+1) mod 40: 115200, G96-orbite: 1652, relazioni s_n grezze 614400, distinte non banali 486  [8.6s]
+(d) r=2: controllo relazioni contro coefficienti theta reali (w_N . rel = 0, N<= 205): max |w.rel| = 0 -> PASS
+(d) r=2: rango mod p = 433, rango esatto su Q delle 433 colonne pivot = 433 (su dim 1652; codim span = 1219)
+    [PASS] r=2 H delta=phi_L(v0+1,v0+2) - (-1)phi_R: supporto 580 orbite, nello span = True (atteso True); w_N.delta = 0 per tutti N<= 205: True
+    [PASS] NEG r=2 H segno sbagliato: phi_L + (-1)phi_R: supporto 740 orbite, nello span = False (atteso False); testimone theta: w_N.delta != 0 per N=[3, 8, 18]
+    [PASS] NEG r=2 H prodotto scambiato: phi_L - (-1)phi_R[G]: supporto 900 orbite, nello span = False (atteso False); testimone theta: w_N.delta != 0 per N=[3, 8, 13]
+    [PASS] NEG r=2 solo phi_L(H): supporto 580 orbite, nello span = False (atteso False); testimone theta: w_N.delta != 0 per N=[3, 8, 18]
+    [PASS] r=2 G delta=phi_L(v0+0,v0+1) - (-1)phi_R: supporto 640 orbite, nello span = True (atteso True); w_N.delta = 0 per tutti N<= 205: True
+    [PASS] NEG r=2 G segno sbagliato: phi_L + (-1)phi_R: supporto 800 orbite, nello span = False (atteso False); testimone theta: w_N.delta != 0 per N=[8, 13, 23]
+    [PASS] NEG r=2 G prodotto scambiato: phi_L - (-1)phi_R[H]: supporto 800 orbite, nello span = False (atteso False); testimone theta: w_N.delta != 0 per N=[3, 8, 13]
+    [PASS] NEG r=2 solo phi_L(G): supporto 640 orbite, nello span = False (atteso False); testimone theta: w_N.delta != 0 per N=[8, 13, 23]
+    [PASS] NEG r=2 terza differenza phi_L(v0+0,v0+2) - (+1)phi_R[H]: supporto 900 orbite, nello span = False (atteso False); testimone theta: w_N.delta != 0 per N=[3, 8, 13]
+    [PASS] NEG r=2 terza differenza phi_L(v0+0,v0+2) - (-1)phi_R[H]: supporto 900 orbite, nello span = False (atteso False); testimone theta: w_N.delta != 0 per N=[8, 13, 23]
+    [PASS] NEG r=2 terza differenza phi_L(v0+0,v0+2) - (+1)phi_R[G]: supporto 740 orbite, nello span = False (atteso False); testimone theta: w_N.delta != 0 per N=[3, 13, 18]
+    [PASS] NEG r=2 terza differenza phi_L(v0+0,v0+2) - (-1)phi_R[G]: supporto 580 orbite, nello span = False (atteso False); testimone theta: w_N.delta != 0 per N=[3, 8, 18]
+(d) r=3: classi con Q=8(r+1) mod 40: 76800, G96-orbite: 1276, relazioni s_n grezze 409600, distinte non banali 376  [5.9s]
+(d) r=3: controllo relazioni contro coefficienti theta reali (w_N . rel = 0, N<= 205): max |w.rel| = 0 -> PASS
+(d) r=3: rango mod p = 338, rango esatto su Q delle 338 colonne pivot = 338 (su dim 1276; codim span = 938)
+    [PASS] r=3 H delta=phi_L(v0+1,v0+2) - (+1)phi_R: supporto 320 orbite, nello span = True (atteso True); w_N.delta = 0 per tutti N<= 205: True
+    [PASS] NEG r=3 H segno sbagliato: phi_L + (+1)phi_R: supporto 400 orbite, nello span = False (atteso False); testimone theta: w_N.delta != 0 per N=[4, 9, 14]
+    [PASS] NEG r=3 H prodotto scambiato: phi_L - (+1)phi_R[G]: supporto 400 orbite, nello span = False (atteso False); testimone theta: w_N.delta != 0 per N=[4, 9, 14]
+    [PASS] NEG r=3 solo phi_L(H): supporto 320 orbite, nello span = False (atteso False); testimone theta: w_N.delta != 0 per N=[4, 9, 14]
+    [PASS] r=3 G delta=phi_L(v0+0,v0+1) - (+1)phi_R: supporto 0 orbite, nello span = True (atteso True); w_N.delta = 0 per tutti N<= 205: True
+    [PASS] NEG r=3 G segno sbagliato: phi_L + (+1)phi_R: supporto 160 orbite, nello span = False (atteso False); testimone theta: w_N.delta != 0 per N=[9, 14, 19]
+    [PASS] NEG r=3 G prodotto scambiato: phi_L - (+1)phi_R[H]: supporto 320 orbite, nello span = False (atteso False); testimone theta: w_N.delta != 0 per N=[4, 9, 14]
+    [PASS] NEG r=3 solo phi_L(G): supporto 160 orbite, nello span = False (atteso False); testimone theta: w_N.delta != 0 per N=[9, 14, 19]
+    [PASS] NEG r=3 terza differenza phi_L(v0+0,v0+2) - (+1)phi_R[H]: supporto 320 orbite, nello span = False (atteso False); testimone theta: w_N.delta != 0 per N=[9, 14, 19]
+    [PASS] NEG r=3 terza differenza phi_L(v0+0,v0+2) - (-1)phi_R[H]: supporto 400 orbite, nello span = False (atteso False); testimone theta: w_N.delta != 0 per N=[4, 9, 14]
+    [PASS] NEG r=3 terza differenza phi_L(v0+0,v0+2) - (+1)phi_R[G]: supporto 320 orbite, nello span = False (atteso False); testimone theta: w_N.delta != 0 per N=[4, 9, 14]
+    [PASS] NEG r=3 terza differenza phi_L(v0+0,v0+2) - (-1)phi_R[G]: supporto 400 orbite, nello span = False (atteso False); testimone theta: w_N.delta != 0 per N=[4, 9, 14]
+(d) esiti span: 48 PASS, 0 FAIL
+tempo totale 49.5s
+uv run -q --with python-flint --with sympy --with numpy python v2_prova.py 40  21.38s user 0.51s system 43% cpu 50.006 total
+
+== Sintesi ==
+(1) PASS: le otto identita' coincidono coefficiente per coefficiente fino a x^2000; controlli negativi (terza differenza contro +-P_H, +-P_G): tutti diversi, prima differenza a x^0 o x^1.
+(2a) PASS: 8(|k|+1) = U^2+A^2+B^2+5v^2 identita' polinomiale (sympy); Q - v = 5c2+10c3+15c4; mappa c->y iniettiva (det -400).
+(2b) PASS: Jacobi. E(x^5)/G = f(-x,-x^4) -> y=3 mod 10, offset 9/8; E(x^5)/H = f(-x^2,-x^3) -> y=1 mod 10, offset 1/8; E(x^25)/H(x^5) -> y4=1 mod 10, offset 5/8; E(x^25)/G(x^5) -> y4=3 mod 10, offset 45/8. Somma offset: r+1 (P_H), r+6 = r+1+5 (P_G, il 5 e' il fattore x). Controllato anche numericamente: theta(phi_L) e theta(phi_R) uguali alle serie fino a q^205.
+(2c) PASS: G96 e s_n isometrie, K e 20L_n conservati, K in 20L_n con indice 8, phi_L e phi_R K-periodiche, Q mod 80 costante sulle classi.
+(2d) PASS: per tutte le otto identita' delta (somma sulle G96-orbite) sta nello span razionale delle relazioni s_n: rango esatto (fmpz_mat) invariato aggiungendo delta. Dimensioni: r=0,3: 1276 orbite, rango 338; r=1,2: 1652 orbite, rango 433. Per r=1 (P_H) e r=3 (P_G) delta e' gia' nullo sulle orbite: bastano le simmetrie G96.
+Controlli negativi (segno sbagliato, prodotto scambiato, solo phi_L, terza differenza): 40 su 40 fuori dallo span, ciascuno con un testimone esatto (coefficiente theta w_N . delta != 0, dove w_N annulla ogni relazione: verificato max|w.rel| = 0).

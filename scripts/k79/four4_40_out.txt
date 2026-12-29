@@ -1,0 +1,21 @@
+α=1 r=0: errore (P) 0.0e+00, errore (S) 6.0e-15
+α=1 r=1: errore (P) 1.9e-15, errore (S) 1.1e-15
+α=1 r=2: errore (P) 5.3e-15, errore (S) 3.6e-15
+α=1 r=3: errore (P) 5.1e-15, errore (S) 5.7e-15
+α=1 r=4: errore (P) 0.0e+00, errore (S) 2.5e-15
+α=2 r=0: errore (P) 0.0e+00, errore (S) 1.2e-14
+α=2 r=1: errore (P) 6.7e-15, errore (S) 7.8e-15
+α=2 r=2: errore (P) 7.3e-15, errore (S) 2.9e-15
+α=2 r=3: errore (P) 2.0e-14, errore (S) 4.5e-15
+α=2 r=4: errore (P) 0.0e+00, errore (S) 7.1e-15
+α=3 r=0: errore (P) 0.0e+00, errore (S) 9.6e-15
+α=3 r=1: errore (P) 2.2e-15, errore (S) 3.2e-15
+α=3 r=2: errore (P) 3.6e-15, errore (S) 3.0e-15
+α=3 r=3: errore (P) 7.8e-15, errore (S) 3.4e-15
+α=3 r=4: errore (P) 0.0e+00, errore (S) 5.3e-15
+α=4 r=0: errore (P) 0.0e+00, errore (S) 8.9e-15
+α=4 r=1: errore (P) 1.0e-14, errore (S) 4.4e-15
+α=4 r=2: errore (P) 4.0e-15, errore (S) 5.3e-15
+α=4 r=3: errore (P) 6.3e-15, errore (S) 3.2e-14
+α=4 r=4: errore (P) 0.0e+00, errore (S) 1.5e-14
+TUTTO OK

@@ -1,0 +1,7 @@
+t = 5 c_t = 1 : identita' verificata (300 vettori; 40 contro l'abaco)
+t = 7 c_t = 2 : identita' verificata (300 vettori; 40 contro l'abaco)
+t = 11 c_t = 5 : identita' verificata (300 vettori; 40 contro l'abaco)
+t = 13 c_t = 7 : identita' verificata (300 vettori; 40 contro l'abaco)
+Lemma 1: taglia(theta m) = 5 taglia(m) + 4 su 300 vettori; (lam - 1) c_5 = 4: coerente
+primi 5 <= t < 200 con r_t = t - c_t uguale a (t - 1) c_t: [5]
+r_t = -c_t mod t: {5: 4, 7: 5, 11: 6}

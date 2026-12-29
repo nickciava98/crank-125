@@ -1,0 +1,6 @@
+1. sum_W q^maj = D_n(q) con D_n = D_{n-1} + q^{n-1} D_{n-2}: verificato n <= 20
+2. classi di c(maj + e n2) mod 5 uguali su W_n, n = 5k+4 <= 2004, c = 1..4, e = 0, 1 (ricorrenza esatta)
+3. enumerazione diretta n = 4, 9, ..., 24: classi uguali
+4. e = 2 n = 9: classi [12, 10, 10, 12, 11]
+4. e = 3 n = 9: classi [13, 11, 10, 10, 11]
+4. e = 4 n = 9: classi [12, 11, 12, 10, 10]

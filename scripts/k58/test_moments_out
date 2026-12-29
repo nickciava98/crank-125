@@ -1,0 +1,18 @@
+t=5 n=24: 1575 partitions, core size formula OK
+t=5 n=24 cores 60 forms 1 K=15
+  a0=(0, 1, 4, 0, 2) b0=(0, 3, 3, 3, 3): OK
+t=5 n=24 cores 60 forms 1 K=15
+  a0=(0, 1, 0, 3, 0) b0=(0, 3, 3, 3, 4): OK
+t=5 n=24 cores 60 forms 1 K=15
+  a0=(0, 2, 1, 4, 0) b0=(0, 0, 0, 2, 4): OK
+t=5 n=24 cores 60 forms 1 K=15
+  a0=(0, 0, 3, 1, 3) b0=(0, 1, 3, 3, 4): OK
+ALL OK
+t=7 n=30: 5604 partitions, core size formula OK
+t=7 n=30 cores 304 forms 1 K=28
+  a0=(0, 1, 4, 6, 6, 6, 0) b0=(0, 2, 3, 3, 3, 5, 6): OK
+t=7 n=30 cores 304 forms 1 K=28
+  a0=(0, 3, 6, 1, 0, 3, 0) b0=(0, 3, 3, 4, 6, 6, 6): OK
+t=7 n=30 cores 304 forms 1 K=28
+  a0=(0, 5, 3, 2, 5, 6, 1) b0=(0, 0, 0, 0, 2, 4, 5): OK
+ALL OK

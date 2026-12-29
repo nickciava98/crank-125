@@ -1,0 +1,62 @@
+Mon Dec 14 15:35:23 CET 2026
+⚠ [18258/18285] Replayed Crank.Defs
+warning: Crank/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18259/18285] Ran Crank.Defs:irArts
+warning: Crank/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18262/18285] Replayed Crank.Words
+warning: Crank/Words.lean:91:41: Variable name `hw` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hw
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [18264/18285] Replayed Crank.K125.Eval
+warning: Crank/K125/Eval.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18265/18285] Ran Crank.K125.Eval:irArts
+warning: Crank/K125/Eval.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18266/18285] Replayed Crank.K125.AutoDefs
+warning: Crank/K125/AutoDefs.lean:510:10: `ite_cond_eq_false` has been deprecated: Use `ite_eq_right_of_eq_false` instead
+
+Hint: Replace the deprecated name:
+  i̵t̵e̵_̵c̵o̵n̵d̵_̵e̵q̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲_̲o̲f̲_̲e̲q̲_̲f̲a̲l̲s̲e̲
+warning: Crank/K125/AutoDefs.lean:511:10: `ite_cond_eq_true` has been deprecated: Use `ite_eq_left_of_eq_true` instead
+
+Hint: Replace the deprecated name:
+  i̵t̵e̵_̵c̵o̵n̵d̵_̵e̵q̵_̵t̵r̵u̵e̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲_̲o̲f̲_̲e̲q̲_̲t̲r̲u̲e̲
+warning: Crank/K125/AutoDefs.lean:564:28: This simp argument is unused:
+  List.filter_cons
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Crank/K125/AutoDefs.lean:593:12: `ite_cond_eq_false` has been deprecated: Use `ite_eq_right_of_eq_false` instead
+
+Hint: Replace the deprecated name:
+  i̵t̵e̵_̵c̵o̵n̵d̵_̵e̵q̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲_̲o̲f̲_̲e̲q̲_̲f̲a̲l̲s̲e̲
+warning: Crank/K125/AutoDefs.lean:597:41: This simp argument is unused:
+  List.filter_cons
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Crank/K125/AutoDefs.lean:597:62: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Crank/K125/AutoDefs.lean:597:62: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+✔ [18270/18285] Built Crank.K125.AutoK7 (463s)
+✔ [18272/18285] Built Crank.K125.AutoK5 (464s)
+✔ [18274/18285] Built Crank.K125.AutoK6 (528s)
+✔ [18276/18285] Built Crank.K125.AutoK4 (531s)
+✔ [18278/18285] Built Crank.K125.AutoK2 (532s)
+✔ [18280/18285] Built Crank.K125.AutoK1 (537s)
+✔ [18282/18285] Built Crank.K125.AutoK3 (539s)
+✔ [18284/18285] Built Crank.K125.AutoK0 (843s)
+Build completed successfully (18285 jobs).
+real 846.07
+user 3876.70
+sys 34.48
+Mon Dec 14 15:49:29 CET 2026

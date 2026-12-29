@@ -1,0 +1,8 @@
+t=5 n=124 p(n) mod t^3 = 0  forms 125  pairs 2860
+t=5 n=124 cores 1165 forms 125 K=15
+core moments ready [0s]
+quotient moments ready (126 multisets) [1s]
+  50/165 jobs, survivors 312556, kernel dims [(9, 874)] [9s]
+  100/165 jobs, survivors 859474, kernel dims [(9, 1780)] [17s]
+  150/165 jobs, survivors 1328264, kernel dims [(9, 2682)] [25s]
+done: CC survivors 1562500, pairs with kernel too big 160; kernel dims [(9, 2860)] [34s]

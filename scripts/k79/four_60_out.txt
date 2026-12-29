@@ -1,0 +1,17 @@
+det della parte lineare: -400
+α=0 r=0: max |diretta − ½ΣΠ| = 0.0e+00
+α=0 r=1: max |diretta − ½ΣΠ| = 0.0e+00
+α=0 r=2: max |diretta − ½ΣΠ| = 0.0e+00
+α=0 r=3: max |diretta − ½ΣΠ| = 0.0e+00
+α=0 r=4: max |diretta − ½ΣΠ| = 0.0e+00
+α=1 r=0: max |diretta − ½ΣΠ| = 2.7e-15
+α=1 r=1: max |diretta − ½ΣΠ| = 3.1e-15
+α=1 r=2: max |diretta − ½ΣΠ| = 4.5e-15
+α=1 r=3: max |diretta − ½ΣΠ| = 2.4e-15
+α=1 r=4: max |diretta − ½ΣΠ| = 1.9e-15
+α=2 r=0: max |diretta − ½ΣΠ| = 4.9e-15
+α=2 r=1: max |diretta − ½ΣΠ| = 8.9e-15
+α=2 r=2: max |diretta − ½ΣΠ| = 6.4e-15
+α=2 r=3: max |diretta − ½ΣΠ| = 1.4e-14
+α=2 r=4: max |diretta − ½ΣΠ| = 7.0e-15
+TUTTO OK

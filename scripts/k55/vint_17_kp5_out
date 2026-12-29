@@ -1,0 +1,20 @@
+nb=6 pesi=None indice 625: |Aut(L)| = 36864000000 = {2: 18, 3: 2, 5: 6}, generatori 9
+classe (0, 4, 0, 0): orbita del centro 8000000, stabilizzatore di ordine 4608 = {2: 9, 3: 2}
+classe (0, 4, 0, 1): orbita del centro 24000000, stabilizzatore di ordine 1536 = {2: 9, 3: 1}
+classe (0, 4, 0, 2): orbita del centro 24000000, stabilizzatore di ordine 1536 = {2: 9, 3: 1}
+classe (0, 4, 0, 3): orbita del centro 16000000, stabilizzatore di ordine 2304 = {2: 8, 3: 2}
+classe (0, 4, 0, 4): orbita del centro 19200000, stabilizzatore di ordine 1920 = {2: 7, 3: 1, 5: 1}; nessun nodo di X': Schreier saltato
+classe (1, 3, 0, 0): orbita del centro 24000000, stabilizzatore di ordine 1536 = {2: 9, 3: 1}
+classe (1, 3, 0, 1): orbita del centro 18000000, stabilizzatore di ordine 2048 = {2: 11}
+classe (1, 3, 0, 2): orbita del centro 36000000, stabilizzatore di ordine 1024 = {2: 10}
+classe (1, 3, 0, 3): orbita del centro 24000000, stabilizzatore di ordine 1536 = {2: 9, 3: 1}
+classe (1, 3, 0, 4): orbita del centro 28800000, stabilizzatore di ordine 1280 = {2: 8, 5: 1}; nessun nodo di X': Schreier saltato
+classe (2, 2, 0, 0): orbita del centro 24000000, stabilizzatore di ordine 1536 = {2: 9, 3: 1}
+classe (2, 2, 0, 1): orbita del centro 36000000, stabilizzatore di ordine 1024 = {2: 10}
+classe (2, 2, 0, 2): orbita del centro 18000000, stabilizzatore di ordine 2048 = {2: 11}
+classe (2, 2, 0, 3): orbita del centro 24000000, stabilizzatore di ordine 1536 = {2: 9, 3: 1}
+classe (2, 2, 0, 4): orbita del centro 28800000, stabilizzatore di ordine 1280 = {2: 8, 5: 1}; nessun nodo di X': Schreier saltato
+classe (3, 1, 0, 0): orbita del centro 16000000, stabilizzatore di ordine 2304 = {2: 8, 3: 2}
+classe (3, 1, 0, 1): orbita del centro 24000000, stabilizzatore di ordine 1536 = {2: 9, 3: 1}
+classe (3, 1, 0, 2): orbita del centro 24000000, stabilizzatore di ordine 1536 = {2: 9, 3: 1}
+classe (3, 1, 0, 3): orbita del centro 8000000, stabilizzatore di ordine 4608 = {2: 9, 3: 2}

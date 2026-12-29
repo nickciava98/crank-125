@@ -1,0 +1,241 @@
+k48_indipendente - verifica indipendente del Lemma Sigma (Garvan 2001, crank mod 25), 2026-12-15 22:11
+Codice riscritto da zero dalle definizioni: ref.py (Python, esatto con Counter), sigma.c (C, cc -O2).
+
+== Controllo incrociato C vs Python (per partizione: c1 c2 s mod5 c3 quoziente) ==
+n=24: 1575 righe, IDENTICHE
+n=49: 173525 righe, IDENTICHE
+
+== Lemma Sigma, Python esatto (multinsiemi di quozienti confrontati con Counter) ==
+n=24 p(n)=1575 celle=25 tutte=p/25:True Sigma:True
+ taglie: [63]
+n=49 p(n)=173525 celle=25 tutte=p/25:True Sigma:True
+ taglie: [6941]
+
+== Lemma Sigma, C (n<=80: array ordinati di hash 64 bit per cella; sempre: due hash additivi di multinsieme) ==
+n=24 p(n)=1575 celle_tutte_p/25=PASS Sigma_hash_additivo=PASS Sigma_hash_ordinati=PASS
+ conteggi per cella (riga c1, colonne c2):
+  c1=0: 63 63 63 63 63
+  c1=1: 63 63 63 63 63
+  c1=2: 63 63 63 63 63
+  c1=3: 63 63 63 63 63
+  c1=4: 63 63 63 63 63
+n=49 p(n)=173525 celle_tutte_p/25=PASS Sigma_hash_additivo=PASS Sigma_hash_ordinati=PASS
+ conteggi per cella (riga c1, colonne c2):
+  c1=0: 6941 6941 6941 6941 6941
+  c1=1: 6941 6941 6941 6941 6941
+  c1=2: 6941 6941 6941 6941 6941
+  c1=3: 6941 6941 6941 6941 6941
+  c1=4: 6941 6941 6941 6941 6941
+n=74 p(n)=7089500 celle_tutte_p/25=PASS Sigma_hash_additivo=PASS Sigma_hash_ordinati=PASS
+ conteggi per cella (riga c1, colonne c2):
+  c1=0: 283580 283580 283580 283580 283580
+  c1=1: 283580 283580 283580 283580 283580
+  c1=2: 283580 283580 283580 283580 283580
+  c1=3: 283580 283580 283580 283580 283580
+  c1=4: 283580 283580 283580 283580 283580
+n=99 p(n)=169229875 celle_tutte_p/25=PASS Sigma_hash_additivo=PASS Sigma_hash_ordinati=n/a
+ conteggi per cella (riga c1, colonne c2):
+  c1=0: 6769195 6769195 6769195 6769195 6769195
+  c1=1: 6769195 6769195 6769195 6769195 6769195
+  c1=2: 6769195 6769195 6769195 6769195 6769195
+  c1=3: 6769195 6769195 6769195 6769195 6769195
+  c1=4: 6769195 6769195 6769195 6769195 6769195
+
+== Controlli negativi (il test deve saper dire FAIL) ==
+ruoli scambiati (confronto fra c2 diversi a c1 fisso):
+n=49 p(n)=173525 celle_tutte_p/25=PASS Sigma_hash_additivo=FAIL Sigma_hash_ordinati=FAIL
+n=74 p(n)=7089500 celle_tutte_p/25=PASS Sigma_hash_additivo=FAIL Sigma_hash_ordinati=FAIL
+nota: con c2 := c3 sempre (senza il ramo s=0) le celle non hanno taglia p/25 ma Sigma regge ugualmente:
+n=74 p(n)=7089500 celle_tutte_p/25=FAIL Sigma_hash_additivo=PASS Sigma_hash_ordinati=PASS
+
+== (a) c3 - sum_r r|Q_r| mod 5 dipende solo dal 5-nucleo (tutte le partizioni di 49) ==
+(a) n=49 nuclei=185 conflitti=0
+  |nucleo|=4 nucleo=(4,) valore=0
+  |nucleo|=4 nucleo=(3, 1) valore=0
+  |nucleo|=4 nucleo=(2, 2) valore=0
+  |nucleo|=4 nucleo=(2, 1, 1) valore=0
+  |nucleo|=4 nucleo=(1, 1, 1, 1) valore=0
+  |nucleo|=9 nucleo=(6, 2, 1) valore=0
+  |nucleo|=9 nucleo=(5, 2, 2) valore=0
+  |nucleo|=9 nucleo=(5, 1, 1, 1, 1) valore=0
+  |nucleo|=9 nucleo=(3, 3, 1, 1, 1) valore=0
+  |nucleo|=9 nucleo=(3, 2, 1, 1, 1, 1) valore=0
+  |nucleo|=14 nucleo=(8, 4, 1, 1) valore=0
+  |nucleo|=14 nucleo=(7, 3, 2, 1, 1) valore=0
+  |nucleo|=14 nucleo=(7, 3, 1, 1, 1, 1) valore=0
+  |nucleo|=14 nucleo=(6, 4, 3, 1) valore=0
+  |nucleo|=14 nucleo=(6, 2, 2, 1, 1, 1, 1) valore=0
+  |nucleo|=14 nucleo=(5, 5, 2, 2) valore=0
+  |nucleo|=14 nucleo=(5, 3, 2, 1, 1, 1, 1) valore=0
+  |nucleo|=14 nucleo=(4, 4, 2, 2, 2) valore=0
+  |nucleo|=14 nucleo=(4, 3, 3, 2, 1, 1) valore=0
+  |nucleo|=14 nucleo=(4, 2, 2, 2, 1, 1, 1, 1) valore=0
+  |nucleo|=19 nucleo=(10, 6, 2, 1) valore=0
+  |nucleo|=19 nucleo=(9, 5, 3, 2) valore=0
+  |nucleo|=19 nucleo=(9, 5, 2, 2, 1) valore=0
+  |nucleo|=19 nucleo=(8, 4, 4, 1, 1, 1) valore=0
+  |nucleo|=19 nucleo=(8, 4, 3, 1, 1, 1, 1) valore=0
+  |nucleo|=19 nucleo=(7, 5, 4, 2, 1) valore=0
+  |nucleo|=19 nucleo=(7, 4, 4, 1, 1, 1, 1) valore=0
+  |nucleo|=19 nucleo=(7, 3, 3, 3, 1, 1, 1) valore=0
+  |nucleo|=19 nucleo=(7, 3, 3, 2, 1, 1, 1, 1) valore=0
+  |nucleo|=19 nucleo=(6, 5, 3, 2, 2, 1) valore=0
+  |nucleo|=19 nucleo=(6, 3, 3, 3, 1, 1, 1, 1) valore=0
+  |nucleo|=19 nucleo=(5, 4, 3, 3, 2, 1, 1) valore=0
+  |nucleo|=19 nucleo=(5, 4, 2, 2, 2, 1, 1, 1, 1) valore=0
+  |nucleo|=19 nucleo=(4, 4, 3, 2, 2, 1, 1, 1, 1) valore=0
+  |nucleo|=19 nucleo=(4, 3, 2, 2, 2, 2, 1, 1, 1, 1) valore=0
+  |nucleo|=24 nucleo=(12, 8, 4) valore=0
+  |nucleo|=24 nucleo=(11, 7, 3, 3) valore=0
+  |nucleo|=24 nucleo=(11, 7, 3, 1, 1, 1) valore=0
+  |nucleo|=24 nucleo=(10, 6, 4, 3, 1) valore=0
+  |nucleo|=24 nucleo=(10, 6, 2, 2, 1, 1, 1, 1) valore=0
+  |nucleo|=24 nucleo=(9, 5, 5, 2, 2, 1) valore=0
+  |nucleo|=24 nucleo=(9, 5, 4, 2, 2, 2) valore=0
+  |nucleo|=24 nucleo=(9, 5, 4, 2, 1, 1, 1, 1) valore=0
+  |nucleo|=24 nucleo=(9, 5, 2, 2, 2, 1, 1, 1, 1) valore=0
+  |nucleo|=24 nucleo=(8, 6, 5, 3, 2) valore=0
+  |nucleo|=24 nucleo=(8, 5, 5, 2, 2, 2) valore=0
+  |nucleo|=24 nucleo=(8, 4, 4, 3, 2, 2, 1) valore=0
+  |nucleo|=24 nucleo=(8, 4, 3, 3, 2, 1, 1, 1, 1) valore=0
+  |nucleo|=24 nucleo=(8, 4, 2, 2, 2, 2, 1, 1, 1, 1) valore=0
+  |nucleo|=24 nucleo=(7, 7, 4, 4, 1, 1) valore=0
+  |nucleo|=24 nucleo=(7, 6, 4, 3, 1, 1, 1, 1) valore=0
+  |nucleo|=24 nucleo=(6, 6, 3, 3, 3, 1, 1, 1) valore=0
+  |nucleo|=24 nucleo=(6, 6, 3, 3, 2, 1, 1, 1, 1) valore=0
+  |nucleo|=24 nucleo=(6, 5, 3, 3, 3, 1, 1, 1, 1) valore=0
+  |nucleo|=24 nucleo=(6, 4, 4, 4, 2, 2, 2) valore=0
+  |nucleo|=24 nucleo=(6, 3, 3, 2, 2, 2, 2, 1, 1, 1, 1) valore=0
+  |nucleo|=24 nucleo=(5, 5, 4, 3, 3, 2, 1, 1) valore=0
+  |nucleo|=24 nucleo=(5, 4, 4, 3, 2, 2, 1, 1, 1, 1) valore=0
+  |nucleo|=24 nucleo=(4, 4, 4, 2, 2, 2, 2, 1, 1, 1, 1) valore=0
+  |nucleo|=24 nucleo=(3, 3, 3, 3, 2, 2, 2, 2, 1, 1, 1, 1) valore=0
+  |nucleo|=29 nucleo=(13, 9, 5, 1, 1) valore=0
+  |nucleo|=29 nucleo=(11, 7, 4, 4, 1, 1, 1) valore=0
+  |nucleo|=29 nucleo=(11, 7, 3, 2, 2, 1, 1, 1, 1) valore=0
+  |nucleo|=29 nucleo=(10, 6, 5, 3, 2, 2, 1) valore=0
+  |nucleo|=29 nucleo=(10, 6, 3, 3, 3, 1, 1, 1, 1) valore=0
+  |nucleo|=29 nucleo=(9, 5, 5, 2, 2, 2, 1, 1, 1, 1) valore=0
+  |nucleo|=29 nucleo=(9, 5, 3, 2, 2, 2, 2, 1, 1, 1, 1) valore=0
+  |nucleo|=29 nucleo=(7, 6, 4, 3, 3, 2, 1, 1, 1, 1) valore=0
+  |nucleo|=29 nucleo=(7, 4, 4, 4, 2, 2, 2, 1, 1, 1, 1) valore=0
+  |nucleo|=29 nucleo=(5, 3, 3, 3, 3, 2, 2, 2, 2, 1, 1, 1, 1) valore=0
+  |nucleo|=34 nucleo=(14, 10, 6, 2, 2) valore=0
+  |nucleo|=34 nucleo=(14, 10, 6, 2, 1, 1) valore=0
+  |nucleo|=34 nucleo=(13, 9, 5, 4, 2, 1) valore=0
+  |nucleo|=34 nucleo=(13, 9, 5, 3, 2, 1, 1) valore=0
+  |nucleo|=34 nucleo=(12, 8, 5, 5, 2, 2) valore=0
+  |nucleo|=34 nucleo=(12, 8, 4, 4, 2, 2, 2) valore=0
+  |nucleo|=34 nucleo=(12, 8, 4, 3, 3, 2, 1, 1) valore=0
+  |nucleo|=34 nucleo=(12, 8, 4, 2, 2, 2, 1, 1, 1, 1) valore=0
+  |nucleo|=34 nucleo=(11, 7, 6, 4, 3, 1, 1, 1) valore=0
+  |nucleo|=34 nucleo=(11, 7, 4, 4, 3, 2, 2, 1) valore=0
+  |nucleo|=34 nucleo=(10, 7, 7, 4, 4, 1, 1) valore=0
+  |nucleo|=34 nucleo=(10, 6, 6, 3, 3, 3, 1, 1, 1) valore=0
+  |nucleo|=34 nucleo=(10, 6, 6, 3, 3, 2, 1, 1, 1, 1) valore=0
+  |nucleo|=34 nucleo=(10, 6, 5, 3, 3, 3, 1, 1, 1, 1) valore=0
+  |nucleo|=34 nucleo=(10, 6, 4, 4, 4, 2, 2, 2) valore=0
+  |nucleo|=34 nucleo=(10, 6, 3, 3, 2, 2, 2, 2, 1, 1, 1, 1) valore=0
+  |nucleo|=34 nucleo=(9, 7, 6, 4, 3, 2, 2, 1) valore=0
+  |nucleo|=34 nucleo=(9, 6, 6, 3, 3, 3, 1, 1, 1, 1) valore=0
+  |nucleo|=34 nucleo=(8, 8, 5, 5, 2, 2, 1, 1, 1, 1) valore=0
+  |nucleo|=34 nucleo=(8, 7, 5, 4, 3, 3, 2, 1, 1) valore=0
+  |nucleo|=34 nucleo=(8, 7, 5, 4, 2, 2, 2, 1, 1, 1, 1) valore=0
+  |nucleo|=34 nucleo=(8, 6, 5, 3, 2, 2, 2, 2, 1, 1, 1, 1) valore=0
+  |nucleo|=34 nucleo=(8, 5, 5, 4, 3, 3, 2, 1, 1, 1, 1) valore=0
+  |nucleo|=34 nucleo=(7, 7, 4, 4, 2, 2, 2, 2, 1, 1, 1, 1) valore=0
+  |nucleo|=34 nucleo=(7, 5, 5, 5, 3, 3, 3, 1, 1, 1) valore=0
+  |nucleo|=34 nucleo=(7, 5, 4, 3, 3, 2, 2, 2, 2, 1, 1, 1, 1) valore=0
+  |nucleo|=34 nucleo=(6, 6, 4, 4, 4, 2, 2, 2, 1, 1, 1, 1) valore=0
+  |nucleo|=34 nucleo=(6, 5, 4, 4, 3, 2, 2, 2, 2, 1, 1, 1, 1) valore=0
+  |nucleo|=34 nucleo=(6, 4, 3, 3, 3, 3, 2, 2, 2, 2, 1, 1, 1, 1) valore=0
+  |nucleo|=34 nucleo=(5, 5, 3, 3, 3, 3, 2, 2, 2, 2, 1, 1, 1, 1) valore=0
+  |nucleo|=39 nucleo=(15, 11, 7, 3, 3) valore=0
+  |nucleo|=39 nucleo=(15, 11, 7, 3, 1, 1, 1) valore=0
+  |nucleo|=39 nucleo=(14, 10, 6, 3, 3, 1, 1, 1) valore=0
+  |nucleo|=39 nucleo=(13, 9, 5, 3, 3, 3, 1, 1, 1) valore=0
+  |nucleo|=39 nucleo=(13, 9, 5, 2, 2, 2, 2, 1, 1, 1, 1) valore=0
+  |nucleo|=39 nucleo=(12, 8, 7, 5, 4, 2, 1) valore=0
+  |nucleo|=39 nucleo=(12, 8, 6, 5, 3, 2, 2, 1) valore=0
+  |nucleo|=39 nucleo=(12, 8, 4, 4, 3, 2, 2, 1, 1, 1, 1) valore=0
+  |nucleo|=39 nucleo=(12, 8, 4, 3, 2, 2, 2, 2, 1, 1, 1, 1) valore=0
+  |nucleo|=39 nucleo=(11, 7, 7, 4, 4, 2, 2, 2) valore=0
+  |nucleo|=39 nucleo=(11, 7, 6, 4, 3, 2, 2, 1, 1, 1, 1) valore=0
+  |nucleo|=39 nucleo=(11, 7, 5, 4, 4, 3, 2, 2, 1) valore=0
+  |nucleo|=39 nucleo=(11, 7, 5, 4, 3, 3, 2, 1, 1, 1, 1) valore=0
+  |nucleo|=39 nucleo=(11, 7, 5, 4, 2, 2, 2, 2, 1, 1, 1, 1) valore=0
+  |nucleo|=39 nucleo=(11, 7, 3, 3, 3, 2, 2, 2, 2, 1, 1, 1, 1) valore=0
+  |nucleo|=39 nucleo=(9, 9, 6, 6, 3, 3, 1, 1, 1) valore=0
+  |nucleo|=39 nucleo=(9, 8, 6, 5, 3, 2, 2, 1, 1, 1, 1) valore=0
+  |nucleo|=39 nucleo=(9, 6, 6, 4, 4, 4, 2, 2, 2) valore=0
+  |nucleo|=39 nucleo=(9, 6, 6, 3, 3, 2, 2, 2, 2, 1, 1, 1, 1) valore=0
+  |nucleo|=39 nucleo=(8, 8, 5, 5, 3, 3, 3, 1, 1, 1, 1) valore=0
+  |nucleo|=39 nucleo=(8, 7, 5, 4, 4, 3, 2, 2, 1, 1, 1, 1) valore=0
+  |nucleo|=39 nucleo=(8, 5, 5, 3, 3, 3, 2, 2, 2, 2, 1, 1, 1, 1) valore=0
+  |nucleo|=39 nucleo=(7, 6, 5, 5, 4, 3, 3, 2, 1, 1, 1, 1) valore=0
+  |nucleo|=39 nucleo=(7, 4, 4, 3, 3, 3, 3, 2, 2, 2, 2, 1, 1, 1, 1) valore=0
+  |nucleo|=39 nucleo=(5, 5, 5, 3, 3, 3, 3, 2, 2, 2, 2, 1, 1, 1, 1) valore=0
+  |nucleo|=44 nucleo=(16, 12, 8, 4, 3, 1) valore=0
+  |nucleo|=44 nucleo=(16, 12, 8, 4, 2, 1, 1) valore=0
+  |nucleo|=44 nucleo=(16, 12, 8, 4, 1, 1, 1, 1) valore=0
+  |nucleo|=44 nucleo=(15, 11, 7, 4, 4, 1, 1, 1) valore=0
+  |nucleo|=44 nucleo=(15, 11, 7, 3, 2, 2, 1, 1, 1, 1) valore=0
+  |nucleo|=44 nucleo=(14, 10, 6, 5, 3, 2, 1, 1, 1, 1) valore=0
+  |nucleo|=44 nucleo=(14, 10, 6, 4, 3, 3, 2, 1, 1) valore=0
+  |nucleo|=44 nucleo=(13, 9, 6, 6, 3, 3, 2, 1, 1) valore=0
+  |nucleo|=44 nucleo=(13, 9, 6, 6, 3, 3, 1, 1, 1, 1) valore=0
+  |nucleo|=44 nucleo=(13, 9, 5, 5, 3, 3, 3, 1, 1, 1) valore=0
+  |nucleo|=44 nucleo=(13, 9, 5, 5, 2, 2, 2, 2, 1, 1, 1, 1) valore=0
+  |nucleo|=44 nucleo=(12, 8, 8, 5, 5, 2, 2, 2) valore=0
+  |nucleo|=44 nucleo=(12, 8, 6, 5, 3, 3, 3, 1, 1, 1, 1) valore=0
+  |nucleo|=44 nucleo=(12, 8, 5, 5, 4, 3, 3, 2, 1, 1) valore=0
+  |nucleo|=44 nucleo=(12, 8, 4, 4, 4, 2, 2, 2, 2, 1, 1, 1, 1) valore=0
+  |nucleo|=44 nucleo=(11, 9, 8, 6, 5, 3, 2) valore=0
+  |nucleo|=44 nucleo=(11, 7, 7, 4, 4, 3, 2, 2, 1, 1, 1, 1) valore=0
+  |nucleo|=44 nucleo=(10, 10, 7, 7, 4, 4, 1, 1) valore=0
+  |nucleo|=44 nucleo=(10, 9, 7, 6, 4, 3, 2, 2, 1) valore=0
+  |nucleo|=44 nucleo=(10, 8, 7, 5, 4, 3, 3, 2, 1, 1) valore=0
+  |nucleo|=44 nucleo=(10, 8, 7, 5, 4, 2, 2, 2, 1, 1, 1, 1) valore=0
+  |nucleo|=44 nucleo=(10, 7, 7, 4, 4, 2, 2, 2, 2, 1, 1, 1, 1) valore=0
+  |nucleo|=44 nucleo=(10, 6, 6, 4, 4, 4, 2, 2, 2, 1, 1, 1, 1) valore=0
+  |nucleo|=44 nucleo=(10, 6, 5, 4, 4, 3, 2, 2, 2, 2, 1, 1, 1, 1) valore=0
+  |nucleo|=44 nucleo=(10, 6, 4, 3, 3, 3, 3, 2, 2, 2, 2, 1, 1, 1, 1) valore=0
+  |nucleo|=44 nucleo=(9, 8, 6, 5, 4, 4, 3, 2, 2, 1) valore=0
+  |nucleo|=44 nucleo=(9, 7, 6, 4, 4, 4, 2, 2, 2, 1, 1, 1, 1) valore=0
+  |nucleo|=44 nucleo=(9, 7, 6, 4, 3, 3, 2, 2, 2, 2, 1, 1, 1, 1) valore=0
+  |nucleo|=44 nucleo=(8, 8, 5, 5, 5, 3, 3, 3, 1, 1, 1, 1) valore=0
+  |nucleo|=44 nucleo=(8, 6, 6, 6, 4, 4, 4, 2, 2, 2) valore=0
+  |nucleo|=44 nucleo=(8, 5, 5, 5, 3, 3, 3, 2, 2, 2, 2, 1, 1, 1, 1) valore=0
+  |nucleo|=44 nucleo=(8, 4, 4, 4, 3, 3, 3, 3, 2, 2, 2, 2, 1, 1, 1, 1) valore=0
+  |nucleo|=44 nucleo=(7, 7, 6, 5, 5, 4, 3, 3, 2, 1, 1) valore=0
+  |nucleo|=44 nucleo=(7, 5, 4, 4, 3, 3, 3, 3, 2, 2, 2, 2, 1, 1, 1, 1) valore=0
+  |nucleo|=44 nucleo=(6, 5, 5, 4, 3, 3, 3, 3, 2, 2, 2, 2, 1, 1, 1, 1) valore=0
+  |nucleo|=49 nucleo=(17, 13, 9, 5, 3, 2) valore=0
+  |nucleo|=49 nucleo=(17, 13, 9, 5, 2, 2, 1) valore=0
+  |nucleo|=49 nucleo=(15, 11, 7, 6, 4, 3, 1, 1, 1) valore=0
+  |nucleo|=49 nucleo=(15, 11, 7, 4, 4, 3, 2, 2, 1) valore=0
+  |nucleo|=49 nucleo=(14, 10, 7, 7, 4, 4, 1, 1, 1) valore=0
+  |nucleo|=49 nucleo=(14, 10, 6, 6, 3, 3, 3, 1, 1, 1, 1) valore=0
+  |nucleo|=49 nucleo=(14, 10, 6, 4, 3, 2, 2, 2, 2, 1, 1, 1, 1) valore=0
+  |nucleo|=49 nucleo=(13, 9, 9, 6, 6, 3, 3) valore=0
+  |nucleo|=49 nucleo=(13, 9, 8, 6, 5, 3, 2, 2, 1) valore=0
+  |nucleo|=49 nucleo=(13, 9, 7, 6, 4, 3, 3, 2, 1, 1) valore=0
+  |nucleo|=49 nucleo=(13, 9, 5, 5, 5, 3, 3, 3, 1, 1, 1) valore=0
+  |nucleo|=49 nucleo=(13, 9, 5, 4, 3, 3, 2, 2, 2, 2, 1, 1, 1, 1) valore=0
+  |nucleo|=49 nucleo=(11, 10, 8, 7, 5, 4, 2, 1, 1) valore=0
+  |nucleo|=49 nucleo=(11, 8, 8, 5, 5, 3, 3, 3, 1, 1, 1) valore=0
+  |nucleo|=49 nucleo=(11, 8, 8, 5, 5, 2, 2, 2, 2, 1, 1, 1, 1) valore=0
+  |nucleo|=49 nucleo=(11, 7, 7, 4, 4, 4, 2, 2, 2, 2, 1, 1, 1, 1) valore=0
+  |nucleo|=49 nucleo=(10, 8, 7, 5, 4, 4, 3, 2, 2, 1, 1, 1, 1) valore=0
+  |nucleo|=49 nucleo=(9, 8, 6, 5, 5, 4, 3, 3, 2, 1, 1, 1, 1) valore=0
+  |nucleo|=49 nucleo=(9, 8, 6, 5, 3, 3, 3, 2, 2, 2, 2, 1, 1, 1, 1) valore=0
+  |nucleo|=49 nucleo=(9, 7, 6, 6, 5, 4, 4, 3, 2, 2, 1) valore=0
+  |nucleo|=49 nucleo=(9, 6, 6, 6, 4, 4, 4, 2, 2, 2, 1, 1, 1, 1) valore=0
+  |nucleo|=49 nucleo=(9, 6, 6, 5, 4, 4, 3, 2, 2, 2, 2, 1, 1, 1, 1) valore=0
+  |nucleo|=49 nucleo=(7, 7, 7, 5, 5, 5, 3, 3, 3, 1, 1, 1, 1) valore=0
+  |nucleo|=49 nucleo=(7, 6, 4, 4, 4, 3, 3, 3, 3, 2, 2, 2, 2, 1, 1, 1, 1) valore=0
+  |nucleo|=49 nucleo=(6, 6, 5, 4, 4, 3, 3, 3, 3, 2, 2, 2, 2, 1, 1, 1, 1) valore=0
+
+== (b) s(r(kappa)) = 0 mod 5 per i 5-nuclei di taglia = 4 mod 5, taglia <= 200 ==
+(b) nuclei<=200: 14340; con taglia=4 mod 5: ok=2860 fail=0
+5-nuclei di taglia<=200 da serie generatrice: 14340  di taglia=4 mod 5: 2860

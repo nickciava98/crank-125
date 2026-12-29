@@ -1,0 +1,5 @@
+index check (theta_i(H) within T_i, T_i covered): bad = 0
+24 partizioni 1575 classi 25 valori [63]
+49 partizioni 173525 classi 25 valori [6941]
+74 partizioni 7089500 classi 25 valori [283580]
+python3 sigma25_articolo.py 8  93.60s user 0.32s system 791% cpu 11.869 total

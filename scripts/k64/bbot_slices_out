@@ -1,0 +1,6 @@
+classi S mod 25 con [q^S]C^2 ≡ 0 (mod 25) per ogni S ≤ 1300 : [23]
+pezzo |κ''| ≡ 0: residui mod 25 sui totali S ≡ 23 (mod 25): [0, 5, 10, 15, 20]
+pezzo |κ''| ≡ 1: residui mod 25 sui totali S ≡ 23 (mod 25): [0, 5, 10, 15, 20]
+pezzo |κ''| ≡ 2: residui mod 25 sui totali S ≡ 23 (mod 25): [0, 5, 10, 15, 20]
+pezzo |κ''| ≡ 3: residui mod 25 sui totali S ≡ 23 (mod 25): [0, 5, 10, 15, 20]
+pezzo |κ''| ≡ 4: residui mod 25 sui totali S ≡ 23 (mod 25): [0]

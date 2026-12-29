@@ -1,0 +1,20 @@
+t = 7 z = 8 riempimenti 21 segmenti 13 m (2 blocchi) = 63
+classe C1 d = 2 forme 39 A = 7
+classe C0 d = 1 forme 40 A = 14
+classe DL d = 2 forme 19 A = 7
+classe DR d = 2 forme 19 A = 7
+riquadri d(A+1): {'C1': 16, 'C0': 15, 'D': 32}
+modelli a due blocchi valutati 40473 discordanze forme/stringhe 0
+C1 massimo ordinate fuori dalle eccezioni 58 <= m = 63 True
+C0 massimo ordinate fuori dalle eccezioni 62 <= m = 63 True
+    eccezione (('L0', 'vuota'), (0,), 92, 'c = 0: |M| non = 1 mod z')
+    eccezione (('L0', 'vuota'), (1,), 76, 'K = 1')
+    eccezione (('L0', 'q5'), (0,), 73, 'c = 0: |M| non = 1 mod z')
+    eccezione (('L0', 'q6'), (0,), 73, 'c = 0: |M| non = 1 mod z')
+D: firme sinistre 105 destre 27 coppie oltre m 167 realizzabili oltre m 0 massimo realizzabile 42 <= m = 63
+U: contesti 100 oltre m 3
+    U oltre m ('L=0 | R=K', 15, 3) esiste solo per K = 0
+    U oltre m ('L=0 | R=K-1', 50, 39) esiste solo per K = 1
+    U oltre m ('L=1 | R=K', 50, 39) esiste solo per K = 1
+U: peggiore fra quelli entro m ('L>=2 e-inf | R=K', 19, 39)
+ESITO ogni cella ha al piu |C|/t ordinate per ogni K >= 2

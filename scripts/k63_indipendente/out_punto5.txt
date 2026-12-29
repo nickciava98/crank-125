@@ -1,0 +1,14 @@
+multiset {si+ji^2} = c + j{0,1,1,4,4}: PASS
+  j=1 psi= {1: (1+0j), 2: (-0.618034+0j), 3: (0.618034+0j), 4: (-1-0j)}
+  j=2 psi= {1: (1+0j), 2: (1.618034-0j), 3: (-1.618034+0j), 4: (-1-0j)}
+  j=3 psi= {1: (1+0j), 2: (1.618034+0j), 3: (-1.618034+0j), 4: (-1-0j)}
+  j=4 psi= {1: (1+0j), 2: (-0.618034+0j), 3: (0.618034-0j), 4: (-1-0j)}
+psi_j(-k) = -psi_j(k) (=> only odd characters, E_1 exists): PASS
+prod (1-q^5n)^5/(1-q^n) == sum a5(n) q^n, n<=400: PASS
+sum d r_d = 24  sum (N/d) r_d = 0  weight = 2.0
+  order at cusp 1/1: 0
+  order at cusp 1/5: 1
+(5/2)|v|^2 = 1  w.v = 8
+A4* norms mod 2: [Fraction(0, 1), Fraction(4, 5), Fraction(6, 5), Fraction(6, 5), Fraction(4, 5)] -> Q on (1/25)A4* in (1/625)Z: level 625
+G=Gamma0(625) cap Gamma1(5): [PSL2:G]=1500, Sturm k=5: 625
+G=Gamma0(15625) cap Gamma1(5): [PSL2:G]=37500, Sturm k=5: 15625

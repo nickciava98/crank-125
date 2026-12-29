@@ -1,0 +1,6 @@
+nb=2 pesi=None indice 5: |Aut(L)| = 28800; elementi di ordine 5: 624
+classe (0,) rapp. (0, 0): ordine 5 con traslazione intera 24, con f 0
+classe (1,) rapp. (0, 1): ordine 5 con traslazione intera 24, con f 0
+classe (2,) rapp. (0, 2): ordine 5 con traslazione intera 24, con f 24 (muovono i residui 24)
+classe (3,) rapp. (0, 3): ordine 5 con traslazione intera 24, con f 16 (muovono i residui 16)
+classe (4,) rapp. (0, 4): ordine 5 con traslazione intera 24, con f 24 (muovono i residui 24)

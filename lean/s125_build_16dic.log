@@ -1,0 +1,9 @@
+'Crank.K125.S125.s125_check' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Crank.K125.S125.s125_check._native.native_decide.ax_1_1]
+'Crank.K125.S125.a5_ok' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Crank.K125.S125.a5_ok._native.native_decide.ax_1_1]
+lake env lean   168.12s user 1.31s system 28% cpu 9:50.24 total

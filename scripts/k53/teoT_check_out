@@ -1,0 +1,9 @@
+(i)  dissezione di 1/E: True
+(ii) Ramanujan u^-1 - 11 - u = E1^6/(q E5^6): True
+(iii) E1 u = -E5^5 q (u-2)^2 (mod 5): True
+     Psi^6 u^4 = 4 E5^48 q^4 (u-2)^14 (mod 5): True
+(iv) pezzo r=0: W = [3, 2, 2], W.(1,2,4) mod 5 = 0
+(iv) pezzo r=1: W = [3, 2, 2], W.(1,2,4) mod 5 = 0
+(iv) pezzo r=2: W = [3, 2, 2], W.(1,2,4) mod 5 = 0
+(iv) pezzo r=3: W = [3, 2, 2], W.(1,2,4) mod 5 = 0
+     totale: W = [2, 3, 3], W.(1,2,4) mod 5 = 0

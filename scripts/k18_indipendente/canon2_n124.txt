@@ -1,0 +1,13 @@
+T 10 00 reach=2 c=0 N=0
+T 01 00 reach=2 c=0 N=0
+T 11 00 reach=2 c=0 N=0
+T 10 10 reach=2 c=0 N=0
+T 01 10 reach=2 c=0 N=0
+T 11 10 reach=2 c=0 N=0
+T 10 01 reach=2 c=0 N=0
+T 01 01 reach=2 c=0 N=0
+T 11 01 reach=2 c=0 N=0
+T 10 11 reach=2 c=0 N=0
+T 01 11 reach=2 c=0 N=0
+T 11 11 reach=2 c=0 N=0
+SUMMARY canon s=2 n=124 reachable_labeled=12 canonical=12 time=0.0s

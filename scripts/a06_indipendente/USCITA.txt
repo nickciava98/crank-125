@@ -1,0 +1,50 @@
+a06 - verifica indipendente di a05_DEFINIZIONI_CA.md (punto 8), 09/12/2026
+Codice scritto da zero leggendo solo a05_DEFINIZIONI_CA.md.
+
+Programmi
+- s_py.py  (Python, n piccoli): enumera W_n, raggruppa per identificatore di cella (L, R, pezzi, parola con i pezzi
+  sostituiti da '*'), ordina i membri per chiave, assegna s, calcola l'impronta sha256.
+- s_c.c / s_c (C, 8 thread): DFS su tutte le parole; su ogni parola controlla F non vuoto e copertura esatta dei
+  pezzi; le parole coi pezzi tutti a '1' sono i rappresentanti, per ciascuno enumera tutti i riempimenti e su ogni
+  membro ricalcola L, R e pezzi (devono coincidere). Classi = somma sulle celle di (m - V[r]) (uguale al conteggio di
+  Comp; l'ordine per chiave non serve alle classi, quindi in C non e' implementato).
+- dump_lines.py: riscrive le righe "x s(x)\n" su stdout; passate a `shasum -a 256` danno le stesse impronte.
+Uscite grezze: py_t*_n*.txt, c_t*_n*.txt (+ .time).
+
+Risultati (max ordinate/m ridotto; C lo stampa non ridotto, es. 57/63)
+t=7  n=23: celle 96;        max 19/21 (0.904762); celle con >m ordinate 0
+           classi [6445, 6445, 6444, 6445, 6445, 6444, 6445] (somma 45113 = |E_n|)
+           sha256 55617ef71a754f0eb72a697ad8ddc6bd0970181c7df9b9b79f4fd652af195a4c
+t=7  n=31: celle 4717;      max 19/21; >m 0
+           classi [310209, 310210, 310210, 310209, 310209, 310210, 310210] (somma 2171467)
+           sha256 f61e848027c19cf0fc84f2420ecffe55c812f04250984cae8beda0186a8410ae
+t=7  n=39: celle 227811;    max 19/21; >m 0
+           classi 7 x 14614710 (somma 102302970)
+t=7  n=47: celle 10828800;  max 19/21; >m 0
+           classi 7 x 686771746 (somma 4807402222)  -> UGUALI, come richiesto
+t=11 n=19: celle 3;         max 47/55 (0.854545); >m 0
+           classi [571, 570, 571, 570, 570, 571, 571, 570, 570, 571, 570] (somma 6275)
+           sha256 87f9dfbc337a0a4eb936e75324e0bb5163c8900321000f97b4d74e158fb99169
+t=11 n=29: celle 248;       max 38/55 (0.690909); >m 0
+           classi 11 x 75225 (somma 827475)
+           sha256 355842b582969b4ef2b91bc582f5ef852a7411ecec732003d5c8cc52182dabdb
+t=11 n=39: celle 32196;     max 38/55; >m 0
+           classi 11 x 9300270 (somma 102302970)  -> UGUALI, come richiesto
+
+Controlli (tutti superati, 0 anomalie in ogni caso)
+- somma delle taglie delle celle = parole enumerate = F(n+1) (46368, 2178309, 102334155, 4807526976; 6765, 832040);
+- F(w) mai vuoto; ogni pezzo coperto esattamente da una sottoparola;
+- tutti i membri di una cella hanno stessi L, R e pezzi (Python: ogni gruppo ha esattamente la taglia del prodotto
+  N(.); C: ricalcolo su ogni membro di ogni cella);
+- nessuna cella con piu' di m ordinate, nessun residuo oltre m volte; |C| divisibile per t;
+- numero di ordinate = p(n) (1255, 6842, 31185, 124754; 490, 4565): Psi e' una biiezione con le partizioni;
+- Python e C coincidono su celle, max e classi per i quattro n piccoli.
+
+Tempi (8 thread, macchina condivisa): C n=39 ~1,0 s ciascuno, t=7 n=47 52,6 s; Python t=7 n=31 25,5 s,
+t=11 n=29 9,3 s, gli altri < 1 s.
+
+Letture delle definizioni (nessuna ambiguita' che cambi il risultato)
+- crank mod t: residuo non negativo in {0..t-1} anche per crank negativi;
+- chiave: confronto di stringhe Python; due sottoparole distinte della stessa somma non sono mai l'una prefisso
+  dell'altra, quindi l'ordine e' ben definito;
+- crank con omega>0: le parti 1 non sono mai > omega, quindi mu conta le parti t_i+2 > a.

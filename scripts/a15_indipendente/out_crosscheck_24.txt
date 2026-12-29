@@ -1,0 +1,6 @@
+member automaton: 196416 words n=1..24, mismatches 0
+n=4: cells 1, signature classes 1, automaton==brute: True
+n=9: cells 7, signature classes 6, automaton==brute: True
+n=14: cells 46, signature classes 22, automaton==brute: True
+n=19: cells 357, signature classes 31, automaton==brute: True
+n=24: cells 3325, signature classes 31, automaton==brute: True

@@ -1,0 +1,18 @@
+1) F25 su W_24: 75025 parole; esiti (orbita, spostamenti etichette): {(25, ((1, 0), (0, 1))): 75025}
+2) n = 124 totale 59425114757512643212875125 = F(n+1): True | nessuna finestra: 0 | una sola: 1734001479117989609472000 = (K+1) F(24)^K F(25): True | tutte le classi = 0 mod 125: True
+   livello 5: una sola finestra 35303692060125 = (K+1) 3^K 5: True | nessuna: 0
+2) n = 249 totale 7896325826131730509282738943634332893686268675876375 = F(n+1): True | nessuna finestra: 0 | una sola: 743312229558264402741425323037506196515848192000 = (K+1) F(24)^K F(25): True | tutte le classi = 0 mod 125: True
+   livello 5: una sola finestra 59824832307654382397520750 = (K+1) 3^K 5: True | nessuna: 0
+2) n = 374 totale 1049252690665646467530632231274619718410203796555123147644873726135009824265250 = F(n+1): True | nessuna finestra: 0 | una sola: 238976037764937672221164979238443270029703811755775948565986970435584000 = (K+1) F(24)^K F(25): True | tutte le classi = 0 mod 125: True
+   livello 5: una sola finestra 76033348464169713639960499077357663375 = (K+1) 3^K 5: True | nessuna: 0
+3) n = 124 una finestra finestre di livello 25 = 1 orbita 125 spostamenti ((1, 0, 0), (0, 1, 0), (0, 0, 1)) : 1250
+3) n = 124 uniforme finestre di livello 25 = 1 orbita 125 spostamenti ((1, 0, 0), (0, 1, 0), (0, 0, 1)) : 133
+3) n = 124 uniforme finestre di livello 25 = 2 orbita 125 spostamenti ((1, 0, 0), (0, 1, 0), (0, 0, 1)) : 1196
+3) n = 124 uniforme finestre di livello 25 = >=3 orbita 125 spostamenti ((1, 0, 0), (0, 1, 0), (0, 0, 1)) : 3671
+3) n = 249 una finestra finestre di livello 25 = 1 orbita 125 spostamenti ((1, 0, 0), (0, 1, 0), (0, 0, 1)) : 1250
+3) n = 249 uniforme finestre di livello 25 = 1 orbita 125 spostamenti ((1, 0, 0), (0, 1, 0), (0, 0, 1)) : 2
+3) n = 249 uniforme finestre di livello 25 = 2 orbita 125 spostamenti ((1, 0, 0), (0, 1, 0), (0, 0, 1)) : 16
+3) n = 249 uniforme finestre di livello 25 = >=3 orbita 125 spostamenti ((1, 0, 0), (0, 1, 0), (0, 0, 1)) : 4982
+4) gens(3) = F125: True | gens(2) = F25: True
+   conteggio a n = 624, livello 125: una sola finestra True | nessuna: 0
+   gens(4) su 40 parole uniformi di 624: orbite Counter({625: 40})

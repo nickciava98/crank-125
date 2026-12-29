@@ -1,0 +1,9 @@
+|R1'| ≡ 2·x0 mod 5 per K <= 40: discordanze 0
+K=0: |R1'| = 37, x0 = 1, fibre (n,k) 8 di cui con conteggio ≢ 0 mod 5: 8
+K=1: |R1'| = 679, x0 = 7, fibre (n,k) 21 di cui con conteggio ≢ 0 mod 5: 20
+K=2: |R1'| = 4990, x0 = 35, fibre (n,k) 35 di cui con conteggio ≢ 0 mod 5: 31
+K=3: |R1'| = 22625, x0 = 140, fibre (n,k) 50 di cui con conteggio ≢ 0 mod 5: 43
+K=4: |R1'| = 80160, x0 = 490, fibre (n,k) 68 di cui con conteggio ≢ 0 mod 5: 58
+K=5: |R1'| = 227447, x0 = 1541, fibre (n,k) 84 di cui con conteggio ≢ 0 mod 5: 70
+K=8: |R1'| = 2738625, x0 = 31465, fibre (n,k) 137 di cui con conteggio ≢ 0 mod 5: 118
+K=13: |R1'| = 45919125, x0 = 2011905, fibre (n,k) 233 di cui con conteggio ≢ 0 mod 5: 185

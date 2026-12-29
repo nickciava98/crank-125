@@ -1,0 +1,10 @@
+t=11 N=183 D=5: nuclei 36339317, |R1(t)(N)| = 29778904368276160878, mod t = 0
+  primo 33554291: zeri 0
+  primo 33554159: zeri 0
+t=11 N=183 D=5: zeri delle somme di caratteri (due primi): 0 su 214358881
+forme equidistribuite (a_1..a_D, j, u, v): 0
+con u = v = 0: 0
+
+real	37m24.230s
+user	14m46.704s
+sys	0m34.722s

@@ -1,0 +1,7 @@
+B 4 n 4 automa vs definizione: discordanze 0
+B 4 n 9 automa vs definizione: discordanze 0
+B 4 n 14 automa vs definizione: discordanze 0
+B 4 n 19 automa vs definizione: discordanze 0
+B 4 n 24 automa vs definizione: discordanze 0
+B 4 n 24 classi di s_B su E_n {0: 14690, 1: 14690, 2: 14690, 3: 14690, 4: 14690}
+B 4 n 29 classi di s_B su E_n {0: 165495, 1: 165495, 2: 165495, 3: 165495, 4: 165495}

@@ -1,0 +1,33 @@
+\begin{lemma}[count congruences]\label{lem:CC}
+Let $t$ be prime, $t^3\mid p(n)$, and $s=a\cdot c+b\cdot m$ as in Computational result~\ref{cr:G} with $t$ in place
+of $5$. Write $a=a^0+t\alpha$, $b=b^0+t\beta$ with $0\le a^0_r,b^0_r<t$, $s^0=a^0\cdot c+b^0\cdot m$ (an integer),
+$s'=\alpha\cdot c+\beta\cdot m$, $X_v=\{\lambda\vdash n:\ s^0(\lambda)\equiv v\pmod t\}$ and
+$e(\lambda)=\lfloor(s^0(\lambda)\bmod t^2)/t\rfloor$. If $s$ is equidistributed modulo $t^2$ on $P_n$, then
+$\sum_{\lambda\in X_v}(e(\lambda)+s'(\lambda))^k\equiv0\pmod t$ for every $v$ and $k=1,\dots,t-1$.
+\end{lemma}
+\begin{proof}
+On $X_v$ we have $s\bmod t^2=v+t\,((e+s')\bmod t)$, so $\#\{\lambda\in X_v:\ e+s'\equiv u\}=N_{v+tu}=p(n)/t^2\equiv0
+\pmod t$, and $\sum_{X_v}(e+s')^k\equiv\sum_uu^kN_{v+tu}\equiv0$.
+\end{proof}
+
+For $k=1,2$ the conditions are affine and quadratic in $(\alpha,\beta)$, with coefficients the moments modulo $t$ of
+$(c,m)$ on the cells $X_v$ weighted by $e$ and $e^2$; they are computed exactly modulo $t$ (cores by enumeration,
+quotients by generating functions), once for all $t^{2t-1}$ lifts of a pair $(a^0,b^0)$. Galois conjugation reduces
+the exact test further: $k=1+th$ maps the lifts of $(a^0,b^0)$ to themselves by $(\alpha,\beta)\mapsto
+(\alpha,\beta)+h(a^0,b^0)$, and $k\in\{1,\dots,t-1\}$ maps the lifts of $(a^0,b^0)$ onto those of $(ka^0,kb^0)$.
+On the case $t=5$, $n=124$ the conditions are satisfied by the $480\,000$ statistics of Computational
+result~\ref{cr:G} modulo $25$ and violated by all $910$ false zeros of a single prime; the reduced exact test
+recovers exactly the $480\,000$. There every true zero has $a^0=0$; the branches used for $a^0\ne0$ (the slice
+$\alpha_{i_0}=0$ and the layout of the lifted evaluations) are checked separately against direct evaluation and against
+the Galois identity, at $t=5$ and $t=7$.
+
+\begin{compresult}[Theorem G for $343$]\label{cr:G343}
+No statistic $a\cdot c+b\cdot m$ ($c$ the $7$-core charges, $m$ the sizes of the $7$-quotient, $a,b\in(\Z/343)^7$) is
+equidistributed modulo $343$ on $P_{2301}$; already modulo $49$ none is. At level $7$, $79\,548$ pairs $(a^0,b^0)$
+survive (multisets $b^0$); Lemma~\ref{lem:CC} with $k\le2$ excludes all lifts of $78\,036$ of them; the remaining
+$1\,512$ pairs ($252$ orbit representatives) are decided on every lift: each lift is evaluated in $\F_{P_1}$, and
+its zeros there (about $1/P_1$ of them, as for random values) are nonzero in $\F_{P_2}$. The filter was recomputed
+from scratch by an independent implementation, with the same $1\,512$ surviving pairs and the same solution counts;
+the exact decision of the lifts has one implementation (the lemma, the symmetry reduction and $36$ sample lifts were
+checked independently).
+\end{compresult}

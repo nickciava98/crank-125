@@ -1,0 +1,2 @@
+n <= 40: discordanze 0; negativo 40
+OK

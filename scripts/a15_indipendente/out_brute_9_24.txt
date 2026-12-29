@@ -1,0 +1,4 @@
+{'n': 9, 'W': 55, 'cells': 7, 'invalid': 3, 'E': 25, 's_classes_on_E': None, 'ordered': 30, 'claim3_mismatch': 0, 'K_classes_on_ordered': [6, 6, 6, 6, 6]}
+{'n': 14, 'W': 610, 'cells': 46, 'invalid': 2, 'E': 475, 's_classes_on_E': None, 'ordered': 135, 'claim3_mismatch': 0, 'K_classes_on_ordered': [27, 27, 27, 27, 27]}
+{'n': 19, 'W': 6765, 'cells': 357, 'invalid': 0, 'E': 6275, 's_classes_on_E': [1255, 1255, 1255, 1255, 1255], 'ordered': 490, 'claim3_mismatch': 0, 'K_classes_on_ordered': [98, 98, 98, 98, 98]}
+{'n': 24, 'W': 75025, 'cells': 3325, 'invalid': 0, 'E': 73450, 's_classes_on_E': [14690, 14690, 14690, 14690, 14690], 'ordered': 1575, 'claim3_mismatch': 0, 'K_classes_on_ordered': [315, 315, 315, 315, 315]}

@@ -1,0 +1,12 @@
+M=3: |B_fixed| = 10, classi di t: [2, 2, 2, 2, 2], equidistribuita: True
+M=8: |B_fixed| = 135, classi di t: [27, 27, 27, 27, 27], equidistribuita: True
+M=13: |B_fixed| = 895, classi di t: [179, 179, 179, 179, 179], equidistribuita: True
+M=18: |B_fixed| = 4405, classi di t: [881, 881, 881, 881, 881], equidistribuita: True
+M=23: |B_fixed| = 17550, classi di t: [3510, 3510, 3510, 3510, 3510], equidistribuita: True
+M=28: |B_fixed| = 61280, classi di t: [12256, 12256, 12256, 12256, 12256], equidistribuita: True
+M=33: |B_fixed| = 192195, classi di t: [38439, 38439, 38439, 38439, 38439], equidistribuita: True
+M=38: |B_fixed| = 556570, classi di t: [111314, 111314, 111314, 111314, 111314], equidistribuita: True
+M=2: |B_fixed| = 5, classi di t: [1, 1, 1, 1, 1], equidistribuita: True
+M=7: |B_fixed| = 85, classi di t: [17, 17, 17, 17, 17], equidistribuita: True
+M=4: |B_fixed| = 20, classi di t: [4, 4, 4, 4, 4], equidistribuita: True
+M=9: |B_fixed| = 200, classi di t: [40, 40, 40, 40, 40], equidistribuita: True

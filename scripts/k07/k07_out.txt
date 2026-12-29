@@ -1,0 +1,16 @@
+N=124 J=2 |e|<=3: 1420 products
+  P=2147482501 d=25: 4 candidates left
+  P=2147482501 d=5: 0 candidates left
+exact survivors (equidistributed mod 125 at N=124): 0 []
+N=124 J=3 |e|<=3: 59710 products
+  P=2147482501 d=25: 146 candidates left
+  P=2147482501 d=5: 0 candidates left
+exact survivors (equidistributed mod 125 at N=124): 0 []
+N=99 J=3 |e|<=3: 59710 products
+  P=2147482501 d=25: 146 candidates left
+  P=2147482501 d=5: 0 candidates left
+exact survivors (equidistributed mod 125 at N=99): 0 []
+N=74 J=3 |e|<=3: 59710 products
+  P=2147482501 d=25: 146 candidates left
+  P=2147482501 d=5: 0 candidates left
+exact survivors (equidistributed mod 125 at N=74): 0 []

@@ -1,0 +1,67 @@
+V20 - verifica indipendente del Teorema M (16/12/2026). Codice scritto da zero; letto solo DEFINIZIONI.md.
+Esito: nessun controesempio trovato. Tutti e cinque i punti sono CONFERMATI. La prova regge, con le precisazioni
+elencate in fondo (obiezioni 1-6).
+
+PUNTI
+1. Enumerazione diretta (enum.c): CONFERMATO.
+   Si contano le partizioni p(24)=1575, p(49)=173525 e p(74)=7089500. Quoziente dall'abaco con B=5*ceil(l/5),
+   nucleo ottenuto facendo scorrere le perle, crank contando le celle per contenuto j-i.
+   - |lambda| = |nucleo| + 5*sum|lambda_r|: 0 eccezioni.
+   - c(lambda) = c(nucleo): 0 eccezioni.
+   - S_b uniforme: 720 vettori b su 3125, cioè 16 multinsiemi, esattamente quelli dell'elenco, a n=24, 49 e 74.
+   - (b) per tutti i 720 b: ognuna delle 25 classi (c, S_b) vale p(n)/25 (63, 6941, 283580) a n=24, 49 e 74.
+2. Funzione generatrice esatta (gf.py): CONFERMATO.
+   Prodotto C(x)*prod P(y^b x^5) in Z[y]/(y^5-1), interi Python, su tutti i 126 multinsiemi e per n=24,49,...,1024
+   (41 valori).
+   - Buoni: esattamente i 16 dell'elenco.
+   - I 110 multinsiemi non buoni falliscono a ogni n provato, già a n=24.
+   - I conteggi per classe coincidono con l'enumerazione a 24, 49 e 74 per tutti i 126.
+3. Criterio finito del passo 5 e identità del passo 4: CONFERMATO.
+   - prod_b g(w^b z) = 1 - 11z^5 - z^10 in Q(w).
+   - N_m = 0 per ogni m = 4 (mod 5): vale per 16 multinsiemi, gli stessi del punto 2. Per tutti i 16 K=2;
+     sui 126 multinsiemi K vale 2:35, 3:56, 4:26, 5:8, 6:1.
+   - Fattorizzazione intera del passo 4, F = E(x^5)^5 R(x^5)^6/E(x^25)^6 * N(z)/(1-11z^5-z^10)^K, controllata come
+     serie fino a x^120 in Q(w) per tutti i 126 (fattorizza.py).
+   - Passo 2 (sum_lambda y^S_b = 5[x^N]F): identità esatta in Z[y]/(y^5-1), per tutti i 126 multinsiemi e n<=524.
+4. 5-dissezione E(q) = E(q^25)(R(q^5)^-1 - q - q^2 R(q^5)): CONFERMATO in interi fino a q^600.
+5. Lemmi usati dalla prova: CONFERMATO.
+   - a5(5j+4) = 5 a5(j) per 5j+4 <= 600.
+   - 5-nuclei enumerati dalle cariche dell'abaco (cores.c): il numero per taglia coincide con a5(m) per m<=600.
+   - Il crank di GKS è equidistribuito sui 5-nuclei di OGNI singola taglia m = 4 (mod 5), m<=600. Nessuna taglia
+     non = 4 (mod 5) risulta equidistribuita.
+
+AMBIGUITÀ RISOLTE
+- Etichetta dei fili (B multiplo di 5): l'enunciato dipende solo dal multinsieme, perché prod_r P(y^{b_r}x^5) è
+  simmetrico. Una permutazione dei fili non cambia nulla.
+- Segno del contenuto (j-i oppure i-j): manda c in -c, quindi l'equidistribuzione non cambia.
+- La scala b -> u*b (u unità mod 5) manda la lista in sé (esempio: 2*{0,1,1,2,3} = {0,1,2,2,4}). La traslazione
+  b -> b+t invece no: Sum|lambda_r| non è costante.
+- 720 = 8 multinsiemi con una coppia ripetuta x 60 permutazioni + 8 con due coppie x 30.
+
+OBIEZIONI ALLA PROVA (nessuna fatale)
+1. Passo 2: a5(5j+4) = 5a5(j) è usato senza prova. È noto (Garvan-Kim-Stanton; Hirschhorn), ma va citato o dedotto.
+   Si deduce anche dal passo 3, applicato a 1/E(x).
+2. Passo 2 -> (a): manca il passaggio da «sum w^S = 0» a «equidistribuita». I conteggi c_s sono interi e
+   1, w, w^2, w^3 sono una base di Q(w), quindi sum c_s w^s = 0 implica c_s tutti uguali; i coniugati w^k seguono
+   da soli. Va scritto.
+3. Passo 4: la «serie in x^5» è E(x^5)^5 R(x^5)^6 / E(x^25)^6. Va scritta esplicitamente, con termine noto 1 e
+   coefficienti razionali (serve al passo 5). 1/(1-11z^5-z^10)^K è anch'essa una serie in x^5, perché z^5 = x^5 R(x^5)^5.
+4. Passo 5, «solo se»: regge, ma manca il lemma di indipendenza. La parte con esponenti = 4 (mod 5) vale
+   x^4 R^4 * sum_k N_{5k+4} (tR(t)^5)^k, con t = x^5. Poiché tR(t)^5 = t + O(t^2), le potenze sono linearmente
+   indipendenti su Q(w), e i due fattori invertibili non cambiano la conclusione. Va scritto: è il cuore del «solo
+   se». Nota: in pratica ogni multinsieme non buono fallisce già a n=24.
+5. Parte (b): «c dipende solo dal nucleo» non basta. Servono due fatti:
+   (i) un 5-uncino di bordo ha contenuti consecutivi, quindi aggiunge 1 a ogni r_k, e Δc = 1+2-2-1 = 0;
+   (ii) c è equidistribuito sui 5-nuclei di ogni taglia fissata m = 4 (mod 5). È GKS, e va citato nella forma per
+   taglia, non sommato su n.
+   Con (i) e (ii), il numero di λ con (c, S_b) = (s, t) vale (1/5)·#{λ: S_b = t}. Quindi (b) vale a ogni n dove S_b è
+   equidistribuito, e non solo «per ogni n»: in fatti (b) è equivalente ad (a) n per n.
+6. Precisazione di forma: il «per ogni n = 24 (mod 25)» dell'enunciato coincide con [x^N]F = 0 per ogni
+   N = 4 (mod 5), N >= 4. La dissezione copre tutti gli N, quindi non resta scoperto nessun caso piccolo.
+
+RILANCIO (cartella scripts/k57_indipendente/, al più 1 core ciascuno)
+  cc -O2 -o enum enum.c && for n in 24 49 74; do ./enum $n > hist_$n.txt; done     # ~8 s
+  cc -O2 -o cores cores.c && ./cores > cores_tab.txt                                  # ~1 s
+  python3 analizza_enum.py .            # punto 1 -> out_enum.txt
+  python3 gf.py . 1024                  # punti 2,3,4,5 -> out_gf.txt (~45 s; 524: ~15 s)
+  python3 fattorizza.py                 # fattorizzazione passo 4 -> out_fattorizza.txt (~17 s)

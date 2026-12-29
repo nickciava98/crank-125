@@ -1,0 +1,26 @@
+nb=3 pesi=[0, 1, 2] indice 25: |Aut(L)| = 24000 = {2: 6, 3: 1, 5: 3}, generatori 5
+classe (0, 0): orbita del centro 1500, stabilizzatore di ordine 16 = {2: 4}
+classe (1, 2): orbita del centro 3000, stabilizzatore di ordine 8 = {2: 3}
+classe (2, 4): orbita del centro 3000, stabilizzatore di ordine 8 = {2: 3}
+classe (3, 1): orbita del centro 3000, stabilizzatore di ordine 8 = {2: 3}
+classe (4, 3): orbita del centro 3000, stabilizzatore di ordine 8 = {2: 3}
+classe (1, 1): orbita del centro 1500, stabilizzatore di ordine 16 = {2: 4}
+classe (2, 3): orbita del centro 3000, stabilizzatore di ordine 8 = {2: 3}
+classe (3, 0): orbita del centro 3000, stabilizzatore di ordine 8 = {2: 3}
+classe (4, 2): orbita del centro 3000, stabilizzatore di ordine 8 = {2: 3}
+classe (0, 4): orbita del centro 3000, stabilizzatore di ordine 8 = {2: 3}
+classe (2, 2): orbita del centro 1500, stabilizzatore di ordine 16 = {2: 4}
+classe (3, 4): orbita del centro 3000, stabilizzatore di ordine 8 = {2: 3}
+classe (4, 1): orbita del centro 3000, stabilizzatore di ordine 8 = {2: 3}
+classe (0, 3): orbita del centro 3000, stabilizzatore di ordine 8 = {2: 3}
+classe (1, 0): orbita del centro 3000, stabilizzatore di ordine 8 = {2: 3}
+classe (3, 3): orbita del centro 1500, stabilizzatore di ordine 16 = {2: 4}
+classe (4, 0): orbita del centro 3000, stabilizzatore di ordine 8 = {2: 3}
+classe (0, 2): orbita del centro 3000, stabilizzatore di ordine 8 = {2: 3}
+classe (1, 4): orbita del centro 3000, stabilizzatore di ordine 8 = {2: 3}
+classe (2, 1): orbita del centro 3000, stabilizzatore di ordine 8 = {2: 3}
+classe (4, 4): orbita del centro 1500, stabilizzatore di ordine 16 = {2: 4}
+classe (0, 1): orbita del centro 3000, stabilizzatore di ordine 8 = {2: 3}
+classe (1, 3): orbita del centro 3000, stabilizzatore di ordine 8 = {2: 3}
+classe (2, 0): orbita del centro 3000, stabilizzatore di ordine 8 = {2: 3}
+classe (3, 2): orbita del centro 3000, stabilizzatore di ordine 8 = {2: 3}

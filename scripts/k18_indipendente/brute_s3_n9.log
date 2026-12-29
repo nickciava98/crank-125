@@ -1,0 +1,2 @@
+s3 n 9 tables 216 brute total 382500 mismatches 0
+python3 brute_s3.py 9  103.88s user 0.61s system 77% cpu 2:15.18 total

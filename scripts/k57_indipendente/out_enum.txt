@@ -1,0 +1,12 @@
+n=24 p(n)=1575 p(n)%25=0 bad_size=0 bad_crank_core=0
+  good b: 720  multisets: 16  == list: True  extra=[] missing=[]
+  joint (c,S_b) uniform for 720/720 good b; failures []
+  crank distribution: [315, 315, 315, 315, 315]
+n=49 p(n)=173525 p(n)%25=0 bad_size=0 bad_crank_core=0
+  good b: 720  multisets: 16  == list: True  extra=[] missing=[]
+  joint (c,S_b) uniform for 720/720 good b; failures []
+  crank distribution: [34705, 34705, 34705, 34705, 34705]
+n=74 p(n)=7089500 p(n)%25=0 bad_size=0 bad_crank_core=0
+  good b: 720  multisets: 16  == list: True  extra=[] missing=[]
+  joint (c,S_b) uniform for 720/720 good b; failures []
+  crank distribution: [1417900, 1417900, 1417900, 1417900, 1417900]

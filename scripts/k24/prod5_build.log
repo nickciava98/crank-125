@@ -1,0 +1,40 @@
+⚠ [18250/18257] Replayed Crank.K125.Eval
+warning: Crank/K125/Eval.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18251/18257] Ran Crank.K125.Eval:irArts
+warning: Crank/K125/Eval.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18252/18257] Replayed Crank.K125.Series
+warning: Crank/K125/Series.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18253/18257] Ran Crank.K125.Series:irArts
+warning: Crank/K125/Series.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [18254/18257] Built Crank.K125.Prod5 (13s)
+✔ [18256/18257] Built Crank.K125.Prod5C124 (534s)
+Build completed successfully (18257 jobs).
+real 556.45
+user 538.24
+sys 10.14
+⚠ [18250/18257] Replayed Crank.K125.Eval
+warning: Crank/K125/Eval.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18251/18257] Ran Crank.K125.Eval:irArts
+warning: Crank/K125/Eval.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18252/18257] Replayed Crank.K125.Series
+warning: Crank/K125/Series.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18253/18257] Ran Crank.K125.Series:irArts
+warning: Crank/K125/Series.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [18256/18257] Built Crank.K125.Prod5C99 (404s)
+Build completed successfully (18257 jobs).
+real 412.24
+user 372.92
+sys 8.89
+⚠ [18250/18257] Replayed Crank.K125.Eval
+warning: Crank/K125/Eval.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18251/18257] Ran Crank.K125.Eval:irArts
+warning: Crank/K125/Eval.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18252/18257] Replayed Crank.K125.Series
+warning: Crank/K125/Series.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18253/18257] Ran Crank.K125.Series:irArts
+warning: Crank/K125/Series.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [18256/18257] Built Crank.K125.Prod5C74 (264s)
+Build completed successfully (18257 jobs).
+real 271.32
+user 231.18
+sys 9.57

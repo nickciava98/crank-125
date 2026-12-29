@@ -1,0 +1,22 @@
+⚠ [18250/18255] Built Crank.K125.S125Box (37s)
+warning: Crank/K125/S125Box.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18251/18255] Ran Crank.K125.S125Box:irArts
+warning: Crank/K125/S125Box.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [18252/18255] Built Crank.K125.S125 (301s)
+⚠ [18254/18255] Built Crank.K125.LemmaN (491s)
+warning: Crank/K125/LemmaN.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: Crank/K125/LemmaN.lean:256:0: 'Crank.K125.LemmaN.lemmaN' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [18255/18255] Ran Crank.K125.LemmaN:irArts
+warning: Crank/K125/LemmaN.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+Build completed successfully (18255 jobs).
+'Crank.K125.S125.s125_check' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Crank.K125.S125.s125_check._native.native_decide.ax_1_1]
+'Crank.K125.S125.a5_ok' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Crank.K125.S125.a5_ok._native.native_decide.ax_1_1]
+'Crank.K125.S125.box_covers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Crank.K125.LemmaN.lemmaN' depends on axioms: [propext, Classical.choice, Quot.sound]
+( lake build Crank.K125.S125Box Crank.K125.LemmaN Crank.K125.S125 && lake env)  2.15s user 8.26s system 1% cpu 10:20.53 total

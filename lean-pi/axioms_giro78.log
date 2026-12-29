@@ -1,0 +1,48 @@
+info: Pi/AbacusAxioms.lean:5:0: 'Abacus.isCore_iff_flush' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Pi/AbacusAxioms.lean:6:0: 'Abacus.isCoreExact_iff_flush' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Pi/AbacusAxioms.lean:7:0: 'Abacus.sum_betaSet' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Pi/AbacusAxioms.lean:8:0: 'Abacus.Phi_charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Pi/AbacusAxioms.lean:9:0: 'Abacus.size2_Phi' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Pi/AbacusAxioms.lean:10:0: 'Abacus.Phi_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Pi/AbacusAxioms.lean:11:0: 'Abacus.exists_of_finset' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Pi/AbacusAxioms.lean:12:0: 'Abacus.Phi_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Pi/AbacusAxioms.lean:13:0: 'Abacus.Phi_bijective' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Pi/AbacusAxioms.lean:14:0: 'Abacus.coreEquiv_size2' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Pi/AbacusAxioms.lean:15:0: 'Abacus.coresOfSize' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Pi/AbacusAxioms.lean:16:0: 'Abacus.mem_coresN' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Pi/AbacusAxioms.lean:17:0: 'Abacus.sum_coreSet_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Pi/AbacusAxioms.lean:18:0: 'Abacus.ofBeta_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Pi/AbacusAxioms.lean:19:0: 'Abacus.core_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Pi/AbacusAxioms.lean:20:0: 'Abacus.quot_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Pi/AbacusAxioms.lean:21:0: 'Abacus.Phi_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Pi/AbacusAxioms.lean:22:0: 'Abacus.card_eq_core_add_quot' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Pi/AbacusAxioms.lean:23:0: 'Abacus.littlewood_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Pi/AbacusAxioms.lean:24:0: 'Abacus.littlewood_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Pi/AbacusAxioms.lean:25:0: 'Abacus.littlewood_bijective' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Pi/AbacusAxioms.lean:26:0: 'Free.sigma_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Pi/AbacusAxioms.lean:27:0: 'Free.size_sigma' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Pi/AbacusAxioms.lean:28:0: 'Free.sigma_pow_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Pi/AbacusAxioms.lean:29:0: 'Free.sigma_pow_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Pi/AbacusAxioms.lean:30:0: 'Pi.size2_thetaC' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Pi/AbacusAxioms.lean:31:0: 'Pi.crank_thetaC' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Pi/AbacusAxioms.lean:32:0: 'Pi.thetaC_thetaInv' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Pi/AbacusAxioms.lean:33:0: 'Pi.thetaInv_thetaC' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Pi/AbacusAxioms.lean:34:0: 'Abacus.thetaCores' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Pi/AbacusAxioms.lean:35:0: 'Pi.genFun_mul_E1s' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Pi/AbacusAxioms.lean:36:0: 'Pi.coeff_invE' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Pi/AbacusAxioms.lean:37:0: 'Pi.step2_count' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Pi.cert0G._native.native_decide.ax_1_1,
+ Pi.cert0H._native.native_decide.ax_1_1,
+ Pi.cert1G._native.native_decide.ax_1_1,
+ Pi.cert1H._native.native_decide.ax_1_1,
+ Pi.cert2G._native.native_decide.ax_1_1,
+ Pi.cert2H._native.native_decide.ax_1_1,
+ Pi.cert3G._native.native_decide.ax_1_1,
+ Pi.cert3H._native.native_decide.ax_1_1,
+ Pi.cert4G._native.native_decide.ax_1_1,
+ Pi.cert4H._native.native_decide.ax_1_1]
+info: Pi/AbacusAxioms.lean:38:0: 'Pi.card_vecs_5m4' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (18358 jobs).
+lake build Pi Pi.AbacusAxioms  17.59s user 9.91s system 132% cpu 20.821 total

@@ -1,0 +1,1 @@
+M = 40: 656 coefficienti (alpha = 1..4, r = 0..3, m <= 40), 656 non nulli; discordanze 0; controllo negativo (c_2, c_3 scambiati): 328 discordanze

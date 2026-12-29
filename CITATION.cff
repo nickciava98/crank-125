@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "A crank modulo 125 for the partitions: code, certificates and Lean 4 proofs"
+type: software
+authors:
+  - family-names: Ciavarella
+    given-names: Niccolò
+    orcid: "https://orcid.org/0000-0002-6519-4163"
+license: Apache-2.0
+version: 1.0.0

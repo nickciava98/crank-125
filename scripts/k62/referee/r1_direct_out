@@ -1,0 +1,11 @@
+Lemma N per enumerazione, k <= 44, 5 non | k: discordanze []
+pi a torre costante: [1, 1, 2, 3, 5, 2, 6, 5, 7]
+K=0 |R1'|=37 coppie equidistribuite 0/16
+K=1 |R1'|=679 coppie equidistribuite 0/16
+K=2 |R1'|=4990 coppie equidistribuite 16/16
+K=3 |R1'|=22625 coppie equidistribuite 16/16
+K=4 |R1'|=80160 coppie equidistribuite 16/16
+K=5 |R1'|=227447 coppie equidistribuite 0/16
+K=6 |R1'|=580940 coppie equidistribuite 0/16
+K=7 |R1'|=1303830 coppie equidistribuite 16/16
+K=8 |R1'|=2738625 coppie equidistribuite 16/16

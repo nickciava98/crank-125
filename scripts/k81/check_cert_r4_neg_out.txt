@@ -1,0 +1,3 @@
+/tmp/neg_r4G.json r 4 G relazioni 87 non valide 0 orbite discordi 16 -> FAIL
+/tmp/neg_r4G_empty.json r 4 G relazioni 0 non valide 0 orbite discordi 832 -> FAIL
+QUALCHE FAIL

@@ -1,0 +1,66 @@
+VERIFICA INDIPENDENTE k14 — V6 e V7 (12/12/2026)
+Letto solo k14_DEFINIZIONI.md. Codice scritto da zero in questa cartella. 1 core, OMP/VECLIB=1.
+Primi usati: P1=536870501, P2=536865001, P3=536863001 (tutti = 1 mod 125, < 2^29);
+per i controlli esatti di V6: q1..q4 = 4611686018427387847, ...817, ...787, ...761 (62 bit).
+
+========================================================================================
+V6 — prodotti alla Dyson, taglia 5                                     ESITO: CONFERMATA
+========================================================================================
+Cosa: per ogni e in {-5..5}^7 con somma 1, D_e(z)=[q^N]F_e mod z^25-1, N=74,99,124.
+Come (v6.c): D_e ha coefficienti interi, quindi
+  - 25 coefficienti uguali  <=> D_e(zeta25)=0 e D_e(zeta5)=0;
+  - equidistribuito mod 5   <=> D_e(zeta5)=0.
+  Valutazione in F_P con w di ordine 5 e 25: log F_e = sum_n q^n/n * sum_j e_j sum_{m|n} (n/m) w^{jm},
+  esponenziale con la ricorrenza n a_n = sum_k (k L_k) a_{n-k}. Un valore non nullo in F_P prova D_e(zeta)!=0.
+  Gli zeri a w5 sono solo candidati: confermati in modo ESATTO (v6exact.c) calcolando D_e mod (z^5-1) per
+  prodotto diretto dei fattori (1-z^j q^k)^(-e_j) modulo 4 primi da 62 bit. Limite: ogni |coefficiente| <=
+  [q^124] prod(1-q^k)^(-35) = 9.98e53 (2^179.4); prodotto dei 4 primi ~2^248 > 2*limite, quindi uguaglianza
+  dei 5 coefficienti modulo tutti e 4 i primi = uguaglianza in Z.
+Controlli su casi piccoli (check_v6_small.py): crank di Dyson calcolato sulle partizioni n=2..14 = coefficienti
+  esatti di F_e(Dyson) mod z^25-1: OK. 25 vettori e casuali, N=0..14: 750 valutazioni di v6.c confrontate con il
+  polinomio esatto valutato mod P: 0 discrepanze.
+Numeri:
+  vettori = 902839 (conferma il conteggio)
+  N=74 : zeri a w5 = 402, zeri a w25 = 0
+  N=99 : zeri a w5 = 402, zeri a w25 = 0
+  N=124: zeri a w5 = 402, zeri a w25 = 0
+  stesso esito con P2 (file v6_P1.txt e v6_P2.txt identici); l'insieme dei 402 e' lo STESSO per i tre N (s124.txt).
+  Esatto: 402 x 3 = 1206 casi, tutti con i 5 coefficienti mod z^5-1 uguali, per ciascuno dei 4 primi.
+  Nessun D_e e' zero a w25 => D_e(zeta25)!=0 per tutti i 902839 vettori e i tre N: nessuno equidistribuito mod 25
+  (prova rigorosa: valore non nullo in F_P).
+  Dyson e=(0,0,1,-1,1,0,0) e' fra i 402; c0 esatto = 1417900, 33845975, 568388100 = p(N)/5.
+  Controllo negativo: e=(1,0,..,0), (0,0,0,1,0,0,0) danno eq=0.
+Tempo: screening 16 s per primo; controllo esatto < 1 s.
+
+========================================================================================
+V7 — statistiche lineari s=a.c+b.m mod 125 su P_124                   ESITO: CONFERMATA
+========================================================================================
+Cosa: nessuna (a,b), a=(0,a1..a4) mod 125, b in (Z/125)^5, rende s equidistribuita mod 125 su P_124.
+Modello (v7lib.py, controllato a forza bruta): abaco con B=5*ceil(l/5) perle come da definizioni.
+  check_v7_small.py: per n=0..26, enumerando le partizioni, |lambda|=|c|+5|m| sempre, e il multinsieme
+  delle coppie (c, vettore m) coincide con quello del modello nucleo/quoziente (peso prod p(m_r)): OK.
+  p(124)=2841940500, divisibile per 125.
+  check_v7_c.py: distribuzione completa di s mod 125 a n=24, forza bruta = modello (20 (a,b) casuali): OK;
+  a n=124, 12 (a,b) casuali: vettore esatto dei conteggi (Python) valutato a w5,w25,w125 = v7.c: 0 discrepanze su 36.
+Come (v7.c): S(w)=sum_M C_a[M] Q_b[M], C_a[M]=sum_{|c|=124-5M} w^{a.c} (1165 nuclei, la somma dei
+  quozienti torna p(124)), Q_b[M]=[y^M] prod_r sum_m p(m) w^{b_r m} y^m. S dipende da b solo come multinsieme.
+  Equidistribuzione mod 125 <=> S(zeta5)=S(zeta25)=S(zeta125)=0 (conteggi interi, coniugati di Galois).
+  Livello 5: esatto (vettore intero dei conteggi mod z^5-1) su 625 a x 126 multinsiemi.
+  Livello 25: screening in F_P su tutti gli a mod 25 (390625) x multinsiemi mod 25 compatibili col livello 5,
+    poi conferma ESATTA di ogni candidato con il vettore intero dei conteggi mod z^25-1 (totale = p(124) controllato).
+  Livello 125: le coppie equidistribuite mod 125 si riducono a coppie buone mod 25; le unita' u mod 125
+    (s -> u s) permettono di prendere un solo rappresentante per orbita delle unita' mod 25; per ognuno tutti
+    i sollevamenti a mod 125 (625) x multinsiemi b mod 125 compatibili; valutazione in F_P a w125.
+Numeri:
+  livello 5 : coppie (a mod 5, multinsieme b mod 5) equidistribuite = 2860 su 78750
+  livello 25: candidati in F_P = 480000; confermati esatti = 480000; tutti con a = 0 mod 5  (conferma il controllo atteso)
+  livello 125: rappresentanti = 24000; sollevamenti controllati = 38 593 750 000;
+    zeri di S(w125) mod P1 = 75 (attesi per caso ~ 3.86e10/5.4e8 = 72);
+    riverificati con P2 e P3 (recheck125.py, e 3 a mano): tutti e 75 NON nulli mod P2 e mod P3 -> falsi zeri.
+  Quindi S(zeta125)!=0 per ogni (a,b) che passa i livelli 5 e 25 (e per le altre basta S(zeta5) o S(zeta25)!=0):
+  nessuna s_{a,b} equidistribuita mod 125 su P_124. Prova rigorosa: ogni esclusione poggia su un valore
+  non nullo in un campo finito (o su un conteggio intero esatto ai livelli 5/25).
+Tempo: livelli 5+25 ~42 s, livello 125 ~275 s (totale 5 min 17 s, 1 core); recheck < 1 s.
+
+File: v6.c v6exact.c check_v6_small.py v6_P1.txt v6_P2.txt s74/s99/s124.txt ex_*.txt
+      v7.c v7lib.py check_v7_small.py check_v7_c.py recheck125.py v7_full_P1.txt/.err/.time

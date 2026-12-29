@@ -1,0 +1,2 @@
+N = 119: zeri in F_p (due primi) = 256
+python3 run_zeros.py 119  114.80s user 0.88s system 73% cpu 2:37.80 total

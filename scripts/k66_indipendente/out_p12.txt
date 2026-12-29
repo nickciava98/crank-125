@@ -1,0 +1,46 @@
+K=0 K%5=0 |R1|=37 atteso 37 OK coppie equidistribuite: 0/16 
+   esempio (1,1): [8, 7, 7, 9, 6]
+K=1 K%5=1 |R1|=679 atteso 679 OK coppie equidistribuite: 0/16 
+   esempio (1,1): [134, 136, 137, 134, 138]
+K=2 K%5=2 |R1|=4990 atteso 4990 OK coppie equidistribuite: 16/16 
+   esempio (1,1): [998, 998, 998, 998, 998]
+K=3 K%5=3 |R1|=22625 atteso 22625 OK coppie equidistribuite: 16/16 
+K=4 K%5=4 |R1|=80160 atteso 80160 OK coppie equidistribuite: 16/16 
+K=5 K%5=0 |R1|=227632 atteso 227632 OK coppie equidistribuite: 0/16 
+   esempio (1,1): [45524, 45528, 45528, 45520, 45532]
+K=6 K%5=1 |R1|=584335 atteso 584335 OK coppie equidistribuite: 0/16 
+   esempio (1,1): [116876, 116866, 116861, 116876, 116856]
+K=7 K%5=2 |R1|=1328780 atteso 1328780 OK coppie equidistribuite: 16/16 
+K=8 K%5=3 |R1|=2851750 atteso 2851750 OK coppie equidistribuite: 16/16 
+K=9 K%5=4 |R1|=5674350 coppie equidistribuite: 16/16 
+K=10 K%5=0 |R1|=10903167 coppie equidistribuite: 0/16 
+K=11 K%5=1 |R1|=19824134 coppie equidistribuite: 0/16 
+K=12 K%5=2 |R1|=35210570 coppie equidistribuite: 16/16 
+K=13 K%5=3 |R1|=60064750 coppie equidistribuite: 16/16 
+K=14 K%5=4 |R1|=100565270 coppie equidistribuite: 16/16 
+K=15 K%5=0 |R1|=163393997 coppie equidistribuite: 0/16 
+K=16 K%5=1 |R1|=261578854 coppie equidistribuite: 0/16 
+K=17 K%5=2 |R1|=408646710 coppie equidistribuite: 16/16 
+K=18 K%5=3 |R1|=631093500 coppie equidistribuite: 16/16 
+K=19 K%5=4 |R1|=955667770 coppie equidistribuite: 16/16 
+K=20 K%5=0 |R1|=1432285949 coppie equidistribuite: 0/16 
+K=21 K%5=1 |R1|=2112956064 coppie equidistribuite: 0/16 
+K=22 K%5=2 |R1|=3089715030 coppie equidistribuite: 16/16 
+K=23 K%5=3 |R1|=4457215625 coppie equidistribuite: 16/16 
+K=24 K%5=4 |R1|=6381651430 coppie equidistribuite: 16/16 
+K=25 K%5=0 |R1|=9032800202 coppie equidistribuite: 0/16 
+K=26 K%5=1 |R1|=12697505665 coppie equidistribuite: 0/16 
+K=27 K%5=2 |R1|=17676845280 coppie equidistribuite: 16/16 
+K=28 K%5=3 |R1|=24457259125 coppie equidistribuite: 16/16 
+K=29 K%5=4 |R1|=33550034460 coppie equidistribuite: 16/16 
+K=30 K%5=0 |R1|=45772267169 coppie equidistribuite: 0/16 
+K=31 K%5=1 |R1|=61981065568 coppie equidistribuite: 0/16 
+K=32 K%5=2 |R1|=83503877460 coppie equidistribuite: 16/16 
+K=33 K%5=3 |R1|=111765361000 coppie equidistribuite: 16/16 
+K=34 K%5=4 |R1|=148899593470 coppie equidistribuite: 16/16 
+K=35 K%5=0 |R1|=197204069619 coppie equidistribuite: 0/16 
+K=36 K%5=1 |R1|=260077830849 coppie equidistribuite: 0/16 
+K=37 K%5=2 |R1|=341186982690 coppie equidistribuite: 16/16 
+K=38 K%5=3 |R1|=445830124750 coppie equidistribuite: 16/16 
+K=39 K%5=4 |R1|=579809956320 coppie equidistribuite: 16/16 
+K=40 K%5=0 |R1|=751303723351 coppie equidistribuite: 0/16 

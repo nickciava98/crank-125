@@ -1,0 +1,7 @@
+(1) m=0: |V(25m+24)|=25, a5(m)=1, 25 classi tutte = a5(m): True; negativo (crank,c1) uguale: False
+(1) m=1: |V(25m+24)|=25, a5(m)=1, 25 classi tutte = a5(m): True; negativo (crank,c1) uguale: False
+(1) m=2: |V(25m+24)|=50, a5(m)=2, 25 classi tutte = a5(m): True; negativo (crank,c1) uguale: False
+(1) m=3: |V(25m+24)|=75, a5(m)=3, 25 classi tutte = a5(m): True; negativo (crank,c1) uguale: False
+(2) n=24: 25 5-nuclei, celle di garvan25 25, valori [1]
+(2) n=49: 25 5-nuclei, celle di garvan25 25, valori [1]
+(2) n=74: 50 5-nuclei, celle di garvan25 25, valori [2]

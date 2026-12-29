@@ -1,0 +1,14 @@
+t=5 n=124: classes 28, classes with zeros 7, zero pairs (rep, b) 155; a with T_a = 0: 1 (every b is a zero for them)
+expanded zero pairs over all (a mod t, a_0 = 0; multiset b): 2860
+gt1+pairs_small t=5 n=74: expanded zero pairs over all (a mod t, a_0 = 0; multiset b): 2860
+g11 (streaming, pk.c) t=5 n=74: expanded zero pairs over all (a mod t, a_0 = 0; multiset b): 2860
+gt1+pairs_small t=7 n=96: expanded zero pairs over all (a mod t, a_0 = 0; multiset b): 79548
+g11 (streaming, pk.c) t=7 n=96: expanded zero pairs over all (a mod t, a_0 = 0; multiset b): 79548
+t=7 n=2301: classes 2295, classes with zeros 19, zero pairs (rep, b) 1754; a with T_a = 0: 1 (every b is a zero for them)
+expanded zero pairs over all (a mod t, a_0 = 0; multiset b): 79548
+ref  5 54: expanded zero pairs over all (a mod t, a_0 = 0; multiset b): 2620
+g11  5 54: expanded zero pairs over all (a mod t, a_0 = 0; multiset b): 2620
+ref  7 75: expanded zero pairs over all (a mod t, a_0 = 0; multiset b): 72072
+g11  7 75: expanded zero pairs over all (a mod t, a_0 = 0; multiset b): 72072
+ref  7 47: expanded zero pairs over all (a mod t, a_0 = 0; multiset b): 79590
+g11  7 47: expanded zero pairs over all (a mod t, a_0 = 0; multiset b): 79590

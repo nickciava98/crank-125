@@ -1,0 +1,10 @@
+res=0: |Aut(L')| = 28800, generatori 2
+isometrie affini integre che conservano la taglia: (ordine, esiste f con spostamento costante != 0) -> numero
+   (1, False) 1
+   (2, False) 51
+   (3, False) 20
+   (4, False) 60
+   (5, False) 24
+   (6, False) 60
+   (10, False) 24
+elementi di ordine 5 con una statistica lineare equidistribuita: 0

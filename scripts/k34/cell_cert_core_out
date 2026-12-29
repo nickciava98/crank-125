@@ -1,0 +1,14 @@
+n = 74, mode rw, B = 125, cells 1845, p(n) = 7089500: IMPOSSIBLE, a cell has 94459 = 1.6655 t partitions, more than a class
+n = 99, mode rw, B = 125, cells 2855, p(n) = 169229875: IMPOSSIBLE, a cell has 1871694 = 1.3825 t partitions, more than a class
+n = 124, mode rw, B = 125, cells 3125, p(n) = 2841940500: IMPOSSIBLE, a cell has 26998573 = 1.1875 t partitions, more than a class
+n = 224, mode rw, B = 125, cells 3125, p(n) = 29454549941750: no certificate
+n = 249, mode rw, B = 125, cells 3125, p(n) = 213636919820625: no certificate
+--- controls
+n = 24, mode rw, B = 25, cells 200, p(n) = 1575: no certificate
+n = 49, mode rw, B = 25, cells 825, p(n) = 173525: no certificate
+n = 99, mode rw, B = 25, cells 2855, p(n) = 169229875: no certificate
+n = 124, mode rw, B = 25, cells 3125, p(n) = 2841940500: no certificate
+n = 24, mode rw, B = 5, cells 200, p(n) = 1575: no certificate
+n = 124, mode rw, B = 5, cells 3125, p(n) = 2841940500: no certificate
+--- rm
+n = 99, mode rm, B = 125, cells 176520, p(n) = 169229875: no certificate

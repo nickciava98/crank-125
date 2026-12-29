@@ -1,0 +1,44 @@
+VERIFICA INDIPENDENTE k61 (16/12/2026) - codice scritto da zero: verifica.py (python3, solo interi esatti)
+
+Metodo
+- Serie: E_k col teorema pentagonale, inversa per ricorrenza, prodotti troncati (grado 1600 per p, 400 per a5/p5, 200 per x_k).
+  x_k = q^k E5^{6k+6}/E1^{6k+7} costruiti come x_{k+1} = q * x_k * E5^6/E1^6.
+- Mattoni controllati per enumerazione diretta: p(n) n<=25, a5(m) m<=20 col test dei ganci (nessun gancio multiplo di 5),
+  p5(w) w<=12 enumerando le 5-uple.
+- |A0(K)|, |B(M)| dalle definizioni (somme su w), divisibilita' per 5 di A0 asserita.
+
+Esiti
+1. PASS. K=M=0..60: |B| e |A0| coincidono con le combinazioni di x0..x4 e 25(|A0|+|B|)=p(25K+24) per ogni K.
+   K=0: |A0|=62, |B|=1, 25*63=1575=p(24). K=1 per enumerazione diretta (nuclei col test dei ganci, 5-uple enumerate):
+   |A0|=6434, |B|=507, 25*6941=173525=p(49). K=60: p(1524)=2888117177796744121961996863481080757250.
+2. PASS. x0(M)≡0 mod 5 per tutti gli M<=200 con M≡2,3,4 mod 5 (controllo: per M≡0,1 ci sono 68 casi non nulli mod 5).
+3. PASS. p5(w)≡0 mod 5 per 5∤w (w<=400). K<=40 con 5 | |A0(K)|: 26 valori (esclusi K=0,1,5,10,11,15,16,20,21,25,30,31,35,36,40).
+   Per tutti i 26: T_1..T_4 ≡0 mod 5; fra le 20 classi c mod 25 (5∤c) quelle con somma/5 ≢0 mod 5 sono fra 10 (K=2) e 20 (K=23,26),
+   mai zero. Dettaglio per K nelle righe [3] sotto.
+4. PASS. Enumerazione diretta delle triple (kappa,R,T) con nuclei dal test dei ganci:
+   |X0(M)| per M=0..7 = 1,7,35,140,490,1541,4480,12195 = x0(M). Rotazione ciclica di T: 0 punti fissi con T non vuoto
+   (atteso: T fisso => componenti uguali => ogni taglia in tutti e cinque).
+5. PASS. g(t) enumerato (t<=7) = coefficienti di E5/E1^5 (1,5,20,65,190,505,1260,2970). g(t)/5 ≡ σ3(t) mod 5 per 5∤t, t<=300.
+   Vettori in N^5 con somma k e min 0: C(k+4,4)-C(k-1,4), contati per enumerazione diretta per k<=20 e per formula fino a 50;
+   diviso 5 vale (k^3+5k)/6 per ogni 5∤k<=50.
+
+Output grezzo:
+[base] p(n) per enumerazione = serie, n<=25: True; p(24)=1575
+[base] a5(m) per test dei ganci = coeff. E5^5/E1, m<=20: True; a5[0..12]=[1, 1, 2, 3, 5, 2, 6, 5, 7, 5, 12, 6, 12]
+[base] p5(w) per enumerazione diretta delle 5-uple = 1/E1^5, w<=12: True
+[1] K=M=0..60: fallimenti [] -> PASS
+[1] K=0: |A0|=62 |B|=1 25*(sum)=1575 p(24)=1575
+[1] K=60: |A0|=92423905694248627179256955667865576585 |B|=23100781417621137699222918871377653705 p(1524)=2888117177796744121961996863481080757250
+[1] K=0 per enumerazione diretta: |A0|=62, |B|=1, x0(0)=1
+[1] K=1 per enumerazione diretta: |A0|=6434 (serie 6434), |B|=507 (serie 507), p(49)=173525
+[2] M<=200, M≡2,3,4 mod 5: x0 non ≡0 in [] -> PASS
+[2] (controllo) M≡0,1 con x0≢0 mod 5: 68 casi
+[3] p5(w)≡0 mod 5 per 5∤w, w<=400: True
+[3] K<=40 con 5 | |A0|: 26; con tutte T_c≡0 e almeno una classe mod 25 ≢0: 26; fallimenti [] -> PASS
+[3] classi mod 25 non nulle mod 5: K=2:nz25=10, K=3:nz25=11, K=4:nz25=14, K=6:nz25=17, K=7:nz25=15, K=8:nz25=17, K=9:nz25=17, K=12:nz25=17, K=13:nz25=16, K=14:nz25=15, K=17:nz25=17, K=18:nz25=14, K=19:nz25=14, K=22:nz25=16, K=23:nz25=20, K=24:nz25=17, K=26:nz25=20, K=27:nz25=17, K=28:nz25=15, K=29:nz25=16, K=32:nz25=15, K=33:nz25=19, K=34:nz25=15, K=37:nz25=15, K=38:nz25=16, K=39:nz25=18
+[3] K con 5∤|A0| (K<=40): [0, 1, 5, 10, 11, 15, 16, 20, 21, 25, 30, 31, 35, 36, 40]
+[4] |X0(M)| enumerato vs x0(M), M<=7: [(0, 1, 1), (1, 7, 7), (2, 35, 35), (3, 140, 140), (4, 490, 490), (5, 1541, 1541), (6, 4480, 4480), (7, 12195, 12195)] -> PASS
+[4] punti fissi della rotazione con T non vuoto: 0 -> PASS
+[5] g(t) enumerato t<=7: [1, 5, 20, 65, 190, 505, 1260, 2970]; serie E5/E1^5: [1, 5, 20, 65, 190, 505, 1260, 2970] -> True
+[5] g(t)/5 ≡ σ3(t) mod 5, 5∤t, t<=300: fallimenti [] -> PASS
+[5] vettori in N^5 somma k, min 0, /5 = (k^3+5k)/6, 5∤k, k<=50 (enumerazione diretta k<=20, inclusione-esclusione C(k+4,4)-C(k-1,4) fino a 50): fallimenti [] -> PASS

@@ -1,0 +1,8 @@
+*.bin
+*.npy
+*_surv.pkl
+ctrl25_exact.pkl
+ctrl_pairs_out.pkl
+__pycache__/
+cmom
+*.log

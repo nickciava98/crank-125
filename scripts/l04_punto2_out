@@ -1,0 +1,25 @@
+1) partizioni uniformi di 124: 2000 distinte 2000
+   decomposizione A C0 32 esito (orbita 125, spostamenti etichette, m' mod 5): (True, ((0, 0, None), (0, 1, None), (1, 0, None)), 0)
+   decomposizione A H 663 esito (orbita 125, spostamenti etichette, m' mod 5): (True, ((0, 0, 1), (0, 1, 0), (1, 0, 0)), 1)
+   decomposizione A H 757 esito (orbita 125, spostamenti etichette, m' mod 5): (True, ((0, 0, 2), (0, 2, 0), (1, 0, 0)), 2)
+   decomposizione A H 350 esito (orbita 125, spostamenti etichette, m' mod 5): (True, ((0, 0, 3), (0, 3, 0), (1, 0, 0)), 3)
+   decomposizione A H 37 esito (orbita 125, spostamenti etichette, m' mod 5): (True, ((0, 0, 4), (0, 4, 0), (1, 0, 0)), 4)
+   decomposizione A restoA 161 esito (orbita 125, spostamenti etichette, m' mod 5): None
+   decomposizione B H 663 esito (orbita 125, spostamenti etichette, m' mod 5): (True, ((0, 0, 1), (0, 1, 0), (1, 0, 0)), 1)
+   decomposizione B H 757 esito (orbita 125, spostamenti etichette, m' mod 5): (True, ((0, 0, 2), (0, 2, 0), (1, 0, 0)), 2)
+   decomposizione B H 350 esito (orbita 125, spostamenti etichette, m' mod 5): (True, ((0, 0, 3), (0, 3, 0), (1, 0, 0)), 3)
+   decomposizione B H 37 esito (orbita 125, spostamenti etichette, m' mod 5): (True, ((0, 0, 4), (0, 4, 0), (1, 0, 0)), 4)
+   decomposizione B coppie2 91 esito (orbita 125, spostamenti etichette, m' mod 5): (True, ((0, 0, 1), (0, 1, 0), (1, 0, 0)), 0)
+   decomposizione B residuo 102 esito (orbita 125, spostamenti etichette, m' mod 5): None
+2) n = 124 H campioni 200 distinti 200 esiti {(True, ((0, 0, 4), (0, 4, 0), (1, 0, 0)), 4): 46, (True, ((0, 0, 1), (0, 1, 0), (1, 0, 0)), 1): 53, (True, ((0, 0, 2), (0, 2, 0), (1, 0, 0)), 2): 44, (True, ((0, 0, 3), (0, 3, 0), (1, 0, 0)), 3): 57}
+2) n = 124 C0 campioni 200 distinti 200 esiti {(True, ((0, 0, None), (0, 1, None), (1, 0, None)), 0): 200}
+2) n = 124 C0const campioni 200 distinti 163 esiti {(True, ((0, 0, 1), (0, 1, 0), (1, 0, 0)), 0): 200}
+2) n = 124 coppie2 campioni 200 distinti 200 esiti {(True, ((0, 0, 1), (0, 1, 0), (1, 0, 0)), 0): 200}
+2) n = 249 H campioni 200 distinti 200 esiti {(True, ((0, 0, 3), (0, 3, 0), (1, 0, 0)), 3): 44, (True, ((0, 0, 2), (0, 2, 0), (1, 0, 0)), 2): 49, (True, ((0, 0, 4), (0, 4, 0), (1, 0, 0)), 4): 61, (True, ((0, 0, 1), (0, 1, 0), (1, 0, 0)), 1): 46}
+2) n = 249 C0 campioni 200 distinti 200 esiti {(True, ((0, 0, None), (0, 1, None), (1, 0, None)), 0): 200}
+2) n = 249 C0const campioni 200 distinti 198 esiti {(True, ((0, 0, 1), (0, 1, 0), (1, 0, 0)), 0): 200}
+2) n = 249 coppie2 campioni 200 distinti 200 esiti {(True, ((0, 0, 1), (0, 1, 0), (1, 0, 0)), 0): 200}
+3) 25-nuclei di 124, C0 campioni 200 distinti 200 esiti {(True, ((0, 0, None), (0, 1, None), (1, 0, None)), 0): 200}
+3) 25-nuclei di 124, C0const campioni 200 distinti 165 esiti {(True, ((0, 0, 1), (0, 1, 0), (1, 0, 0)), 0): 200}
+3) 25-nuclei di 124, coppie2 campioni 200 distinti 199 esiti {(True, ((0, 0, 1), (0, 1, 0), (1, 0, 0)), 0): 200}
+3) 25-nuclei di 124, residuo campioni 200 distinti 200 esiti {None: 200}

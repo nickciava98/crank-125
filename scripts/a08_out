@@ -1,0 +1,7 @@
+(2) ordinate di somma 24 = 1575 (p(24) = 1575) <= m1 = 3001: True
+    N_L = 4509 <= 1 + sum_(j<=22) p(j) = 4509; N_L * p(24) = 7101675 <= m2 = 225150025: True
+(1) n=24 p=1575 classi sigma25: min 63 max 63 uguali True
+(1) n=49 p=173525 classi sigma25: min 6941 max 6941 uguali True
+(3) n=49 celle con ordinate 1639, oltre m 0, peggiore 1575 ordinate in una cella a 1 blocchi
+(1) n=74 p=7089500 classi sigma25: min 283580 max 283580 uguali True
+(3) n=74 celle con ordinate 56082, oltre m 0, peggiore 1575 ordinate in una cella a 1 blocchi

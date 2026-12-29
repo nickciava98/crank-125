@@ -1,0 +1,1 @@
+{'n': 29, 'W': 832040, 'cells': 34448, 'invalid': 0, 'E': 827475, 's_classes_on_E': [165495, 165495, 165495, 165495, 165495], 'ordered': 4565, 'claim3_mismatch': 0, 'K_classes_on_ordered': [913, 913, 913, 913, 913]}

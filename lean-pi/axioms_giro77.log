@@ -1,0 +1,105 @@
+'Kron.lemmaK_T1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Kron.lemmaK_T2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pi.lemmaK_dissect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pi.propR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pi.propR_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pi.propR_vanish' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pi.coeff_Tk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pi.Bser_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pi.lemmaK_Bser' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pi.Aser_dissect' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Pi.cert0G._native.native_decide.ax_1_1,
+ Pi.cert0H._native.native_decide.ax_1_1,
+ Pi.cert1G._native.native_decide.ax_1_1,
+ Pi.cert1H._native.native_decide.ax_1_1,
+ Pi.cert2G._native.native_decide.ax_1_1,
+ Pi.cert2H._native.native_decide.ax_1_1,
+ Pi.cert3G._native.native_decide.ax_1_1,
+ Pi.cert3H._native.native_decide.ax_1_1,
+ Pi.cert4G._native.native_decide.ax_1_1,
+ Pi.cert4H._native.native_decide.ax_1_1]
+'Pi.Bser_dissect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pi.Vser_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Pi.cert0G._native.native_decide.ax_1_1,
+ Pi.cert0H._native.native_decide.ax_1_1,
+ Pi.cert1G._native.native_decide.ax_1_1,
+ Pi.cert1H._native.native_decide.ax_1_1,
+ Pi.cert2G._native.native_decide.ax_1_1,
+ Pi.cert2H._native.native_decide.ax_1_1,
+ Pi.cert3G._native.native_decide.ax_1_1,
+ Pi.cert3H._native.native_decide.ax_1_1,
+ Pi.cert4G._native.native_decide.ax_1_1,
+ Pi.cert4H._native.native_decide.ax_1_1]
+'Pi.Vser_div' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Pi.cert0G._native.native_decide.ax_1_1,
+ Pi.cert0H._native.native_decide.ax_1_1,
+ Pi.cert1G._native.native_decide.ax_1_1,
+ Pi.cert1H._native.native_decide.ax_1_1,
+ Pi.cert2G._native.native_decide.ax_1_1,
+ Pi.cert2H._native.native_decide.ax_1_1,
+ Pi.cert3G._native.native_decide.ax_1_1,
+ Pi.cert3H._native.native_decide.ax_1_1,
+ Pi.cert4G._native.native_decide.ax_1_1,
+ Pi.cert4H._native.native_decide.ax_1_1]
+'Pi.Vser_vanish' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Pi.cert0G._native.native_decide.ax_1_1,
+ Pi.cert0H._native.native_decide.ax_1_1,
+ Pi.cert1G._native.native_decide.ax_1_1,
+ Pi.cert1H._native.native_decide.ax_1_1,
+ Pi.cert2G._native.native_decide.ax_1_1,
+ Pi.cert2H._native.native_decide.ax_1_1,
+ Pi.cert3G._native.native_decide.ax_1_1,
+ Pi.cert3H._native.native_decide.ax_1_1,
+ Pi.cert4G._native.native_decide.ax_1_1,
+ Pi.cert4H._native.native_decide.ax_1_1]
+'Pi.psiJ_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pi.BserJ_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pi.VserJ_div' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Pi.cert0G._native.native_decide.ax_1_1,
+ Pi.cert0H._native.native_decide.ax_1_1,
+ Pi.cert1G._native.native_decide.ax_1_1,
+ Pi.cert1H._native.native_decide.ax_1_1,
+ Pi.cert2G._native.native_decide.ax_1_1,
+ Pi.cert2H._native.native_decide.ax_1_1,
+ Pi.cert3G._native.native_decide.ax_1_1,
+ Pi.cert3H._native.native_decide.ax_1_1,
+ Pi.cert4G._native.native_decide.ax_1_1,
+ Pi.cert4H._native.native_decide.ax_1_1]
+'Pi.VserJ_vanish' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Pi.cert0G._native.native_decide.ax_1_1,
+ Pi.cert0H._native.native_decide.ax_1_1,
+ Pi.cert1G._native.native_decide.ax_1_1,
+ Pi.cert1H._native.native_decide.ax_1_1,
+ Pi.cert2G._native.native_decide.ax_1_1,
+ Pi.cert2H._native.native_decide.ax_1_1,
+ Pi.cert3G._native.native_decide.ax_1_1,
+ Pi.cert3H._native.native_decide.ax_1_1,
+ Pi.cert4G._native.native_decide.ax_1_1,
+ Pi.cert4H._native.native_decide.ax_1_1]
+'Pi.neck_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pi.VserJ_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pi.step2_model' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Pi.cert0G._native.native_decide.ax_1_1,
+ Pi.cert0H._native.native_decide.ax_1_1,
+ Pi.cert1G._native.native_decide.ax_1_1,
+ Pi.cert1H._native.native_decide.ax_1_1,
+ Pi.cert2G._native.native_decide.ax_1_1,
+ Pi.cert2H._native.native_decide.ax_1_1,
+ Pi.cert3G._native.native_decide.ax_1_1,
+ Pi.cert3H._native.native_decide.ax_1_1,
+ Pi.cert4G._native.native_decide.ax_1_1,
+ Pi.cert4H._native.native_decide.ax_1_1]

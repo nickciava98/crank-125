@@ -1,0 +1,6 @@
+t 11 n 39 tutte le partizioni 31185 esiti (lunghezza, finestra in 0, decodifica, equivarianza) {(True, True, True, True): 31185} parole distinte 31185
+t 7 n 47 tutte le partizioni 124754 esiti (lunghezza, finestra in 0, decodifica, equivarianza) {(True, True, True, True): 124754} parole distinte 124754
+t 7 n 103 campioni 3000 distinti 3000 esiti {(True, True, True, True): 3000} parole distinte 3000
+t 7 n 159 campioni 3000 distinti 3000 esiti {(True, True, True, True): 3000} parole distinte 3000
+t 11 n 149 campioni 3000 distinti 3000 esiti {(True, True, True, True): 3000} parole distinte 3000
+t 11 n 259 campioni 3000 distinti 3000 esiti {(True, True, True, True): 3000} parole distinte 3000

@@ -1,0 +1,4 @@
+K=0 bruto |R1|=37  combacia con conteggio fattorizzato: True  (1,1)=[8, 7, 7, 9, 6]
+K=1 bruto |R1|=679  combacia con conteggio fattorizzato: True  (1,1)=[134, 136, 137, 134, 138]
+K=2 bruto |R1|=4990  combacia con conteggio fattorizzato: True  (1,1)=[998, 998, 998, 998, 998]
+K=3 bruto |R1|=22625  combacia con conteggio fattorizzato: True  (1,1)=[4525, 4525, 4525, 4525, 4525]

@@ -1,0 +1,11 @@
+M ≡ 2: forme equidistribuite su B_fixed(M) per M = [2, 7, 12, 17]: 1000
+M ≡ 3: forme equidistribuite su B_fixed(M) per M = [3, 8, 13, 18]: 800
+M ≡ 4: forme equidistribuite su B_fixed(M) per M = [4, 9, 14, 19]: 1000
+comuni alle tre classi: 440
+M ≡ 2: forme provate dall'isometria g_2: 100 su 1000
+M ≡ 3: forme provate dall'isometria g_3: 100 su 800
+M ≡ 4: forme provate dall'isometria g_4: 100 su 1000
+comuni e provate in tutte e tre le classi: 0; es. []
+f del Teorema B, M ≡ 2: equidistribuita su B_fixed True, provata da g_2 True
+f del Teorema B, M ≡ 3: equidistribuita su B_fixed True, provata da g_3 True
+f del Teorema B, M ≡ 4: equidistribuita su B_fixed True, provata da g_4 True

@@ -1,0 +1,52 @@
+n=74: 25 celle da 283580 (p/25=283580); test forme QUADRATICHE a profondita' 1
+45 monomi quadratici x_i*x_j (i<=j), coeff 1
+
+Q=x_c1*x_c1            min(max_cell |DFT| t1&t2) =     797.26 @freq  185076
+Q=x_c1*x_c2            min(max_cell |DFT| t1&t2) =     813.82 @freq  731688
+Q=x_c1*x_c3            min(max_cell |DFT| t1&t2) =     795.28 @freq   66063
+Q=x_c1*x_c4            min(max_cell |DFT| t1&t2) =     916.28 @freq  300057
+Q=x_c1*x_m0            min(max_cell |DFT| t1&t2) =    2737.21 @freq  491886
+Q=x_c1*x_m1            min(max_cell |DFT| t1&t2) =    2871.76 @freq   90170
+Q=x_c1*x_m2            min(max_cell |DFT| t1&t2) =    2817.77 @freq  894284
+Q=x_c1*x_m3            min(max_cell |DFT| t1&t2) =    2810.45 @freq  407949
+Q=x_c1*x_m4            min(max_cell |DFT| t1&t2) =    2626.65 @freq 1383228
+Q=x_c2*x_c2            min(max_cell |DFT| t1&t2) =     768.33 @freq  112990
+Q=x_c2*x_c3            min(max_cell |DFT| t1&t2) =     813.82 @freq 1144188
+Q=x_c2*x_c4            min(max_cell |DFT| t1&t2) =     842.74 @freq  196356
+Q=x_c2*x_m0            min(max_cell |DFT| t1&t2) =    2833.83 @freq  218295
+Q=x_c2*x_m1            min(max_cell |DFT| t1&t2) =    2910.59 @freq  337045
+Q=x_c2*x_m2            min(max_cell |DFT| t1&t2) =    2708.50 @freq  123021
+Q=x_c2*x_m3            min(max_cell |DFT| t1&t2) =    2708.50 @freq  124901
+Q=x_c2*x_m4            min(max_cell |DFT| t1&t2) =    2910.59 @freq  335049
+Q=x_c3*x_c3            min(max_cell |DFT| t1&t2) =     797.26 @freq 1275765
+Q=x_c3*x_c4            min(max_cell |DFT| t1&t2) =     886.90 @freq   57088
+Q=x_c3*x_m0            min(max_cell |DFT| t1&t2) =    2737.21 @freq 1308228
+Q=x_c3*x_m1            min(max_cell |DFT| t1&t2) =    2626.65 @freq  167130
+Q=x_c3*x_m2            min(max_cell |DFT| t1&t2) =    2810.45 @freq  764542
+Q=x_c3*x_m3            min(max_cell |DFT| t1&t2) =    2817.77 @freq   68996
+Q=x_c3*x_m4            min(max_cell |DFT| t1&t2) =    2871.76 @freq  541299
+Q=x_c4*x_c4            min(max_cell |DFT| t1&t2) =     769.48 @freq   92244
+Q=x_c4*x_m0            min(max_cell |DFT| t1&t2) =    2998.09 @freq  100994
+Q=x_c4*x_m1            min(max_cell |DFT| t1&t2) =    3182.73 @freq  673853
+Q=x_c4*x_m2            min(max_cell |DFT| t1&t2) =    3178.90 @freq  779988
+Q=x_c4*x_m3            min(max_cell |DFT| t1&t2) =    3079.74 @freq  404983
+Q=x_c4*x_m4            min(max_cell |DFT| t1&t2) =    3145.78 @freq  517282
+Q=x_m0*x_m0            min(max_cell |DFT| t1&t2) =    2452.57 @freq 1121159
+Q=x_m0*x_m1            min(max_cell |DFT| t1&t2) =    4943.91 @freq    1893
+Q=x_m0*x_m2            min(max_cell |DFT| t1&t2) =    4943.91 @freq  608515
+Q=x_m0*x_m3            min(max_cell |DFT| t1&t2) =    4943.91 @freq 1320703
+Q=x_m0*x_m4            min(max_cell |DFT| t1&t2) =    4943.91 @freq    2325
+Q=x_m1*x_m1            min(max_cell |DFT| t1&t2) =    2174.93 @freq 1669785
+Q=x_m1*x_m2            min(max_cell |DFT| t1&t2) =    5338.96 @freq  128841
+Q=x_m1*x_m3            min(max_cell |DFT| t1&t2) =    5338.96 @freq 1119778
+Q=x_m1*x_m4            min(max_cell |DFT| t1&t2) =    3812.07 @freq    2265
+Q=x_m2*x_m2            min(max_cell |DFT| t1&t2) =    2174.93 @freq  129076
+Q=x_m2*x_m3            min(max_cell |DFT| t1&t2) =    3812.07 @freq  180450
+Q=x_m2*x_m4            min(max_cell |DFT| t1&t2) =    5338.96 @freq    1008
+Q=x_m3*x_m3            min(max_cell |DFT| t1&t2) =    2174.93 @freq  607017
+Q=x_m3*x_m4            min(max_cell |DFT| t1&t2) =    5338.96 @freq  128965
+Q=x_m4*x_m4            min(max_cell |DFT| t1&t2) =    2174.93 @freq  769433
+
+tempo 255s. miglior margine complessivo: 768.33 (Q=x_c2*x_c2, 0 = within-cell equidist)
+
+nessun candidato < 1.0: nessuna forma quadratica a monomio singolo e' within-cell equidistribuita (margine enorme, cfr. lineare 762).

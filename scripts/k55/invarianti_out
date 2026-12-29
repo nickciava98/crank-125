@@ -1,0 +1,10 @@
+nodi di X': 164
+residuo di kappa': 4 fibre; bersagli con una fibra non multipla di 5: 0 su 40
+nodo: 164 fibre; bersagli con una fibra non multipla di 5: 26 su 40 (primi [19, 44, 69, 94, 144])
+T: 3 fibre; bersagli con una fibra non multipla di 5: 26 su 40 (primi [19, 44, 69, 94, 144])
+multinsieme dei 6 residui: 16 fibre; bersagli con una fibra non multipla di 5: 26 su 40 (primi [19, 44, 69, 94, 144])
+multinsieme dei residui dei rho: 44 fibre; bersagli con una fibra non multipla di 5: 26 su 40 (primi [19, 44, 69, 94, 144])
+(residuo di kappa', T): 12 fibre; bersagli con una fibra non multipla di 5: 26 su 40 (primi [19, 44, 69, 94, 144])
+controllo: |X'_S| mod 5 sui bersagli tutti nulli: True; a S = 4, 29: 2, 2
+bersagli con tutte le fibre di T nulle mod 5 (e quindi ogni nodo, per la X'-dissezione): [119, 194, 244, 369, 469, 494, 594, 619, 669, 719, 744, 869, 944, 994]
+  (S - 19)/25 per questi: [4, 7, 9, 14, 18, 19, 23, 24, 26, 28, 29, 34, 37, 39]

@@ -1,0 +1,14 @@
+K= 0 (alpha,j)=(1,1) classi [8, 7, 7, 9, 6] diverse
+K= 1 (alpha,j)=(1,1) classi [134, 136, 137, 134, 138] diverse
+K= 2 (alpha,j)=(1,1) classi [998, 998, 998, 998, 998] uguali
+K= 3 (alpha,j)=(1,1) classi [4525, 4525, 4525, 4525, 4525] uguali
+K= 4 (alpha,j)=(1,1) classi [16032, 16032, 16032, 16032, 16032] uguali
+K= 5 (alpha,j)=(1,1) classi [45524, 45528, 45528, 45520, 45532] diverse
+K= 6 (alpha,j)=(1,1) classi [116876, 116866, 116861, 116876, 116856] diverse
+K= 7 (alpha,j)=(1,1) classi [265756, 265756, 265756, 265756, 265756] uguali
+K= 8 (alpha,j)=(1,1) classi [570350, 570350, 570350, 570350, 570350] uguali
+K= 9 (alpha,j)=(1,1) classi [1134870, 1134870, 1134870, 1134870, 1134870] uguali
+K=10 (alpha,j)=(1,1) classi [2180634, 2180633, 2180633, 2180635, 2180632] diverse
+K=11 (alpha,j)=(1,1) classi [3964816, 3964828, 3964834, 3964816, 3964840] diverse
+K=12 (alpha,j)=(1,1) classi [7042114, 7042114, 7042114, 7042114, 7042114] uguali
+K <= 12: classi uguali in 112 casi con K = 2,3,4 mod 5, discordanze 0; controllo negativo K = 0,1 mod 5: classi diverse in 96 casi su 96

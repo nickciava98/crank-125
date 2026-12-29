@@ -1,0 +1,21 @@
+automa = K su W_n, n <= 16: OK
+j = 1 n = 4 classi di K su W_n: [1, 1, 1, 1, 1] |R| = 0.0000e+00 
+j = 1 n = 9 classi di K su W_n: [14, 9, 12, 8, 12] |R| = 4.3382e+00 |R|^(1/k) = 4.33816
+j = 1 n = 14 classi di K su W_n: [136, 114, 128, 103, 129] |R| = 2.4212e+01 |R|^(1/k) = 4.92057
+j = 1 n = 29 classi di K su W_n: [167046, 166633, 165886, 165820, 166655] |R| = 1.6820e+03 |R|^(1/k) = 4.41736
+j = 1 n = 54 classi di K su W_n:  |R| = 3.3120e+06 |R|^(1/k) = 4.48754
+j = 1 n = 104 classi di K su W_n:  |R| = 1.1697e+13 |R|^(1/k) = 4.50199
+j = 1 n = 154 classi di K su W_n:  |R| = 4.1222e+19 |R|^(1/k) = 4.50648
+j = 1 n = 204 classi di K su W_n:  |R| = 1.4527e+26 |R|^(1/k) = 4.50873
+j = 1 n = 254 classi di K su W_n:  |R| = 5.1196e+32 |R|^(1/k) = 4.51009
+j = 1 n = 304 classi di K su W_n:  |R| = 1.8042e+39 |R|^(1/k) = 4.51099
+j = 2 n = 4 classi di K su W_n: [1, 1, 1, 1, 1] |R| = 0.0000e+00 
+j = 2 n = 9 classi di K su W_n: [14, 9, 12, 8, 12] |R| = 6.4172e+00 |R|^(1/k) = 6.41719
+j = 2 n = 14 classi di K su W_n: [136, 114, 128, 103, 129] |R| = 3.4333e+01 |R|^(1/k) = 5.85947
+j = 2 n = 29 classi di K su W_n: [167046, 166633, 165886, 165820, 166655] |R| = 1.1522e+02 |R|^(1/k) = 2.58409
+j = 2 n = 54 classi di K su W_n:  |R| = 3.5620e+05 |R|^(1/k) = 3.59062
+j = 2 n = 104 classi di K su W_n:  |R| = 7.1506e+11 |R|^(1/k) = 3.91487
+j = 2 n = 154 classi di K su W_n:  |R| = 7.9169e+17 |R|^(1/k) = 3.95019
+j = 2 n = 204 classi di K su W_n:  |R| = 7.3775e+23 |R|^(1/k) = 3.95092
+j = 2 n = 254 classi di K su W_n:  |R| = 6.4585e+29 |R|^(1/k) = 3.94641
+j = 2 n = 304 classi di K su W_n:  |R| = 5.6103e+35 |R|^(1/k) = 3.94291

@@ -1,0 +1,2 @@
+(a) partizioni di 124 con m' != 0 e C != 0: 300 esiti (commutano, orbita, taglia): {(True, 125, True): 300}
+(b) parole della forma ridotta con le prime tre finestre in j, j+1, j+2: 300

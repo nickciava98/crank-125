@@ -1,0 +1,4 @@
+n=24 article: min 63, max 63, equidistributed True
+n=24 printed: min 56, max 72, equidistributed False
+n=49 article: min 6941, max 6941, equidistributed True
+n=49 printed: min 6925, max 6961, equidistributed False

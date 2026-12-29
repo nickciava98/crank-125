@@ -1,0 +1,1 @@
+./v7 536870501 full > v7_full_P1.txt 2> v7_full_P1.err  315.73s user 0.83s system 99% cpu 5:17.61 total

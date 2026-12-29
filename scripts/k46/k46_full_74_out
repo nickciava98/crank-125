@@ -1,0 +1,6 @@
+n=74 p(n)=7089500 |C|=283580 q=|C|/5=56716
+d2 (r0..r4,g0..g4)           fibra max 1924 (cella 0) vs q=56716  ratio 0.0339  fibre sovraccariche 0  -> non decisa
+d2 rank (r0..r4)             fibra max 5924 (cella 0) vs q=56716  ratio 0.1045  fibre sovraccariche 0  -> non decisa
+d2 gc3 (g0..g4)              fibra max 156100 (cella 0) vs q=56716  ratio 2.7523  fibre sovraccariche 25  -> ESCLUSA (sovraccarico)
+d1 (c1..c4,m0..m4)           fibra max 3285 (cella 0) vs q=56716  ratio 0.0579  fibre sovraccariche 0  -> non decisa
+d1+d2 (19 coordinate)        fibra max 31 (cella 0) vs q=56716  ratio 0.0005  fibre sovraccariche 0  -> non decisa

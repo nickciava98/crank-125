@@ -1,0 +1,4 @@
+S = 19: |X'_S| = 443130
+  v = e0-e1: elementi su cui R_v e' libera e resta in X': 406 (0.09%)
+  v = e1-e2-e3+e4: elementi su cui R_v e' libera e resta in X': 570 (0.13%)
+  v = e1+e4-2e0: elementi su cui R_v e' libera e resta in X': 230 (0.05%)

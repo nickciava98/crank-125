@@ -1,0 +1,65 @@
+import L15.Cert5N99
+import L15.C25N99G0
+import L15.C25N99G1
+import L15.C25N99G2
+import L15.C25N99G3
+import L15.C25N99G4
+import L15.C25N99G5
+import L15.C25N99G6
+import L15.C25N99G7
+import L15.C25N99G8
+import L15.C25N99G9
+import L15.C25N99G10
+import L15.C25N99G11
+import L15.C25N99G12
+import L15.C25N99G13
+import L15.C25N99G14
+import L15.C25N99G15
+import L15.C25N99G16
+import L15.C25N99G17
+import L15.C25N99G18
+import L15.C25N99G19
+import L15.C25N99G20
+import L15.C25N99G21
+import L15.C25N99G22
+import L15.C25N99G23
+import L15.C25N99G24
+import L15.C25N99G25
+import L15.C25N99G26
+import L15.C25N99G27
+import L15.C25N99G28
+import L15.C25N99G29
+import L15.C25N99G30
+import L15.C25N99G31
+import L15.C25N99G32
+import L15.C25N99G33
+import L15.C25N99G34
+import L15.C25N99G35
+import L15.C25N99G36
+import L15.C25N99G37
+import L15.C25N99G38
+import L15.C25N99G39
+import L15.C25N99G40
+import L15.C25N99G41
+import L15.C25N99G42
+import L15.C25N99G43
+import L15.C25N99G44
+import L15.C25N99G45
+import L15.C25N99G46
+import L15.C25N99G47
+import L15.C25N99G48
+import L15.C25N99G49
+/-! # L15 at n = 99, checked by Lean: no `a·S + k` is equidistributed mod 125 on the partitions of 99 -/
+namespace L15
+
+set_option maxRecDepth 100000 in
+theorem dds99_size : dds99.size = Ls99.size := by rw [size99]; rfl
+
+theorem L15_99_final (a : Fin 15 → ℤ) (k : ℤ) : ¬ Equi (fun l => sa a l + k) (Pn 99) :=
+  L15_of_certs2 99 4 (by norm_num) Z99 Ls99 jss99 dds99 Ms99 dds99_size rel99 cert99 cov99 lines99 (by
+    rw [size99]
+    intro g hg
+    interval_cases g
+    exacts [c25N99G0, c25N99G1, c25N99G2, c25N99G3, c25N99G4, c25N99G5, c25N99G6, c25N99G7, c25N99G8, c25N99G9, c25N99G10, c25N99G11, c25N99G12, c25N99G13, c25N99G14, c25N99G15, c25N99G16, c25N99G17, c25N99G18, c25N99G19, c25N99G20, c25N99G21, c25N99G22, c25N99G23, c25N99G24, c25N99G25, c25N99G26, c25N99G27, c25N99G28, c25N99G29, c25N99G30, c25N99G31, c25N99G32, c25N99G33, c25N99G34, c25N99G35, c25N99G36, c25N99G37, c25N99G38, c25N99G39, c25N99G40, c25N99G41, c25N99G42, c25N99G43, c25N99G44, c25N99G45, c25N99G46, c25N99G47, c25N99G48, c25N99G49]) a k
+
+end L15

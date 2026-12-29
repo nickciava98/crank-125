@@ -1,0 +1,5 @@
+jtp_coeff statement: 486 cases, 0 mismatches; negative control (no signs): 4 mismatches (must be > 0)
+jtpz_coeff statement (Z/101, z=3): 183 cases, 0 mismatches; negative control (w -> z): 21 mismatches (must be > 0)
+dissect_theta statement (Z[zeta], N <= 200): 0 mismatches; negative control (zeta^4+zeta^3): 8 mismatches (must be > 0)
+dissect_Q3 statement (zeta = e^(2 pi i/5), 1 <= N <= 60): 0 mismatches; negative control (zeta^2 + zeta^3): 4 mismatches (must be > 0)
+inv_D2s_eq statement (zeta = e^(2 pi i/5), N <= 150): 0 mismatches; negative control (coefficient zeta^2+zeta^3): 29 mismatches (must be > 0)

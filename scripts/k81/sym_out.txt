@@ -1,0 +1,11 @@
+r 0 H punti mod 20 dove le medie su G differiscono: 1120
+r 0 G punti mod 20 dove le medie su G differiscono: 1408
+r 1 H punti mod 20 dove le medie su G differiscono: 0
+r 1 G punti mod 20 dove le medie su G differiscono: 2112
+r 2 H punti mod 20 dove le medie su G differiscono: 1344
+r 2 G punti mod 20 dove le medie su G differiscono: 1536
+r 3 H punti mod 20 dove le medie su G differiscono: 512
+r 3 G punti mod 20 dove le medie su G differiscono: 0
+python3 sym.py  169.49s user 0.64s system 95% cpu 2:58.34 total
+
+[exited with code 0]

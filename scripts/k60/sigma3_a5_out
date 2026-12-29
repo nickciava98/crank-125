@@ -1,0 +1,1 @@
+t <= 3000: a5(t-1) = Σ (d/5) t/d: discordanze 0; σ3(t) ≡ (t/5) a5(t-1) mod 5: discordanze 0

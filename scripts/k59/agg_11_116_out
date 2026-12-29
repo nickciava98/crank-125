@@ -1,0 +1,4 @@
+t=11 n=116: slices 1331, tested a's 118228232 (weighted 235021644 = Galois-normal a's), universal (T=0 mod q1,q2) 1, kernel hits 157402
+zero pairs among Galois-normal a's (weighted): 352716; tested a's with zeros 1
+a's by number of zero multisets b: {352716: 1}
+expanded zero pairs over all (a mod t, a_0 = 0; multiset b): 38798760

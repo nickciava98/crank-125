@@ -1,0 +1,5 @@
+t=11 n0=6: 11 partitions, rank of differences 10
+candidates at n0 (modulo forms constant on the cores of n0): 362880
+surviving at n=17: 1 [(7, 3, 8, 2, 2, 10, 4, 1, 1, 6, 0)]
+surviving at n=28: 1 [(7, 3, 8, 2, 2, 10, 4, 1, 1, 6, 0)]
+surviving at n=39: 1 [(7, 3, 8, 2, 2, 10, 4, 1, 1, 6, 0)]

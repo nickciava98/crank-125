@@ -1,0 +1,6 @@
+t=7 n=2301 J=328 cores=79863182 P=[2097131, 2097047] g=[728866, 97473] free=4 slices=7
+  7/7 slices, classes 2295, a's 2802  [68s]
+done: 2295 projective classes covering 2802 Galois-normal a's; T_a = 0: 1  [68s]
+t=7 n=2301: 1716 multisets
+t=7 n=2301: classes 2295, classes with zeros 19, zero pairs (rep, b) 1754; a with T_a = 0: 1 (every b is a zero for them)
+expanded zero pairs over all (a mod t, a_0 = 0; multiset b): 79548

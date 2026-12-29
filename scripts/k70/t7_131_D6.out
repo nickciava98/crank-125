@@ -1,0 +1,7 @@
+t=7 N=131 D=6: nuclei 108244, |R1(t)(N)| = 3598937706280, mod t = 0
+  primo 33554347: zeri 0
+  primo 33554291: zeri 2
+t=7 N=131 D=6: zeri delle somme di caratteri (due primi): 0 su 40353607
+forme equidistribuite (a_1..a_D, j, u, v): 0
+con u = v = 0: 0
+python3 r1poly.py 7 131 6  62.40s user 0.69s system 67% cpu 1:32.81 total

@@ -1,0 +1,3 @@
+partizioni fino a n=40: 215308; 5-nuclei: 614; discordanze: 0; vettori non colpiti: 0; conteggi contro E(q^5)^5/E(q): 0 discordanze
+controlli negativi: cariche rovesciate sbagliano la taglia su 563 nuclei; flush con t=4 discorda su 779 partizioni
+OK

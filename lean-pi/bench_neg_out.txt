@@ -1,0 +1,6 @@
+r3H vero: true
+r3H con un coefficiente cambiato: false
+r3H senza l'ultima relazione: false
+r3H con i dati di r3G (vuoti): false
+r3G con il segno di H: false
+ms 254143

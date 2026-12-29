@@ -1,0 +1,2 @@
+n=99 level 5: 2860 exact zeros (2860 screened)  [1s]
+n=99 level 25: 78125 a's, 1942250000 pairs tested; 481000 screened, 480000 exact zeros  [511s]

@@ -1,0 +1,33 @@
+(C) |Aut(L)| = 240
+  r=0: #M=12 orders={1: 1, 2: 7, 3: 2, 6: 2}
+  r=1: #M=8 orders={1: 1, 2: 5, 4: 2}
+  r=2: #M=8 orders={1: 1, 2: 5, 4: 2}
+  r=3: #M=12 orders={1: 1, 2: 7, 3: 2, 6: 2}
+  r=4: #M=10 orders={1: 1, 2: 5, 5: 4}
+(D) |Aut(L3)| = 24000, index in A4^3 = 25
+  element orders in Aut(L3): {1: 1, 2: 791, 3: 200, 4: 7400, 5: 124, 6: 2200, 10: 4084, 12: 4000, 15: 800, 20: 3600, 30: 800}
+  class (l0+l1+l2, l1+2l2)=(0,0): |Stab|=16 order5=0 orders={1: 1, 2: 11, 4: 4}
+  class (l0+l1+l2, l1+2l2)=(1,1): |Stab|=16 order5=0 orders={1: 1, 2: 11, 4: 4}
+  class (l0+l1+l2, l1+2l2)=(2,2): |Stab|=16 order5=0 orders={1: 1, 2: 11, 4: 4}
+  class (l0+l1+l2, l1+2l2)=(3,3): |Stab|=16 order5=0 orders={1: 1, 2: 11, 4: 4}
+  class (l0+l1+l2, l1+2l2)=(4,4): |Stab|=16 order5=0 orders={1: 1, 2: 11, 4: 4}
+  class (l0+l1+l2, l1+2l2)=(1,0): |Stab|=8 order5=0 orders={1: 1, 2: 7}
+  class (l0+l1+l2, l1+2l2)=(2,1): |Stab|=8 order5=0 orders={1: 1, 2: 7}
+  class (l0+l1+l2, l1+2l2)=(3,2): |Stab|=8 order5=0 orders={1: 1, 2: 7}
+  class (l0+l1+l2, l1+2l2)=(4,3): |Stab|=8 order5=0 orders={1: 1, 2: 7}
+  class (l0+l1+l2, l1+2l2)=(0,4): |Stab|=8 order5=0 orders={1: 1, 2: 7}
+  class (l0+l1+l2, l1+2l2)=(2,0): |Stab|=8 order5=0 orders={1: 1, 2: 7}
+  class (l0+l1+l2, l1+2l2)=(3,1): |Stab|=8 order5=0 orders={1: 1, 2: 7}
+  class (l0+l1+l2, l1+2l2)=(4,2): |Stab|=8 order5=0 orders={1: 1, 2: 7}
+  class (l0+l1+l2, l1+2l2)=(0,3): |Stab|=8 order5=0 orders={1: 1, 2: 7}
+  class (l0+l1+l2, l1+2l2)=(1,4): |Stab|=8 order5=0 orders={1: 1, 2: 7}
+  class (l0+l1+l2, l1+2l2)=(3,0): |Stab|=8 order5=0 orders={1: 1, 2: 7}
+  class (l0+l1+l2, l1+2l2)=(4,1): |Stab|=8 order5=0 orders={1: 1, 2: 7}
+  class (l0+l1+l2, l1+2l2)=(0,2): |Stab|=8 order5=0 orders={1: 1, 2: 7}
+  class (l0+l1+l2, l1+2l2)=(1,3): |Stab|=8 order5=0 orders={1: 1, 2: 7}
+  class (l0+l1+l2, l1+2l2)=(2,4): |Stab|=8 order5=0 orders={1: 1, 2: 7}
+  class (l0+l1+l2, l1+2l2)=(4,0): |Stab|=8 order5=0 orders={1: 1, 2: 7}
+  class (l0+l1+l2, l1+2l2)=(0,1): |Stab|=8 order5=0 orders={1: 1, 2: 7}
+  class (l0+l1+l2, l1+2l2)=(1,2): |Stab|=8 order5=0 orders={1: 1, 2: 7}
+  class (l0+l1+l2, l1+2l2)=(2,3): |Stab|=8 order5=0 orders={1: 1, 2: 7}
+  class (l0+l1+l2, l1+2l2)=(3,4): |Stab|=8 order5=0 orders={1: 1, 2: 7}

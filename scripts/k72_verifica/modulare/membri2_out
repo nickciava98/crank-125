@@ -1,0 +1,13 @@
+  ***   Warning: new stack size = 2000000000 (1907.349 Mbytes).
+dim M2(625,1) = 77, dim M2(625,(./5)) = 78
+rango base peso 2: 155
+qA0 in M2(G(625)): 1
+qA1 in M2(G(625)): 1
+qA2 in M2(G(625)): 1
+qA3 in M2(G(625)): 1
+qA4 in M2(G(625)): 1
+controllo negativo (qA0 alterato a q^700): 0
+qC in M2(Gamma0(5),(./5)): 1
+caratteri dispari di conduttore 5 mod 25: [7, 18]
+dim reale peso 1: 6
+Bre in M1(Gamma0(25) cap Gamma1(5)): 1   Bim: 1

@@ -1,0 +1,57 @@
+t=5 (A) t*r_k = |k| + sum_q E[k][q] c_q, E[0] = [2, 1, 0, -1, -2]; esatto su 14340 nuclei <= 200: True
+   (B) griglia della classe taglia = 4 mod 5: 625 punti, s != 0 mod 5: 0
+       controllo diretto su 2860 nuclei veri della classe (<= 200): s != 0: 0
+t=5: taglia = 5*x1**2 + 5*x1*x2 + 5*x1*x3 + 5*x1*x4 + x1 + 5*x2**2 + 5*x2*x3 + 5*x2*x4 + 2*x2 + 5*x3**2 + 5*x3*x4 + 3*x3 + 5*x4**2 + 4*x4
+  c1 = 2*x1 + x2 + 2*x3  (lineare); classe dei nuclei: taglia = 4 mod 5
+  taglia mod t affine in c: True ; parte lineare mod t: [1, 2, 3, 4]
+  |Aut(L')| = 240, generatori 2
+  isometrie affini integre che conservano la taglia: (ordine, spostamento di c1 se costante) -> numero:
+    (1, 0) 1
+    (2, None) 5
+    (5, 1) 1
+    (5, 2) 1
+    (5, 3) 1
+    (5, 4) 1
+  ordine 5 con c1 -> c1 + cost != 0: 4
+  verifica su 1615 nuclei veri della classe (taglia <= 150): violazioni 0
+   (C) beta_t in coordinate z (c = c0' + B z, vedi isom.py):
+       M = [[-3, -2, -1, -1], [6, 4, 3, 2], [-1, 0, -1, 0], [-3, -3, -2, -1]] 
+       b = [2, 3, -4, -7]
+   (D) nuclei di taglia 24: 25, classi 25, cardinalita' [1]
+   (D) nuclei di taglia 49: 25, classi 25, cardinalita' [1]
+   (D) nuclei di taglia 74: 50, classi 25, cardinalita' [2]
+   (D) nuclei di taglia 99: 75, classi 25, cardinalita' [3]
+   (D) nuclei di taglia 124: 125, classi 25, cardinalita' [5]
+   (D) nuclei di taglia 149: 50, classi 25, cardinalita' [2]
+   (D) nuclei di taglia 174: 150, classi 25, cardinalita' [6]
+   (D) nuclei di taglia 199: 125, classi 25, cardinalita' [5]
+   (D) nuclei di taglia 224: 175, classi 25, cardinalita' [7]
+   (D) nuclei di taglia 249: 125, classi 25, cardinalita' [5]
+   (D) nuclei di taglia 274: 300, classi 25, cardinalita' [12]
+   (D) nuclei di taglia 299: 150, classi 25, cardinalita' [6]
+t=7 (A) t*r_k = |k| + sum_q E[k][q] c_q, E[0] = [3, 2, 1, 0, -1, -2, -3]; esatto su 161917 nuclei <= 150: True
+   (B) griglia della classe taglia = 5 mod 7: 117649 punti, s != 0 mod 7: 0
+       controllo diretto su 21854 nuclei veri della classe (<= 150): s != 0: 0
+t=7: taglia = 7*x1**2 + 7*x1*x2 + 7*x1*x3 + 7*x1*x4 + 7*x1*x5 + 7*x1*x6 + x1 + 7*x2**2 + 7*x2*x3 + 7*x2*x4 + 7*x2*x5 + 7*x2*x6 + 2*x2 + 7*x3**2 + 7*x3*x4 + 7*x3*x5 + 7*x3*x6 + 3*x3 + 7*x4**2 + 7*x4*x5 + 7*x4*x6 + 4*x4 + 7*x5**2 + 7*x5*x6 + 5*x5 + 7*x6**2 + 6*x6
+  c1 = 5*x1 + 4*x2 + 3*x3 + 4*x4 + 5*x5  (lineare); classe dei nuclei: taglia = 5 mod 7
+  taglia mod t affine in c: True ; parte lineare mod t: [1, 2, 3, 4, 5, 6]
+  |Aut(L')| = 672, generatori 3
+  isometrie affini integre che conservano la taglia: (ordine, spostamento di c1 se costante) -> numero:
+    (1, 0) 1
+    (2, None) 7
+    (7, 1) 1
+    (7, 2) 1
+    (7, 3) 1
+    (7, 4) 1
+    (7, 5) 1
+    (7, 6) 1
+  ordine 7 con c1 -> c1 + cost != 0: 6
+  verifica su 21854 nuclei veri della classe (taglia <= 150): violazioni 0
+   (C) beta_t in coordinate z (c = c0' + B z, vedi isom.py):
+       M = [[5, 4, 3, 2, 2, 1], [-4, -3, -2, -2, -2, -1], [-2, -1, -1, 0, 0, 0], [0, -1, 0, 0, 0, 0], [-5, -4, -4, -3, -2, -1], [4, 3, 2, 2, 1, 0]] 
+       b = [4, -3, 3, -4, -5, -1]
+   (D) nuclei di taglia 47: 294, classi 49, cardinalita' [6]
+   (D) nuclei di taglia 96: 1519, classi 49, cardinalita' [31]
+   (D) nuclei di taglia 145: 2401, classi 49, cardinalita' [49]
+   (D) nuclei di taglia 194: 6272, classi 49, cardinalita' [128]
+   (D) nuclei di taglia 243: 7203, classi 49, cardinalita' [147]

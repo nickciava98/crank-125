@@ -1,0 +1,4 @@
+delta: orbite fini nel supporto 0 (0s)
+orbite nella componente 0 relazioni 0 coda aperta 0 (0s)
+r 3 G : delta nello span (mod p): True | rango 0 | componente completa: True (0s)
+r 3 G : CONTROLLO ESATTO su Q: delta nello span: True | rango su Q 0 (1s)

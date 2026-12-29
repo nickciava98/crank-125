@@ -1,0 +1,10 @@
+t = 7 M (coordinate n) = 7 chiusura su 300 punti: True
+   mosse t(e_k - e_l) in coordinate Delta restano nel dominio: True
+   rappresentanti di livello 0 trovati: 1
+   n0 = [0, 0, 0, 0, 1, 0, -1] termini q_k = ['0', '0', '0', '0', '15/2', '0', '-5/2'] somma 5 < t = 7 | Delta = [1, 0, 0, 0, 0, 0, -1] (t/2)|Delta|^2 - t = 0
+   n0 + 3M(e0 - e1) in L0: True livello 438
+t = 11 M (coordinate n) = 11 chiusura su 300 punti: True
+   mosse t(e_k - e_l) in coordinate Delta restano nel dominio: True
+   rappresentanti di livello 0 trovati: 1
+   n0 = [0, 0, 0, 0, 0, 1, 0, 0, 0, 0, -1] termini q_k = ['0', '0', '0', '0', '0', '21/2', '0', '0', '0', '0', '-9/2'] somma 6 < t = 11 | Delta = [1, 0, 0, 0, 0, 0, 0, 0, 0, 0, -1] (t/2)|Delta|^2 - t = 0
+   n0 + 3M(e0 - e1) in L0: True livello 1086

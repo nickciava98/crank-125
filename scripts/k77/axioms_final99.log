@@ -1,0 +1,78 @@
+'L15.L15_99_final' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ L15.c25N99G0._native.native_decide.ax_1_1,
+ L15.c25N99G1._native.native_decide.ax_1_1,
+ L15.c25N99G10._native.native_decide.ax_1_1,
+ L15.c25N99G11._native.native_decide.ax_1_1,
+ L15.c25N99G12._native.native_decide.ax_1_1,
+ L15.c25N99G13._native.native_decide.ax_1_1,
+ L15.c25N99G14._native.native_decide.ax_1_1,
+ L15.c25N99G15._native.native_decide.ax_1_1,
+ L15.c25N99G16._native.native_decide.ax_1_1,
+ L15.c25N99G17._native.native_decide.ax_1_1,
+ L15.c25N99G18._native.native_decide.ax_1_1,
+ L15.c25N99G19._native.native_decide.ax_1_1,
+ L15.c25N99G2._native.native_decide.ax_1_1,
+ L15.c25N99G20._native.native_decide.ax_1_1,
+ L15.c25N99G21._native.native_decide.ax_1_1,
+ L15.c25N99G22._native.native_decide.ax_1_1,
+ L15.c25N99G23._native.native_decide.ax_1_1,
+ L15.c25N99G24._native.native_decide.ax_1_1,
+ L15.c25N99G25._native.native_decide.ax_1_1,
+ L15.c25N99G26._native.native_decide.ax_1_1,
+ L15.c25N99G27._native.native_decide.ax_1_1,
+ L15.c25N99G28._native.native_decide.ax_1_1,
+ L15.c25N99G29._native.native_decide.ax_1_1,
+ L15.c25N99G3._native.native_decide.ax_1_1,
+ L15.c25N99G30._native.native_decide.ax_1_1,
+ L15.c25N99G31._native.native_decide.ax_1_1,
+ L15.c25N99G32._native.native_decide.ax_1_1,
+ L15.c25N99G33._native.native_decide.ax_1_1,
+ L15.c25N99G34._native.native_decide.ax_1_1,
+ L15.c25N99G35._native.native_decide.ax_1_1,
+ L15.c25N99G36._native.native_decide.ax_1_1,
+ L15.c25N99G37._native.native_decide.ax_1_1,
+ L15.c25N99G38._native.native_decide.ax_1_1,
+ L15.c25N99G39._native.native_decide.ax_1_1,
+ L15.c25N99G4._native.native_decide.ax_1_1,
+ L15.c25N99G40._native.native_decide.ax_1_1,
+ L15.c25N99G41._native.native_decide.ax_1_1,
+ L15.c25N99G42._native.native_decide.ax_1_1,
+ L15.c25N99G43._native.native_decide.ax_1_1,
+ L15.c25N99G44._native.native_decide.ax_1_1,
+ L15.c25N99G45._native.native_decide.ax_1_1,
+ L15.c25N99G46._native.native_decide.ax_1_1,
+ L15.c25N99G47._native.native_decide.ax_1_1,
+ L15.c25N99G48._native.native_decide.ax_1_1,
+ L15.c25N99G49._native.native_decide.ax_1_1,
+ L15.c25N99G5._native.native_decide.ax_1_1,
+ L15.c25N99G6._native.native_decide.ax_1_1,
+ L15.c25N99G7._native.native_decide.ax_1_1,
+ L15.c25N99G8._native.native_decide.ax_1_1,
+ L15.c25N99G9._native.native_decide.ax_1_1,
+ L15.cert99._native.native_decide.ax_1_1,
+ L15.cov99._native.native_decide.ax_1_1,
+ L15.lines99._native.native_decide.ax_1_1,
+ L15.rel99._native.native_decide.ax_1_1,
+ L15.sum_g_25._native.native_decide.ax_1_1,
+ L15.sum_g_5._native.native_decide.ax_1_1,
+ L15.wp25_spec._native.native_decide.ax_1_1]
+        5.03 real         2.18 user         2.10 sys
+          5774852096  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              500971  page reclaims
+                 745  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                 231  voluntary context switches
+                4351  involuntary context switches
+          3842025960  instructions retired
+          1367933316  cycles elapsed
+           128431152  peak memory footprint

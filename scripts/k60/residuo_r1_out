@@ -1,0 +1,8 @@
+pezzi di R1 ≡ 3·x0 mod 5 per K <= 30 : discordanze 0
+K=0: |R1| = 37, x0 = 1, rapporto 37.0
+K=1: |R1| = 679, x0 = 7, rapporto 97.0
+K=2: |R1| = 4990, x0 = 35, rapporto 142.6
+K=3: |R1| = 22625, x0 = 140, rapporto 161.6
+K=4: |R1| = 80160, x0 = 490, rapporto 163.6
+K=5: |R1| = 227632, x0 = 1541, rapporto 147.7
+K=8: |R1| = 2851750, x0 = 31465, rapporto 90.6

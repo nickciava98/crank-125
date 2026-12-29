@@ -1,0 +1,29 @@
+Verifica indipendente V14 — n = 124 (codice scritto da zero in questa cartella)
+
+Conteggio
+- partizioni di 124 enumerate: 2841940500 (= p(124))
+
+Relazioni lineari mod 5 su P_124 (verificate su tutte le 2841940500 partizioni, 0 eccezioni)
+- c_2 ≡ 2 + 4·nlam + 3·sumsq + 4·c_0 + 2·c_1 (mod 5)
+- c_3 ≡ 2 + 2·nlam + 4·sumsq + 3·c_0 + 3·c_1 (mod 5)
+- rango dello span affine di S mod 5: 13 (lo stesso a n = 24)
+
+(a) mod 5
+- vettori a ridotti in F_5^13 con somma di caratteri nulla (DFT mod q = 2147483171): 28
+- vettori a ∈ F_5^15 non nulli con s_a equidistribuita: 700 = 28 · 25
+- rette: 175
+- conteggio esatto sulle 175 rappresentanti (una per retta): tutte e 175 con classi 568388100 568388100 568388100 568388100 568388100
+- la retta del crank (1,0,…,0) è fra le 175: sì
+- esito (a): CONFERMATA (175 rette)
+
+(b) mod 25
+- a ∈ (Z/25)^15 con a ≡ a0 (mod 5), a0 in una delle 175 rette, a = a0 + 5u, u su tutto F_5^13 ridotto (5^13 = 1220703125 per retta)
+- candidati (somma nulla mod q = 65521 su tutti e 5 i punti della classe laterale u + F_5·a0'): 0 su 175 rette
+- vettori a ∈ (Z/25)^15 con s_a equidistribuita mod 25: 0
+- esito (b): CONFERMATA (nessuno mod 25, quindi nessuno mod 125)
+
+Validazioni
+- S(λ) in C confrontato con l'implementazione Python di riferimento (5-nucleo per rimozione di uncini nel diagramma): multiinsiemi identici per n = 1, 2, 5, 13, 24, 30
+- n = 24 (p = 1575): 792 zeri ridotti mod 5 (4950 rette), tutti confermati esatti; forza bruta su 6 sottospazi coordinati di dimensione 7: insiemi identici; riduzione via relazioni: 3000/3000 vettori a casuali concordi
+- n = 24, passo mod 25 su 9 rette: 2700 valori della trasformata confrontati con il calcolo diretto in Python, 0 differenze; candidati 0 (forza bruta: 0 vettori mod 25 equidistribuiti su sottospazi di 3 coordinate)
+- crank mod 5 a n = 99 e 104: equidistribuito (33845975 e 60960273 per classe)

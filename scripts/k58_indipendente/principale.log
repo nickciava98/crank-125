@@ -1,0 +1,48 @@
+p(124)= 2841940500 mod125= 0
+cores size<=n: 5594, used (size==n mod t): 1165
+(4) dato a= (0, 20, 20, 0, 10) b= (5, 8, 14, 14, 22) uniform= True L= [0, 0, 0, 0, 0] Q= [0, 0, 0, 0, 0] Nmod5 all0= True N= 113677620
+(4) dato a= (0, 5, 15, 5, 0) b= (1, 11, 17, 23, 23) uniform= True L= [0, 0, 0, 0, 0] Q= [0, 0, 0, 0, 0] Nmod5 all0= True N= 113677620
+(4) dato a= (0, 10, 10, 0, 5) b= (7, 10, 17, 18, 21) uniform= True L= [0, 0, 0, 0, 0] Q= [0, 0, 0, 0, 0] Nmod5 all0= True N= 113677620
+(4) dato a= (0, 15, 20, 15, 0) b= (2, 7, 14, 16, 16) uniform= True L= [0, 0, 0, 0, 0] Q= [0, 0, 0, 0, 0] Nmod5 all0= True N= 113677620
+(4) sollevamento a= (0, 0, 10, 20, 20) b= (0, 8, 24, 24, 22) uniform= False L= [0, 0, 0, 0, 0] Q= [2, 0, 3, 1, 4] Nmod5 all0= False N= [113709569, 113627621, 113662716, 113597274, 113672157, 113573613, 113704436, 113474779, 113788882, 113501284, 113879083, 113514126, 113938091, 113503393, 113933333, 113581414, 113857901, 113667107, 113748372, 113732454, 113644421, 113684016, 113645407, 113750179, 113548872]
+(4) sollevamento a= (0, 15, 20, 20, 15) b= (21, 16, 7, 3, 23) uniform= False L= [0, 0, 0, 0, 0] Q= [3, 1, 4, 2, 0] Nmod5 all0= False N= [113676422, 113681042, 113670946, 113680700, 113681727, 113674091, 113676840, 113673293, 113690030, 113664807, 113680694, 113681401, 113676727, 113679851, 113673047, 113684436, 113672070, 113682338, 113672488, 113682387, 113672457, 113676747, 113684796, 113665031, 113686132]
+(4) sollevamento a= (0, 0, 0, 10, 0) b= (17, 0, 17, 13, 6) uniform= False L= [0, 0, 0, 0, 0] Q= [2, 0, 3, 1, 4] Nmod5 all0= False N= [113613625, 113469517, 113350836, 113606810, 113902322, 114069795, 113900812, 113576337, 113609615, 113490729, 113457121, 113528917, 113789357, 113969738, 114033968, 113619838, 113501192, 113607021, 113471764, 113443814, 113627721, 113987662, 114064549, 113730173, 113517267]
+(4) sollevamento a= (0, 15, 10, 10, 10) b= (17, 22, 4, 11, 1) uniform= False L= [0, 0, 0, 0, 0] Q= [3, 0, 2, 4, 1] Nmod5 all0= False N= [113682175, 113693588, 113680614, 113668263, 113677899, 113683518, 113666628, 113671079, 113679546, 113679081, 113665470, 113684908, 113693340, 113672706, 113680521, 113687416, 113677568, 113663597, 113678673, 113682429, 113669521, 113665408, 113679470, 113688912, 113668170]
+p(2301)= 17022871133751761754598643267756804218108498650480 mod 343= 0 mod 2401= 1372 24n mod 2401= 1
+cores size<=n: 556784447, used (size==n mod t): 79863182
+0 E somma_ok True uniforme False Nmod7=0 False L [0, 0, 0, 0, 0, 0, 0] Q [5, 0, 2, 1, 3, 6, 4] coincide True max-min 232847057914012882825147429
+1 E somma_ok True uniforme False Nmod7=0 False L [0, 0, 0, 0, 0, 0, 0] Q [6, 0, 2, 5, 2, 0, 6] coincide True max-min 231113120395339134632178098
+2 E somma_ok True uniforme False Nmod7=0 False L [0, 0, 0, 0, 0, 0, 0] Q [5, 2, 3, 4, 3, 1, 3] coincide True max-min 111397490775328805215862197
+3 E somma_ok True uniforme False Nmod7=0 False L [0, 0, 0, 0, 0, 0, 0] Q [0, 4, 3, 2, 5, 6, 1] coincide True max-min 117834212270536258549
+4 E somma_ok True uniforme False Nmod7=0 False L [0, 0, 0, 0, 0, 0, 0] Q [1, 2, 3, 0, 6, 4, 5] coincide True max-min 749163710443719183193962523
+5 E somma_ok True uniforme False Nmod7=0 False L [0, 0, 0, 0, 0, 0, 0] Q [1, 6, 6, 3, 1, 5, 6] coincide True max-min 2176642504964948818386102
+6 E somma_ok True uniforme False Nmod7=0 False L [0, 0, 0, 0, 0, 0, 0] Q [6, 0, 6, 6, 3, 5, 2] coincide True max-min 210665439625933317052579934
+7 E somma_ok True uniforme False Nmod7=0 False L [0, 0, 0, 0, 0, 0, 0] Q [2, 1, 6, 2, 5, 5, 0] coincide True max-min 6130193782146453102
+8 E somma_ok True uniforme False Nmod7=0 False L [0, 0, 0, 0, 0, 0, 0] Q [3, 2, 4, 6, 0, 5, 1] coincide True max-min 23430913822563564786
+9 E somma_ok True uniforme False Nmod7=0 False L [0, 0, 0, 0, 0, 0, 0] Q [6, 4, 5, 5, 2, 4, 2] coincide True max-min 455048809872125324297868593
+10 E somma_ok True uniforme False Nmod7=0 False L [0, 0, 0, 0, 0, 0, 0] Q [6, 5, 2, 4, 4, 2, 5] coincide True max-min 16864700933244997882358337796
+11 E somma_ok True uniforme False Nmod7=0 False L [0, 0, 0, 0, 0, 0, 0] Q [4, 4, 6, 5, 2, 0, 0] coincide True max-min 686716628127751740557205723
+12 E somma_ok True uniforme False Nmod7=0 False L [0, 0, 0, 0, 0, 0, 0] Q [3, 5, 5, 3, 6, 0, 6] coincide True max-min 21100897261514011268
+13 E somma_ok True uniforme False Nmod7=0 False L [0, 0, 0, 0, 0, 0, 0] Q [6, 5, 3, 1, 2, 2, 2] coincide True max-min 28155992065352872353
+14 E somma_ok True uniforme False Nmod7=0 False L [0, 0, 0, 0, 0, 0, 0] Q [3, 2, 6, 3, 6, 0, 1] coincide True max-min 5678223807673913674156897599
+15 E somma_ok True uniforme False Nmod7=0 False L [0, 0, 0, 0, 0, 0, 0] Q [6, 0, 2, 4, 1, 4, 4] coincide True max-min 27223083696251506140
+16 E somma_ok True uniforme False Nmod7=0 False L [0, 0, 0, 0, 0, 0, 0] Q [0, 5, 4, 1, 1, 4, 4] coincide True max-min 12207176511261953050
+17 E somma_ok True uniforme False Nmod7=0 False L [0, 0, 0, 0, 0, 0, 0] Q [1, 3, 4, 6, 3, 5, 6] coincide True max-min 642721065070052114742
+18 E somma_ok True uniforme False Nmod7=0 False L [0, 0, 0, 0, 0, 0, 0] Q [5, 0, 1, 0, 6, 2, 0] coincide True max-min 65513190510734409521
+19 E somma_ok True uniforme False Nmod7=0 False L [0, 0, 0, 0, 0, 0, 0] Q [2, 6, 5, 0, 1, 4, 3] coincide True max-min 44212470340493118453
+20 E somma_ok True uniforme False Nmod7=0 False L [0, 0, 0, 0, 0, 0, 0] Q [6, 0, 4, 0, 4, 4, 3] coincide True max-min 7332301701149579533
+21 E somma_ok True uniforme False Nmod7=0 False L [0, 0, 0, 0, 0, 0, 0] Q [5, 6, 6, 3, 3, 3, 2] coincide True max-min 376976546620876083462453517
+22 E somma_ok True uniforme False Nmod7=0 False L [0, 0, 0, 0, 0, 0, 0] Q [4, 1, 4, 6, 0, 0, 6] coincide True max-min 7020550056685045224464364759
+23 E somma_ok True uniforme False Nmod7=0 False L [0, 0, 0, 0, 0, 0, 0] Q [2, 1, 1, 1, 3, 3, 5] coincide True max-min 65911278208734013610
+24 E somma_ok True uniforme False Nmod7=0 False L [0, 0, 0, 0, 0, 0, 0] Q [0, 6, 5, 3, 6, 6, 5] coincide True max-min 379892779057648948971731597
+25 E somma_ok True uniforme False Nmod7=0 False L [0, 0, 0, 0, 0, 0, 0] Q [3, 3, 2, 2, 6, 5, 0] coincide True max-min 559382403420239109012728962
+26 E somma_ok True uniforme False Nmod7=0 False L [0, 0, 0, 0, 0, 0, 0] Q [1, 5, 2, 5, 2, 4, 2] coincide True max-min 421716579728722820075505829
+27 E somma_ok True uniforme False Nmod7=0 False L [0, 0, 0, 0, 0, 0, 0] Q [4, 3, 3, 1, 2, 4, 4] coincide True max-min 14639857592606826571
+28 E somma_ok True uniforme False Nmod7=0 False L [0, 0, 0, 0, 0, 0, 0] Q [4, 4, 3, 3, 1, 2, 4] coincide True max-min 53197679632320989138902204
+29 E somma_ok True uniforme False Nmod7=0 False L [0, 0, 0, 0, 0, 0, 0] Q [4, 4, 0, 3, 3, 6, 1] coincide True max-min 7166704713057259149
+30 S somma_ok True uniforme False Nmod7=0 False L [0, 0, 0, 0, 0, 0, 0] Q [0, 0, 0, 0, 0, 0, 0] coincide True max-min 164304922105471526842123878
+31 S somma_ok True uniforme False Nmod7=0 False L [0, 0, 0, 0, 0, 0, 0] Q [5, 5, 5, 5, 5, 5, 5] coincide True max-min 28305412186727905116
+32 S somma_ok True uniforme False Nmod7=0 False L [0, 0, 0, 0, 0, 0, 0] Q [0, 0, 0, 0, 0, 0, 0] coincide True max-min 120216729073789246246
+33 S somma_ok True uniforme False Nmod7=0 False L [0, 0, 0, 0, 0, 0, 0] Q [2, 2, 2, 2, 2, 2, 2] coincide True max-min 70857219166543338010670
+34 S somma_ok True uniforme False Nmod7=0 False L [0, 0, 0, 0, 0, 0, 0] Q [2, 2, 2, 2, 2, 2, 2] coincide True max-min 93769125090785123441997642
+35 S somma_ok True uniforme False Nmod7=0 False L [0, 0, 0, 0, 0, 0, 0] Q [4, 4, 4, 4, 4, 4, 4] coincide True max-min 88852262452544452803

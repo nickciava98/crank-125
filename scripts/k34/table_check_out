@@ -1,0 +1,4 @@
+n = 99 from the enumeration: class sizes {1353839}
+table_99 at n = 124: equal classes False, sizes from 21174980 to 27659782, p(n)/125 = 22735524
+table_99 at n = 224: equal classes False, sizes from 189741409127 to 343453554869, p(n)/125 = 235636399534
+table_99 at n = 249: equal classes False, sizes from 1338638557221 to 2589526315502, p(n)/125 = 1709095358565

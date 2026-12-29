@@ -1,0 +1,28 @@
+PASS cores_upto t=5 sizes = enumeration, n <= 30
+PASS cores_upto t=7 sizes = enumeration, n <= 30
+PASS Garvan Bijection-1 sizes = abacus quotient sizes, s(lam) = total size, n <= 20
+PASS Dyson GF = enumeration (rank mod 5, n = 24)
+PASS AG GF = enumeration (crank mod 7, n = 26)
+PASS rank mod 5, n = 5k+4 <= 399
+PASS rank mod 7, n = 7k+5 <= 397
+PASS control: rank not mod 11 at n = 6
+PASS AG crank mod 5, n = 5k+4 <= 399
+PASS AG crank mod 7, n = 7k+5 <= 397
+PASS AG crank mod 11, n = 11k+6 <= 391
+PASS control: AG crank not mod 25 at n = 24
+PASS GKS crank mod 5 by enumeration, n in (4, 9, 14, 19)
+PASS GKS crank mod 7 by enumeration, n in (5, 12, 19)
+PASS GKS crank mod 11 by enumeration, n in (6, 17)
+PASS GKS crank mod 5 by Bijection 1 + cores, n = 124
+PASS GKS crank mod 7 by Bijection 1 + cores, n = 96
+PASS GKS crank mod 11 by Bijection 1 + cores, n = 39
+PASS Garvan 25 by enumeration, n = 24, 49
+PASS Garvan 25 core form = definition on partitions of 24, 29
+PASS Garvan 25 by Bijection 1, n = 25k+24 <= 249
+PASS control: Garvan 25 not mod 25 at n = 19
+PASS Garvan 49 by enumeration, n = 47
+PASS Garvan 49 by Bijection 1, n = 47, 96, 145
+PASS GKS 25 (crank, crank of gamma) on 5-cores of 25j+24, j <= 9
+PASS linear crank mod 25 (Theorem M, b = (0,1,1,2,3)), n = 24, 49
+PASS linear crank mod 25 fails for b = (0,1,2,3,4), n = 24
+time 19.9 s, failures: 0

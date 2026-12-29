@@ -1,0 +1,3 @@
+t = 7 i <= 13 : ordini dei fili con K suriettiva: 0 su 5040
+[]
+python3 l17_K.py 7 13  10.03s user 0.17s system 89% cpu 11.346 total

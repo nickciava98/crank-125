@@ -1,0 +1,9 @@
+t = 5, N = 599, prime 1: P = 67108351, g = 44619705 (order 25): 902839 products checked, 0 zero values  [17s]
+done
+t = 11, N = 721, prime 1: P = 67107569, g = 35406739 (order 121): 902839 products checked, 0 zero values  [22s]
+done
+t = 7, N = 2301, prime 1: P = 67108049, g = 12176666 (order 49): 902839 products checked, 0 zero values  [115s]
+done
+t = 5, N = 2474, prime 1: P = 67108351, g = 44619705 (order 25): 902839 products checked, 0 zero values  [130s]
+done
+all done

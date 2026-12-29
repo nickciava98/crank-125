@@ -1,0 +1,4 @@
+t = 5, n = 124: 125 cores, 20 float candidates, 20 exact L', 20 valid for all n so far [(0, 1, 3, 4, 0), (0, 2, 1, 3, 0), (0, 3, 4, 2, 0), (0, 4, 2, 1, 0)] [0s]
+t = 5, n = 249: 125 cores, 20 float candidates, 20 exact L', 20 valid for all n so far [(0, 1, 3, 4, 0), (0, 2, 1, 3, 0), (0, 3, 4, 2, 0), (0, 4, 2, 1, 0)] [0s]
+t = 5, n = 374: 250 cores, 20 float candidates, 20 exact L', 20 valid for all n so far [(0, 1, 3, 4, 0), (0, 2, 1, 3, 0), (0, 3, 4, 2, 0), (0, 4, 2, 1, 0)] [0s]
+done

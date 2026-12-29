@@ -1,0 +1,20 @@
+nuclei: taglie <= 78504, discordanze con la formula di a5: 0
+P calcolato (M <= 15700)
+α=1 j=1: K <= 15700 con K ≡ 2,3,4: prima discordanza -1; K con W non nullo 9420
+α=1 j=2: K <= 15700 con K ≡ 2,3,4: prima discordanza -1; K con W non nullo 9420
+α=1 j=3: K <= 15700 con K ≡ 2,3,4: prima discordanza -1; K con W non nullo 9420
+α=1 j=4: K <= 15700 con K ≡ 2,3,4: prima discordanza -1; K con W non nullo 9420
+α=2 j=1: K <= 15700 con K ≡ 2,3,4: prima discordanza -1; K con W non nullo 9420
+α=2 j=2: K <= 15700 con K ≡ 2,3,4: prima discordanza -1; K con W non nullo 9420
+α=2 j=3: K <= 15700 con K ≡ 2,3,4: prima discordanza -1; K con W non nullo 9420
+α=2 j=4: K <= 15700 con K ≡ 2,3,4: prima discordanza -1; K con W non nullo 9420
+α=3 j=1: K <= 15700 con K ≡ 2,3,4: prima discordanza -1; K con W non nullo 9420
+α=3 j=2: K <= 15700 con K ≡ 2,3,4: prima discordanza -1; K con W non nullo 9420
+α=3 j=3: K <= 15700 con K ≡ 2,3,4: prima discordanza -1; K con W non nullo 9420
+α=3 j=4: K <= 15700 con K ≡ 2,3,4: prima discordanza -1; K con W non nullo 9420
+α=4 j=1: K <= 15700 con K ≡ 2,3,4: prima discordanza -1; K con W non nullo 9420
+α=4 j=2: K <= 15700 con K ≡ 2,3,4: prima discordanza -1; K con W non nullo 9420
+α=4 j=3: K <= 15700 con K ≡ 2,3,4: prima discordanza -1; K con W non nullo 9420
+α=4 j=4: K <= 15700 con K ≡ 2,3,4: prima discordanza -1; K con W non nullo 9420
+TOTALE discordanze: 0; controllo con F (K <= 200): bersagli falliti 0, non bersagli costanti 0
+./sturm125 15700  23.62s user 0.12s system 26% cpu 1:28.51 total

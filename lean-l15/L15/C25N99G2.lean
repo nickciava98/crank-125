@@ -1,0 +1,9 @@
+import L15.Fast25
+import L15.Data99
+/-! # L15 at n = 99: level 25 and exact counts for the lines 8..11 (`native_decide`) -/
+namespace L15
+
+theorem c25N99G2 : cert25cnt 99 (Ls99.extract 8 12) (dds99.extract 8 12) = true := by
+  rw [← cert25cntF_eq]; native_decide
+
+end L15

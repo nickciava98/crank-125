@@ -1,0 +1,9 @@
+nuclei con alpha intero, taglia <= 1000 : 71040
+taglia = 15*a0**2 + 10*a0*a1 + 15*a0*a2 + 20*a0*a3 - 15*a0 + 10*a1**2 + 5*a1*a2 + 15*a1*a3 - 10*a1 + 10*a2**2 + 10*a2*a3 - 10*a2 + 15*a3**2 - 15*a3 + 4   esatto su tutti: True
+r0 = 3*a0**2 + 2*a0*a1 + 3*a0*a2 + 4*a0*a3 - 4*a0 + 2*a1**2 + a1*a2 + 3*a1*a3 - 3*a1 + 2*a2**2 + 2*a2*a3 - 3*a2 + 3*a3**2 - 4*a3 + 2   esatto su tutti: True
+r1 = 3*a0**2 + 2*a0*a1 + 3*a0*a2 + 4*a0*a3 - 4*a0 + 2*a1**2 + a1*a2 + 3*a1*a3 - 2*a1 + 2*a2**2 + 2*a2*a3 - 2*a2 + 3*a3**2 - 3*a3 + 1   esatto su tutti: True
+r2 = 3*a0**2 + 2*a0*a1 + 3*a0*a2 + 4*a0*a3 - 2*a0 + 2*a1**2 + a1*a2 + 3*a1*a3 - 2*a1 + 2*a2**2 + 2*a2*a3 - a2 + 3*a3**2 - 2*a3   esatto su tutti: True
+r3 = 3*a0**2 + 2*a0*a1 + 3*a0*a2 + 4*a0*a3 - 2*a0 + 2*a1**2 + a1*a2 + 3*a1*a3 - a1 + 2*a2**2 + 2*a2*a3 - 2*a2 + 3*a3**2 - 2*a3   esatto su tutti: True
+r4 = 3*a0**2 + 2*a0*a1 + 3*a0*a2 + 4*a0*a3 - 3*a0 + 2*a1**2 + a1*a2 + 3*a1*a3 - 2*a1 + 2*a2**2 + 2*a2*a3 - 2*a2 + 3*a3**2 - 4*a3 + 1   esatto su tutti: True
+h mod 5 funzione di alpha mod 5: True ; classi viste: 625
+h mod 5 funzione di alpha mod 25: True

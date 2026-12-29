@@ -1,0 +1,7 @@
+t=7 n=47 K=5 thread=8 task=6765
+F(n+1)=4807526976 parole_DFS=4807526976 somma_taglie_celle=4807526976
+ordinate=124754 non_ordinate=4807402222
+celle=10828800 max_ordinate/m=57/63 (0.904762) celle_con_piu_di_m=0
+classi=[686771746, 686771746, 686771746, 686771746, 686771746, 686771746, 686771746] somma=4807402222
+crank_ordinate_per_residuo=[17822, 17822, 17822, 17822, 17822, 17822, 17822]
+anomalie: F_vuoto=0 pezzo_non_coperto=0 membro_diverso=0 residuo_oltre_m=0

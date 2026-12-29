@@ -1,0 +1,3 @@
+α=1: decomposizione uguale alla somma diretta fino a q^80: True
+α=2: decomposizione uguale alla somma diretta fino a q^80: True
+TUTTO OK

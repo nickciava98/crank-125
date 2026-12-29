@@ -1,0 +1,11 @@
+t=5 n=224 mode=rw piece 0 |piece|=5352566164750 dimR=1 quotient dim=5: max dim 3, 120 subspaces of dim 3, exact OK 0 (57 s)
+     [(0, 0, 0, 1, 0, 4), (0, 1, 3, 0, 4, 2), (0, 1, 4, 2, 4, 4)] False
+     [(0, 0, 1, 3, 3, 1), (0, 1, 3, 0, 0, 2), (0, 1, 4, 2, 1, 4)] False
+     [(0, 0, 1, 0, 2, 1), (0, 1, 2, 1, 1, 2), (0, 1, 4, 4, 2, 1)] False
+     [(0, 1, 0, 3, 4, 2), (0, 1, 1, 3, 4, 1), (0, 1, 2, 1, 1, 1)] False
+     [(0, 0, 1, 2, 4, 0), (0, 1, 1, 1, 3, 1), (0, 1, 2, 3, 0, 2)] False
+     [(0, 1, 2, 2, 2, 4), (0, 1, 3, 0, 0, 3), (0, 1, 4, 1, 4, 0)] False
+t=5 n=224 mode=rw piece 1 |piece|=5554486702375 dimR=1 quotient dim=5: max dim 2, 0 subspaces of dim 3, exact OK 0 (2 s)
+t=5 n=224 mode=rw piece 2 |piece|=5881329729875 dimR=1 quotient dim=5: max dim 2, 0 subspaces of dim 3, exact OK 0 (2 s)
+t=5 n=224 mode=rw piece 3 |piece|=5894489461125 dimR=1 quotient dim=5: max dim 2, 0 subspaces of dim 3, exact OK 0 (2 s)
+t=5 n=224 mode=rw piece 4 |piece|=6771677883625 dimR=1 quotient dim=5: max dim 2, 0 subspaces of dim 3, exact OK 0 (2 s)

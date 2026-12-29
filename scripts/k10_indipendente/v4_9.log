@@ -1,0 +1,18 @@
+n=9 |W|=55 ordered=30 |E|=25
+ delta [[0, 0], [0, 0]] equidistributed (a,f) mod 5: 0
+ delta [[0, 0], [0, 1]] equidistributed (a,f) mod 5: 0
+ delta [[0, 0], [1, 0]] equidistributed (a,f) mod 5: 0
+ delta [[0, 0], [1, 1]] equidistributed (a,f) mod 5: 0
+ delta [[0, 1], [0, 0]] equidistributed (a,f) mod 5: 0
+ delta [[0, 1], [0, 1]] equidistributed (a,f) mod 5: 0
+ delta [[0, 1], [1, 0]] equidistributed (a,f) mod 5: 0
+ delta [[0, 1], [1, 1]] equidistributed (a,f) mod 5: 0
+ delta [[1, 0], [0, 0]] equidistributed (a,f) mod 5: 0
+ delta [[1, 0], [0, 1]] equidistributed (a,f) mod 5: 0
+ delta [[1, 0], [1, 0]] equidistributed (a,f) mod 5: 0
+ delta [[1, 0], [1, 1]] equidistributed (a,f) mod 5: 0
+ delta [[1, 1], [0, 0]] equidistributed (a,f) mod 5: 0
+ delta [[1, 1], [0, 1]] equidistributed (a,f) mod 5: 0
+ delta [[1, 1], [1, 0]] equidistributed (a,f) mod 5: 500
+ delta [[1, 1], [1, 1]] equidistributed (a,f) mod 5: 0
+total over all delta: 500

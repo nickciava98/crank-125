@@ -1,0 +1,4 @@
+reachable states: 10928
+end states (n>=19): 757
+invalid end states (n>=19): 0
+control, all n: invalid end states: 5 with cnt [(9, 3), (14, 2)]

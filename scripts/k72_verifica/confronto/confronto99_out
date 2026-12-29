@@ -1,0 +1,4 @@
+old99.bin: 1000000 codici; new99.bin: 1000000 codici
+discordanze: 0 su 1000000; per (g1, g2, T) diversi: {}
+classi A: [7699, 7815, 7820] ... 125 classi
+classi B: [7699, 7815, 7820] ... 125 classi

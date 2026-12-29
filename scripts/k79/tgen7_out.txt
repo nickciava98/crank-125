@@ -1,0 +1,7 @@
+t=7 α=1 r=0: nessun β
+t=7 α=1 r=1: nessun β
+t=7 α=1 r=2: nessun β
+t=7 α=1 r=3: nessun β
+t=7 α=1 r=4: nessun β
+t=7 α=1 r=5: nessun β
+t=7 α=1 r=6: nessun β

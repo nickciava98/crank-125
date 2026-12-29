@@ -1,0 +1,6 @@
+t = 7 1. rango delle differenze dei rappresentanti kappa = 0: 6 (atteso 6 )
+t = 7 2. H(-u) = 0 e H >= 0 su 2000 punti razionali del piano
+t = 7 3. taglia(M_a n) - taglia(n) + r_t non costante per ogni a: True
+t = 11 1. rango delle differenze dei rappresentanti kappa = 0: 10 (atteso 10 )
+t = 11 2. H(-u) = 0 e H >= 0 su 2000 punti razionali del piano
+t = 11 3. taglia(M_a n) - taglia(n) + r_t non costante per ogni a: True

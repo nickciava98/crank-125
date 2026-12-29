@@ -1,0 +1,2 @@
+n=74: partizioni 7089500, classi 125, taglie [56716], crank mod 125: True
+python3 crank125.py 74 3  600.96s user 4.01s system 60% cpu 16:33.82 total

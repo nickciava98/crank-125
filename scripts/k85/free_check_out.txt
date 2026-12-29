@@ -1,0 +1,2 @@
+5-uple in X con |T| <= 12: 41350; discordanze: 0; negativo (senza rotazione esce da X): 34465
+OK

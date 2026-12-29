@@ -1,0 +1,42 @@
+    (5, 1) 1
+    (5, 2) 1
+    (5, 3) 1
+    (5, 4) 1
+  ordine 5 con c1 -> c1 + cost != 0: 4
+  verifica su 2860 nuclei veri della classe (taglia <= 200): violazioni 0
+t=7: taglia = 7*x1**2 + 7*x1*x2 + 7*x1*x3 + 7*x1*x4 + 7*x1*x5 + 7*x1*x6 + x1 + 7*x2**2 + 7*x2*x3 + 7*x2*x4 + 7*x2*x5 + 7*x2*x6 + 2*x2 + 7*x3**2 + 7*x3*x4 + 7*x3*x5 + 7*x3*x6 + 3*x3 + 7*x4**2 + 7*x4*x5 + 7*x4*x6 + 4*x4 + 7*x5**2 + 7*x5*x6 + 5*x5 + 7*x6**2 + 6*x6
+  c1 = 5*x1 + 4*x2 + 3*x3 + 4*x4 + 5*x5  (lineare); classe dei nuclei: taglia = 5 mod 7
+  taglia mod t affine in c: True ; parte lineare mod t: [1, 2, 3, 4, 5, 6]
+  |Aut(L')| = 672, generatori 3
+  isometrie affini integre che conservano la taglia: (ordine, spostamento di c1 se costante) -> numero:
+    (1, 0) 1
+    (2, None) 7
+    (7, 1) 1
+    (7, 2) 1
+    (7, 3) 1
+    (7, 4) 1
+    (7, 5) 1
+    (7, 6) 1
+  ordine 7 con c1 -> c1 + cost != 0: 6
+  verifica su 21854 nuclei veri della classe (taglia <= 150): violazioni 0
+t=11: taglia = 11*x1**2 + 11*x1*x10 + 11*x1*x2 + 11*x1*x3 + 11*x1*x4 + 11*x1*x5 + 11*x1*x6 + 11*x1*x7 + 11*x1*x8 + 11*x1*x9 + x1 + 11*x10**2 + 11*x10*x2 + 11*x10*x3 + 11*x10*x4 + 11*x10*x5 + 11*x10*x6 + 11*x10*x7 + 11*x10*x8 + 11*x10*x9 + 10*x10 + 11*x2**2 + 11*x2*x3 + 11*x2*x4 + 11*x2*x5 + 11*x2*x6 + 11*x2*x7 + 11*x2*x8 + 11*x2*x9 + 2*x2 + 11*x3**2 + 11*x3*x4 + 11*x3*x5 + 11*x3*x6 + 11*x3*x7 + 11*x3*x8 + 11*x3*x9 + 3*x3 + 11*x4**2 + 11*x4*x5 + 11*x4*x6 + 11*x4*x7 + 11*x4*x8 + 11*x4*x9 + 4*x4 + 11*x5**2 + 11*x5*x6 + 11*x5*x7 + 11*x5*x8 + 11*x5*x9 + 5*x5 + 11*x6**2 + 11*x6*x7 + 11*x6*x8 + 11*x6*x9 + 6*x6 + 11*x7**2 + 11*x7*x8 + 11*x7*x9 + 7*x7 + 11*x8**2 + 11*x8*x9 + 8*x8 + 11*x9**2 + 9*x9
+  c1 = -6*x1 - 10*x2 - 12*x3 - 14*x4 - 15*x5 - 14*x6 - 12*x7 - 10*x8 - 6*x9  (lineare); classe dei nuclei: taglia = 6 mod 11
+  taglia mod t affine in c: True ; parte lineare mod t: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  |Aut(L')| = 2640, generatori 5
+  isometrie affini integre che conservano la taglia: (ordine, spostamento di c1 se costante) -> numero:
+    (1, 0) 1
+    (2, None) 11
+    (11, 1) 1
+    (11, 10) 1
+    (11, 2) 1
+    (11, 3) 1
+    (11, 4) 1
+    (11, 5) 1
+    (11, 6) 1
+    (11, 7) 1
+    (11, 8) 1
+    (11, 9) 1
+  ordine 11 con c1 -> c1 + cost != 0: 10
+  verifica su 449196 nuclei veri della classe (taglia <= 120): violazioni 0
+
+[exited with code 0]

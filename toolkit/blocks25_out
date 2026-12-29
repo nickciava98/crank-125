@@ -1,0 +1,2 @@
+classes mod 25 with sum 24 not split: 351
+their residues mod 5: Counter({(3, 3, 3, 3, 3, 4): 101, (0, 0, 0, 0, 0, 4): 100, (0, 0, 0, 0, 1, 3): 75, (0, 2, 3, 3, 3, 3): 75})

@@ -1,0 +1,10 @@
+M=3: |B_fixed| = 10 (mod 5 = 0)
+M=8: |B_fixed| = 135 (mod 5 = 0)
+M=13: |B_fixed| = 895 (mod 5 = 0)
+M=18: |B_fixed| = 4405 (mod 5 = 0)
+M=23: |B_fixed| = 17550 (mod 5 = 0)
+dopo M=3: forme vive 150000
+dopo M=8: forme vive 0
+dopo M=13: forme vive 0
+dopo M=18: forme vive 0
+dopo M=23: forme vive 0

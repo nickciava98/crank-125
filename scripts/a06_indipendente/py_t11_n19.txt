@@ -1,0 +1,5 @@
+t=11 n=19 |W|=6765 |E|=6275 ordinate=490
+celle=3 max_ordinate/m=47/55 (0.854545) celle_con_piu_di_m=0
+classi=[571, 570, 571, 570, 570, 571, 571, 570, 570, 571, 570] somma=6275
+sha256=87f9dfbc337a0a4eb936e75324e0bb5163c8900321000f97b4d74e158fb99169
+anomalie=0

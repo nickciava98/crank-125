@@ -1,0 +1,12 @@
+controllo: K sulle ordinate di 9 [6 6 6 6 6]
+controllo: K sulle ordinate di 14 [27 27 27 27 27]
+controllo: K sulle ordinate di 19 [98 98 98 98 98]
+controllo: K sulle ordinate di 24 [315 315 315 315 315]
+motivi adiacenti n = 14 |E| = 475 vive per j: {1: 37, 2: 37, 3: 37, 4: 37}
+motivi adiacenti n = 19 |E| = 6275 vive per j: {1: 0, 2: 0, 3: 0, 4: 0}
+motivi adiacenti n = 24 |E| = 73450 vive per j: {1: 0, 2: 0, 3: 0, 4: 0}
+motivi adiacenti n = 29 |E| = 827475 vive per j: {1: 0, 2: 0, 3: 0, 4: 0}
+motivi a distanza n = 14 |E| = 475 vive per j: {1: 150, 2: 150, 3: 150, 4: 150}
+motivi a distanza n = 19 |E| = 6275 vive per j: {1: 0, 2: 0, 3: 0, 4: 0}
+motivi a distanza n = 24 |E| = 73450 vive per j: {1: 0, 2: 0, 3: 0, 4: 0}
+motivi a distanza n = 29 |E| = 827475 vive per j: {1: 0, 2: 0, 3: 0, 4: 0}

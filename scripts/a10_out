@@ -1,0 +1,26 @@
+t=7 z=8 K=35 n=287 campioni per famiglia=20000
+  uniformi: peggiore ordinate/m = 0.3175, celle oltre m = 0
+    contesti 2b/L0/RK:15903 2b/L1/RK:1552 2b/L2+/RK:2545
+  parti<=2z: peggiore ordinate/m = 0.2540, celle oltre m = 0
+    contesti 2b/L0/R<K-2:4 2b/L0/RK:17193 2b/L1/RK:709 2b/L2+/RK:2094
+  al_piu_8_parti: peggiore ordinate/m = 0.5397, celle oltre m = 0
+    contesti 2b/L0/RK:18924 2b/L1/RK:1004 2b/L2+/RK:72
+  molti_1: peggiore ordinate/m = 0.5397, celle oltre m = 0
+    contesti 2b/L0/R<K-2:99 2b/L0/RK:18739 2b/L0/RK-1:894 2b/L0/RK-2:268
+  mirate_L=R: peggiore ordinate/m = 0.1913, celle oltre m = 0
+    contesti 1b/L0/R<K-2:19274 1b/L2+/R<K-2:726
+ESITO nessuna cella oltre m
+python3 a10_grandiK.py 7 35 20000  47.34s user 0.44s system 99% cpu 47.906 total
+t=11 z=10 K=35 n=359 campioni per famiglia=20000
+  uniformi: peggiore ordinate/m = 0.1564, celle oltre m = 0
+    contesti 2b/L0/RK:15704 2b/L1/RK:1885 2b/L2+/RK:2411
+  parti<=2z: peggiore ordinate/m = 0.1200, celle oltre m = 0
+    contesti 2b/L0/R<K-2:1 2b/L0/RK:16801 2b/L0/RK-1:1 2b/L1/RK:960 2b/L2+/R<K-2:1 2b/L2+/RK:2236
+  al_piu_8_parti: peggiore ordinate/m = 0.2727, celle oltre m = 0
+    contesti 2b/L0/RK:19181 2b/L1/RK:770 2b/L2+/RK:49
+  molti_1: peggiore ordinate/m = 0.2727, celle oltre m = 0
+    contesti 2b/L0/R<K-2:83 2b/L0/RK:18873 2b/L0/RK-1:830 2b/L0/RK-2:214
+  mirate_L=R: peggiore ordinate/m = 0.0479, celle oltre m = 0
+    contesti 1b/L0/R<K-2:19265 1b/L2+/R<K-2:735
+ESITO nessuna cella oltre m
+python3 a10_grandiK.py 11 35 20000  79.41s user 0.30s system 99% cpu 1:19.76 total

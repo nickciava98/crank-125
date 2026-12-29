@@ -1,0 +1,12 @@
+'L15.L15_of_certs' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ L15.sum_g_25._native.native_decide.ax_1_1,
+ L15.sum_g_5._native.native_decide.ax_1_1,
+ L15.wp25_spec._native.native_decide.ax_1_1]
+'L15.L15_of_certs2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ L15.sum_g_25._native.native_decide.ax_1_1,
+ L15.sum_g_5._native.native_decide.ax_1_1,
+ L15.wp25_spec._native.native_decide.ax_1_1]

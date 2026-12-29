@@ -1,0 +1,2 @@
+d99core.bin: 169229875 partitions; u1.S mod 5: 0 0 169229875 0 0; u2.S mod 5: 0 0 169229875 0 0
+d24core.bin: 1575 partitions; u1.S mod 5: 0 0 1575 0 0; u2.S mod 5: 0 0 1575 0 0

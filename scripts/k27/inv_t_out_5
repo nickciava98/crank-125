@@ -1,0 +1,6 @@
+t = 5, N = 99: a_(t^2)(N) = 0 mod 125; Mt fibres 126, not mult. of 125: 48; St2 fibres 20, not mult.: 15
+t = 5, N = 224: a_(t^2)(N) = 0 mod 125; Mt fibres 126, not mult. of 125: 48; St2 fibres 25, not mult.: 21
+t = 5, N = 349: a_(t^2)(N) = 0 mod 125; Mt fibres 126, not mult. of 125: 48; St2 fibres 25, not mult.: 20
+t = 5, N = 474: a_(t^2)(N) = 0 mod 125; Mt fibres 126, not mult. of 125: 48; St2 fibres 25, not mult.: 18
+t = 5, N = 124: a_(t^2)(N) = 0 mod 125; Mt fibres 126, not mult. of 125: 47; St2 fibres 25, not mult.: 17
+t = 5, N = 249: a_(t^2)(N) = 0 mod 125; Mt fibres 126, not mult. of 125: 0; St2 fibres 25, not mult.: 17

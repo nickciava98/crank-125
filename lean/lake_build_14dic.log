@@ -1,0 +1,342 @@
+⚠ [18250/18384] Replayed Crank.Defs
+warning: Crank/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18251/18384] Ran Crank.Defs:irArts
+warning: Crank/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18260/18384] Replayed Crank.Words
+warning: Crank/Words.lean:91:41: Variable name `hw` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hw
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [18264/18384] Replayed Crank.LemmaL
+warning: Crank/LemmaL.lean:17:10: `List.dropLast_cons₂` has been deprecated: Use `List.dropLast_cons_cons` instead
+
+Hint: Replace the deprecated name:
+  List.dropLast_cons₂̵_̲c̲o̲n̲s̲
+warning: Crank/LemmaL.lean:17:10: This simp argument is unused:
+  List.dropLast_cons₂
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [List.getLast_cons_cons]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Crank/LemmaL.lean:17:31: This simp argument is unused:
+  List.getLast_cons_cons
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [List.dropLast_cons₂]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Crank/LemmaL.lean:43:76: This simp argument is unused:
+  List.mem_cons
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.head?_cons, Option.toList_some, List.isChain_singleton, Option.mem_def, Option.some.injEq,
+    true_and]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Crank/LemmaL.lean:74:21: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+warning: Crank/LemmaL.lean:160:65: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+⚠ [18266/18384] Replayed Crank.Compress
+warning: Crank/Compress.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18267/18384] Ran Crank.Compress:irArts
+warning: Crank/Compress.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18268/18384] Replayed Crank.TR.Fib
+warning: Crank/TR/Fib.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18269/18384] Ran Crank.TR.Fib:irArts
+warning: Crank/TR/Fib.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18270/18384] Replayed Crank.K125.Eval
+warning: Crank/K125/Eval.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18271/18384] Ran Crank.K125.Eval:irArts
+warning: Crank/K125/Eval.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18272/18384] Replayed Crank.K125.Series
+warning: Crank/K125/Series.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18273/18384] Ran Crank.K125.Series:irArts
+warning: Crank/K125/Series.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18276/18384] Replayed Crank.K125.AutoDefs
+warning: Crank/K125/AutoDefs.lean:510:10: `ite_cond_eq_false` has been deprecated: Use `ite_eq_right_of_eq_false` instead
+
+Hint: Replace the deprecated name:
+  i̵t̵e̵_̵c̵o̵n̵d̵_̵e̵q̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲_̲o̲f̲_̲e̲q̲_̲f̲a̲l̲s̲e̲
+warning: Crank/K125/AutoDefs.lean:511:10: `ite_cond_eq_true` has been deprecated: Use `ite_eq_left_of_eq_true` instead
+
+Hint: Replace the deprecated name:
+  i̵t̵e̵_̵c̵o̵n̵d̵_̵e̵q̵_̵t̵r̵u̵e̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲_̲o̲f̲_̲e̲q̲_̲t̲r̲u̲e̲
+warning: Crank/K125/AutoDefs.lean:564:28: This simp argument is unused:
+  List.filter_cons
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Crank/K125/AutoDefs.lean:593:12: `ite_cond_eq_false` has been deprecated: Use `ite_eq_right_of_eq_false` instead
+
+Hint: Replace the deprecated name:
+  i̵t̵e̵_̵c̵o̵n̵d̵_̵e̵q̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲_̲o̲f̲_̲e̲q̲_̲f̲a̲l̲s̲e̲
+warning: Crank/K125/AutoDefs.lean:597:41: This simp argument is unused:
+  List.filter_cons
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Crank/K125/AutoDefs.lean:597:62: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Crank/K125/AutoDefs.lean:597:62: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [18284/18384] Replayed Crank.K125.ProdAction
+warning: Crank/K125/ProdAction.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18285/18384] Ran Crank.K125.ProdAction:irArts
+warning: Crank/K125/ProdAction.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18286/18384] Replayed Crank.K125.Theta
+warning: Crank/K125/Theta.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18287/18384] Ran Crank.K125.Theta:irArts
+warning: Crank/K125/Theta.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18320/18384] Replayed Crank.Models
+warning: Crank/Models.lean:84:37: This simp argument is unused:
+  and_true
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [chain_toList, true_and, Option.mem_def, Option.some.injEq, forall_eq']
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Crank/Models.lean:121:40: This simp argument is unused:
+  cst
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Tm.ev, var]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [18326/18384] Replayed Crank.Fuse
+warning: Crank/Fuse.lean:83:29: Variable name `hLk` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hLk
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [18328/18384] Replayed Crank.Valid
+warning: Crank/Valid.lean:43:6: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Crank/Valid.lean:43:17: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Crank/Valid.lean:107:24: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Crank/Valid.lean:107:43: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Crank/Valid.lean:149:28: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Crank/Valid.lean:149:47: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+⚠ [18332/18384] Replayed Crank.Cells
+warning: Crank/Cells.lean:29:22: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Crank/Cells.lean:29:41: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Crank/Cells.lean:45:6: This simp argument is unused:
+  show j + 3 - 1 - 1 = j + 1 by omega
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [fusP, fusQ, tbl, show j + 3 - 0 = j + 2 + 1 by omega, show j + 3 - 1 = j + 1 + 1 by omega, rep_succ]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [18334/18384] Replayed Crank.Partition
+warning: Crank/Partition.lean:150:55: Unused tactic linter: `exact e2` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [18336/18384] Replayed Crank.Count
+warning: Crank/Count.lean:38:47: This simp argument is unused:
+  List.filter_cons
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hp, ih]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Crank/Count.lean:43:48: This simp argument is unused:
+  List.count_cons
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [h, ih]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Crank/Count.lean:43:72: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Crank/Count.lean:43:72: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [18340/18384] Replayed Crank.Main
+warning: Crank/Main.lean:52:46: This simp argument is unused:
+  List.filter_cons
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [h, ih]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Crank/Main.lean:52:71: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Crank/Main.lean:52:71: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [18348/18384] Replayed Crank.CA.Count
+warning: Crank/CA/Count.lean:54:35: This simp argument is unused:
+  List.count_cons
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [18352/18384] Replayed Crank.CA.Data
+warning: Crank/CA/Data.lean:244:35: This simp argument is unused:
+  show min K 2 = 2 by omega
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [ss1, pieces1, posOf, show 1 ≤ K by omega, hK]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [18354/18384] Replayed Crank.CA.Model
+warning: Crank/CA/Model.lean:36:30: This simp argument is unused:
+  List.flatten_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [choices, cntC, List.append_nil]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Crank/CA/Model.lean:36:48: This simp argument is unused:
+  List.append_nil
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [choices, cntC, List.flatten_nil]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Crank/CA/Model.lean:99:12: This simp argument is unused:
+  List.filter_cons
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hp, h a (by simp) hp]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Crank/CA/Model.lean:100:41: This simp argument is unused:
+  List.filter_cons
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hp, hq]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [18358/18384] Replayed Crank.CA.Two
+warning: Crank/CA/Two.lean:141:59: This simp argument is unused:
+  Nat.add_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [rDR, evR, Tm.ev, var, cst, B, Function.comp_def]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Crank/CA/Two.lean:154:32: This simp argument is unused:
+  List.append_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.append_nil, List.nil_append, List.cons_append]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Crank/CA/Two.lean:164:74: This simp argument is unused:
+  List.filter_cons
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hc, hp, Function.comp_def]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Crank/CA/Two.lean:164:111: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Crank/CA/Two.lean:164:111: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [18360/18384] Replayed Crank.CA.Reduce
+warning: Crank/CA/Reduce.lean:49:40: This simp argument is unused:
+  List.mem_singleton
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.mem_cons, List.not_mem_nil, or_false] at ht
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Crank/CA/Reduce.lean:59:40: This simp argument is unused:
+  List.mem_singleton
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.mem_cons, List.not_mem_nil, or_false] at ht
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [18362/18384] Replayed Crank.CA.Good
+warning: Crank/CA/Good.lean:156:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+⚠ [18372/18384] Replayed Crank.TR.Bound
+warning: Crank/TR/Bound.lean:82:23: This simp argument is unused:
+  sum_map_const' k A
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Crank/TR/Bound.lean:121:36: This simp argument is unused:
+  List.filter_cons
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hp]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Crank/TR/Bound.lean:121:54: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Crank/TR/Bound.lean:121:54: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Crank/TR/Bound.lean:140:35: This simp argument is unused:
+  Function.comp_def
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Rs]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [18374/18384] Replayed Crank.TR.Growth
+warning: Crank/TR/Growth.lean:49:52: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: Crank/TR/Growth.lean:49:37: Unused tactic linter: there are no goals left for `try (funext w; simp [almost_one])`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Crank/TR/Growth.lean:96:16: This simp argument is unused:
+  dl_cons
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [18382/18384] Built Crank (29s)
+Build completed successfully (18384 jobs).

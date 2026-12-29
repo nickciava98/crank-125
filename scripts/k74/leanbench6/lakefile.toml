@@ -1,0 +1,8 @@
+name = "a6bench"
+[[lean_lib]]
+name = "CrankFast"
+srcDir = "../../../lean"
+roots = ["CrankFast.A6"]
+[[lean_exe]]
+name = "bench6"
+root = "Bench6"

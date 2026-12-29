@@ -1,0 +1,6 @@
+nb=2 pesi=None indice 5: |Aut(L)| = 28800 = {2: 7, 3: 2, 5: 2}, generatori 2
+classe (0,): orbita del centro 120, stabilizzatore di ordine 240 = {2: 4, 3: 1, 5: 1}; sottogruppo generato 240; ordine 5 con f: 0
+classe (1,): orbita del centro 120, stabilizzatore di ordine 240 = {2: 4, 3: 1, 5: 1}; sottogruppo generato 240; ordine 5 con f: 0
+classe (2,): orbita del centro 120, stabilizzatore di ordine 240 = {2: 4, 3: 1, 5: 1}; sottogruppo generato 240; ordine 5 con f: 24
+classe (3,): orbita del centro 144, stabilizzatore di ordine 200 = {2: 3, 5: 2}; sottogruppo generato 200; ordine 5 con f: 16
+classe (4,): orbita del centro 120, stabilizzatore di ordine 240 = {2: 4, 3: 1, 5: 1}; sottogruppo generato 240; ordine 5 con f: 24

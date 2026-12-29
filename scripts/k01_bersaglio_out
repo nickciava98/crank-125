@@ -1,0 +1,7 @@
+p: residui con 125 | p(125k+r) per 125k+r <= 60000: [74, 99, 124]
+c: residui con 125 | c(125k+r) per 125k+r <= 60000: [124]
+  c(125*0+74) = 50 mod 125
+  c(125*0+99) = 75 mod 125
+c: residui mod 5 con 5 | c: [4]
+c: residui mod 25 con 25 | c: [24]
+F(125)= 0  p(124) mod 125 = 0

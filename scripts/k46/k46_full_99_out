@@ -1,0 +1,7 @@
+done 169229875 partitions (n=99)
+n=99 p(n)=169229875 |C|=6769195 q=|C|/5=1353839
+d2 (r0..r4,g0..g4)           fibra max 11843 (cella 0) vs q=1353839  ratio 0.0087  fibre sovraccariche 0  -> non decisa
+d2 rank (r0..r4)             fibra max 67231 (cella 0) vs q=1353839  ratio 0.0497  fibre sovraccariche 0  -> non decisa
+d2 gc3 (g0..g4)              fibra max 2289015 (cella 0) vs q=1353839  ratio 1.6908  fibre sovraccariche 25  -> ESCLUSA (sovraccarico)
+d1 (c1..c4,m0..m4)           fibra max 46150 (cella 0) vs q=1353839  ratio 0.0341  fibre sovraccariche 0  -> non decisa
+d1+d2 (19 coordinate)        fibra max 118 (cella 0) vs q=1353839  ratio 0.0001  fibre sovraccariche 0  -> non decisa

@@ -1,0 +1,8 @@
+M=25 line 0: 169229875 partitions, zeros 0 -> l99core_25/1,0,0,0,0,0,0,0,2,4,0,2,1,2,0.txt
+M=25 line 1: 169229875 partitions, zeros 0 -> l99core_25/1,0,0,0,0,0,0,0,2,4,1,4,4,1,0.txt
+M=25 line 2: 169229875 partitions, zeros 0 -> l99core_25/1,0,0,0,0,0,0,0,2,4,2,1,2,0,0.txt
+M=25 line 3: 169229875 partitions, zeros 0 -> l99core_25/1,0,0,0,0,0,0,0,2,4,3,3,0,4,0.txt
+M=25 line 4: 169229875 partitions, zeros 0 -> l99core_25/1,0,0,0,0,0,0,0,2,4,4,0,3,3,0.txt
+M=25 line 5: 169229875 partitions, zeros 0 -> l99core_25/1,0,0,0,0,0,0,0,3,1,0,3,4,3,0.txt
+M=25 line 6: 169229875 partitions, zeros 0 -> l99core_25/1,0,0,0,0,0,0,0,3,1,1,0,2,2,0.txt
+M=25 line 7: 169229875 partitions, zeros 1 -> l99core_25/1,0,0,0,0,0,0,0,3,1,2,2,0,1,0.txt

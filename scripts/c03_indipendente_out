@@ -1,0 +1,12 @@
+n=9 |W_n|=55 |E_n|=25 classi=[5, 5, 5, 5, 5] celle_non_valide=0 sha256=4ab45d7179ac271f775eafd79f15f887047d22f0dc691a36a91fc90812a6e36f
+  controlli: partizione_ok=True stats={'cells1': 4, 'cells2': 1, 'fused': 1, 'invalid': 0, 'gmismatch': 0, 'sizebad': 0} assegnazioni_errate=0 tempi=0.1s+0.1s
+n=14 |W_n|=610 |E_n|=475 classi=[95, 95, 95, 95, 95] celle_non_valide=0 sha256=7a3da48e8972684ae14040ff491a29492041a2bc638c2f691b1529e85298b0c8
+  controlli: partizione_ok=True stats={'cells1': 21, 'cells2': 19, 'fused': 3, 'invalid': 0, 'gmismatch': 0, 'sizebad': 0} assegnazioni_errate=0 tempi=0.1s+0.1s
+n=19 |W_n|=6765 |E_n|=6275 classi=[1255, 1255, 1255, 1255, 1255] celle_non_valide=0 sha256=d4713e9795d741906d5fe4078db66128cc07ca21d9e8df020bd9b662d59a75f7
+  controlli: partizione_ok=True stats={'cells1': 102, 'cells2': 249, 'fused': 3, 'invalid': 0, 'gmismatch': 0, 'sizebad': 0} assegnazioni_errate=0 tempi=0.1s+0.1s
+n=24 |W_n|=75025 |E_n|=73450 classi=[14690, 14690, 14690, 14690, 14690] celle_non_valide=0 sha256=7c929de4d2323cc3283b3e30cf99060821bca7fe8cea1cb80e3fac70e39c94e1
+  controlli: partizione_ok=True stats={'cells1': 399, 'cells2': 2920, 'fused': 3, 'invalid': 0, 'gmismatch': 0, 'sizebad': 0} assegnazioni_errate=0 tempi=0.1s+0.1s
+n=29 |W_n|=832040 |E_n|=827475 classi=[165495, 165495, 165495, 165495, 165495] celle_non_valide=0 sha256=d08336a42caef5c541397045f59f56ce1844ef19d8063ab175d7a5cd1743152c
+  controlli: partizione_ok=True stats={'cells1': 1452, 'cells2': 32990, 'fused': 3, 'invalid': 0, 'gmismatch': 0, 'sizebad': 0} assegnazioni_errate=0 tempi=0.9s+0.5s
+n=34 |W_n|=9227465 |E_n|=9215155 classi=[1843031, 1843031, 1843031, 1843031, 1843031] celle_non_valide=0 sha256=e172a845dd726d74f27ad26b2d6806c91e41b789f8c356ebd1901337b0c98871
+  controlli: partizione_ok=True stats={'cells1': 5097, 'cells2': 368078, 'fused': 3, 'invalid': 0, 'gmismatch': 0, 'sizebad': 0} assegnazioni_errate=0 tempi=10.4s+3.0s

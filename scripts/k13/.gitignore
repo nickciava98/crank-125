@@ -1,0 +1,15 @@
+*.bin
+p15
+p15g
+p15l
+p15l.c
+p15dump
+p15lift
+p15check
+dati.noindex/
+d124core.bin
+d99core.bin
+d24core.bin
+p15lr
+p15stream
+relcheck

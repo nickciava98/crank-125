@@ -1,0 +1,2 @@
+K <= 120: 16 coppie (α, j); bersagli falliti: []; equidistribuita fuori dai bersagli: []
+|R₁(K)| per K = 0..8: [37, 679, 4990, 22625, 80160, 227632, 584335, 1328780, 2851750]

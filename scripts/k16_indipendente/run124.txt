@@ -1,0 +1,225 @@
+n=124 span: d=13 pivots=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 14] relations(u, const)=[([0, 0, 0, 0, 0, 0, 0, 0, 1, 2, 1, 3, 1, 0, 0], 2), ([0, 0, 0, 0, 0, 0, 0, 0, 3, 1, 2, 2, 0, 1, 0], 2)] [819s]
+fft5 p=4294966651: 29 zeros [596s]
+fft5 p=4294966001: 28 zeros [546s]
+  candidate [2, 2, 2, 1, 0, 4, 0, 3, 0, 2, 0, 4, 0, 0, 1] in p1  [568395845, 568361151, 568425228, 568385593, 568372683] NOT (false zero mod p)
+(a) exact-confirmed pivot-supported vectors: 28; lines in quotient: 7; |R|=25; vectors in F5^15: 700; lines: 175
+  quotient line rep (0, 0, 0, 0, 0, 0, 0, 0, 1, 2, 0, 0, 0, 0, 0)
+  quotient line rep (0, 0, 0, 0, 0, 0, 1, 0, 1, 2, 0, 0, 0, 0, 0)
+  quotient line rep (0, 0, 0, 0, 0, 0, 1, 0, 2, 4, 0, 0, 0, 0, 0)
+  quotient line rep (0, 0, 0, 0, 0, 0, 1, 0, 3, 1, 0, 0, 0, 0, 0)
+  quotient line rep (0, 0, 0, 0, 0, 0, 1, 0, 4, 3, 0, 0, 0, 0, 0)
+  quotient line rep (0, 1, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+  quotient line rep (1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+(b) 175 lines, processing 175 (classes [0, 1, 2, 3, 4], batch 5)
+  line 0 abar=000000001200000 class 0: zeros mod p1 = 0
+  line 1 abar=000000001212340 class 0: zeros mod p1 = 0
+  line 2 abar=000000001224130 class 0: zeros mod p1 = 0
+  line 3 abar=000000001231420 class 0: zeros mod p1 = 0
+  line 4 abar=000000001243210 class 0: zeros mod p1 = 0
+  batch done [790s]
+  line 5 abar=000000002401310 class 0: zeros mod p1 = 0
+  line 6 abar=000000002413100 class 0: zeros mod p1 = 0
+  line 7 abar=000000002420440 class 0: zeros mod p1 = 0
+  line 8 abar=000000002432230 class 0: zeros mod p1 = 0
+  line 9 abar=000000002444020 class 0: zeros mod p1 = 0
+  batch done [761s]
+  line 10 abar=000000003102120 class 0: zeros mod p1 = 0
+  line 11 abar=000000003114410 class 0: zeros mod p1 = 0
+  line 12 abar=000000003121200 class 0: zeros mod p1 = 0
+  line 13 abar=000000003133040 class 0: zeros mod p1 = 0
+  line 14 abar=000000003140330 class 0: zeros mod p1 = 0
+  batch done [786s]
+  line 15 abar=000000004303430 class 0: zeros mod p1 = 0
+  line 16 abar=000000004310220 class 0: zeros mod p1 = 0
+  line 17 abar=000000004322010 class 0: zeros mod p1 = 0
+  line 18 abar=000000004334300 class 0: zeros mod p1 = 0
+  line 19 abar=000000004341140 class 0: zeros mod p1 = 0
+  batch done [783s]
+  line 20 abar=000000000004240 class 0: zeros mod p1 = 0
+  line 21 abar=000000000011030 class 0: zeros mod p1 = 0
+  line 22 abar=000000000023320 class 0: zeros mod p1 = 0
+  line 23 abar=000000000030110 class 0: zeros mod p1 = 0
+  line 24 abar=000000000042400 class 0: zeros mod p1 = 0
+  batch done [732s]
+  line 25 abar=000000101200000 class 0: zeros mod p1 = 0
+  line 26 abar=000000101212340 class 0: zeros mod p1 = 0
+  line 27 abar=000000101224130 class 0: zeros mod p1 = 0
+  line 28 abar=000000101231420 class 0: zeros mod p1 = 0
+  line 29 abar=000000101243210 class 0: zeros mod p1 = 1
+  batch done [772s]
+  line 30 abar=000000102401310 class 0: zeros mod p1 = 0
+  line 31 abar=000000102413100 class 0: zeros mod p1 = 0
+  line 32 abar=000000102420440 class 0: zeros mod p1 = 0
+  line 33 abar=000000102432230 class 0: zeros mod p1 = 0
+  line 34 abar=000000102444020 class 0: zeros mod p1 = 0
+  batch done [755s]
+  line 35 abar=000000103102120 class 0: zeros mod p1 = 0
+  line 36 abar=000000103114410 class 0: zeros mod p1 = 0
+  line 37 abar=000000103121200 class 0: zeros mod p1 = 0
+  line 38 abar=000000103133040 class 0: zeros mod p1 = 0
+  line 39 abar=000000103140330 class 0: zeros mod p1 = 0
+  batch done [756s]
+  line 40 abar=000000104303430 class 0: zeros mod p1 = 1
+  line 41 abar=000000104310220 class 0: zeros mod p1 = 1
+  line 42 abar=000000104322010 class 0: zeros mod p1 = 0
+  line 43 abar=000000104334300 class 0: zeros mod p1 = 0
+  line 44 abar=000000104341140 class 0: zeros mod p1 = 0
+  batch done [756s]
+  line 45 abar=000000100004240 class 0: zeros mod p1 = 0
+  line 46 abar=000000100011030 class 0: zeros mod p1 = 0
+  line 47 abar=000000100023320 class 0: zeros mod p1 = 0
+  line 48 abar=000000100030110 class 0: zeros mod p1 = 0
+  line 49 abar=000000100042400 class 0: zeros mod p1 = 0
+  batch done [781s]
+  line 50 abar=000000102400000 class 0: zeros mod p1 = 0
+  line 51 abar=000000102412340 class 0: zeros mod p1 = 0
+  line 52 abar=000000102424130 class 0: zeros mod p1 = 1
+  line 53 abar=000000102431420 class 0: zeros mod p1 = 0
+  line 54 abar=000000102443210 class 0: zeros mod p1 = 0
+  batch done [784s]
+  line 55 abar=000000103101310 class 0: zeros mod p1 = 0
+  line 56 abar=000000103113100 class 0: zeros mod p1 = 0
+  line 57 abar=000000103120440 class 0: zeros mod p1 = 0
+  line 58 abar=000000103132230 class 0: zeros mod p1 = 0
+  line 59 abar=000000103144020 class 0: zeros mod p1 = 0
+  batch done [782s]
+  line 60 abar=000000104302120 class 0: zeros mod p1 = 0
+  line 61 abar=000000104314410 class 0: zeros mod p1 = 0
+  line 62 abar=000000104321200 class 0: zeros mod p1 = 0
+  line 63 abar=000000104333040 class 0: zeros mod p1 = 0
+  line 64 abar=000000104340330 class 0: zeros mod p1 = 0
+  batch done [812s]
+  line 65 abar=000000100003430 class 0: zeros mod p1 = 0
+  line 66 abar=000000100010220 class 0: zeros mod p1 = 0
+  line 67 abar=000000100022010 class 0: zeros mod p1 = 0
+  line 68 abar=000000100034300 class 0: zeros mod p1 = 0
+  line 69 abar=000000100041140 class 0: zeros mod p1 = 0
+  batch done [792s]
+  line 70 abar=000000101204240 class 0: zeros mod p1 = 0
+  line 71 abar=000000101211030 class 0: zeros mod p1 = 0
+  line 72 abar=000000101223320 class 0: zeros mod p1 = 0
+  line 73 abar=000000101230110 class 0: zeros mod p1 = 0
+  line 74 abar=000000101242400 class 0: zeros mod p1 = 0
+  batch done [822s]
+  line 75 abar=000000103100000 class 0: zeros mod p1 = 0
+  line 76 abar=000000103112340 class 0: zeros mod p1 = 0
+  line 77 abar=000000103124130 class 0: zeros mod p1 = 0
+  line 78 abar=000000103131420 class 0: zeros mod p1 = 0
+  line 79 abar=000000103143210 class 0: zeros mod p1 = 0
+  batch done [779s]
+  line 80 abar=000000104301310 class 0: zeros mod p1 = 0
+  line 81 abar=000000104313100 class 0: zeros mod p1 = 0
+  line 82 abar=000000104320440 class 0: zeros mod p1 = 0
+  line 83 abar=000000104332230 class 0: zeros mod p1 = 0
+  line 84 abar=000000104344020 class 0: zeros mod p1 = 0
+  batch done [814s]
+  line 85 abar=000000100002120 class 0: zeros mod p1 = 0
+  line 86 abar=000000100014410 class 0: zeros mod p1 = 0
+  line 87 abar=000000100021200 class 0: zeros mod p1 = 0
+  line 88 abar=000000100033040 class 0: zeros mod p1 = 0
+  line 89 abar=000000100040330 class 0: zeros mod p1 = 0
+  batch done [811s]
+  line 90 abar=000000101203430 class 0: zeros mod p1 = 0
+  line 91 abar=000000101210220 class 0: zeros mod p1 = 0
+  line 92 abar=000000101222010 class 0: zeros mod p1 = 0
+  line 93 abar=000000101234300 class 0: zeros mod p1 = 0
+  line 94 abar=000000101241140 class 0: zeros mod p1 = 0
+  batch done [817s]
+  line 95 abar=000000102404240 class 0: zeros mod p1 = 1
+  line 96 abar=000000102411030 class 0: zeros mod p1 = 0
+  line 97 abar=000000102423320 class 0: zeros mod p1 = 0
+  line 98 abar=000000102430110 class 0: zeros mod p1 = 0
+  line 99 abar=000000102442400 class 0: zeros mod p1 = 1
+  batch done [802s]
+  line 100 abar=000000104300000 class 0: zeros mod p1 = 0
+  line 101 abar=000000104312340 class 0: zeros mod p1 = 0
+  line 102 abar=000000104324130 class 0: zeros mod p1 = 0
+  line 103 abar=000000104331420 class 0: zeros mod p1 = 0
+  line 104 abar=000000104343210 class 0: zeros mod p1 = 0
+  batch done [739s]
+  line 105 abar=000000100001310 class 0: zeros mod p1 = 0
+  line 106 abar=000000100013100 class 0: zeros mod p1 = 0
+  line 107 abar=000000100020440 class 0: zeros mod p1 = 0
+  line 108 abar=000000100032230 class 0: zeros mod p1 = 0
+  line 109 abar=000000100044020 class 0: zeros mod p1 = 0
+  batch done [656s]
+  line 110 abar=000000101202120 class 0: zeros mod p1 = 0
+  line 111 abar=000000101214410 class 0: zeros mod p1 = 0
+  line 112 abar=000000101221200 class 0: zeros mod p1 = 0
+  line 113 abar=000000101233040 class 0: zeros mod p1 = 0
+  line 114 abar=000000101240330 class 0: zeros mod p1 = 0
+  batch done [1526s]
+  line 115 abar=000000102403430 class 0: zeros mod p1 = 0
+  line 116 abar=000000102410220 class 0: zeros mod p1 = 0
+  line 117 abar=000000102422010 class 0: zeros mod p1 = 0
+  line 118 abar=000000102434300 class 0: zeros mod p1 = 0
+  line 119 abar=000000102441140 class 0: zeros mod p1 = 0
+  batch done [1493s]
+  line 120 abar=000000103104240 class 0: zeros mod p1 = 0
+  line 121 abar=000000103111030 class 0: zeros mod p1 = 0
+  line 122 abar=000000103123320 class 0: zeros mod p1 = 0
+  line 123 abar=000000103130110 class 0: zeros mod p1 = 0
+  line 124 abar=000000103142400 class 0: zeros mod p1 = 0
+  batch done [1452s]
+  line 125 abar=014000000000000 class 0: zeros mod p1 = 0
+  line 126 abar=014000000012340 class 0: zeros mod p1 = 0
+  line 127 abar=014000000024130 class 0: zeros mod p1 = 0
+  line 128 abar=014000000031420 class 0: zeros mod p1 = 0
+  line 129 abar=014000000043210 class 0: zeros mod p1 = 0
+  batch done [1451s]
+  line 130 abar=014000001201310 class 0: zeros mod p1 = 0
+  line 131 abar=014000001213100 class 0: zeros mod p1 = 0
+  line 132 abar=014000001220440 class 0: zeros mod p1 = 0
+  line 133 abar=014000001232230 class 0: zeros mod p1 = 0
+  line 134 abar=014000001244020 class 0: zeros mod p1 = 0
+  batch done [1377s]
+  line 135 abar=014000002402120 class 0: zeros mod p1 = 0
+  line 136 abar=014000002414410 class 0: zeros mod p1 = 0
+  line 137 abar=014000002421200 class 0: zeros mod p1 = 0
+  line 138 abar=014000002433040 class 0: zeros mod p1 = 0
+  line 139 abar=014000002440330 class 0: zeros mod p1 = 0
+  batch done [1392s]
+  line 140 abar=014000003103430 class 0: zeros mod p1 = 0
+  line 141 abar=014000003110220 class 0: zeros mod p1 = 1
+  line 142 abar=014000003122010 class 0: zeros mod p1 = 0
+  line 143 abar=014000003134300 class 0: zeros mod p1 = 0
+  line 144 abar=014000003141140 class 0: zeros mod p1 = 0
+  batch done [1388s]
+  line 145 abar=014000004304240 class 0: zeros mod p1 = 0
+  line 146 abar=014000004311030 class 0: zeros mod p1 = 0
+  line 147 abar=014000004323320 class 0: zeros mod p1 = 0
+  line 148 abar=014000004330110 class 0: zeros mod p1 = 0
+  line 149 abar=014000004342400 class 0: zeros mod p1 = 0
+  batch done [1397s]
+  line 150 abar=100000000000000 class 0: zeros mod p1 = 0
+  line 151 abar=100000000012340 class 0: zeros mod p1 = 0
+  line 152 abar=100000000024130 class 0: zeros mod p1 = 0
+  line 153 abar=100000000031420 class 0: zeros mod p1 = 0
+  line 154 abar=100000000043210 class 0: zeros mod p1 = 0
+  batch done [1524s]
+  line 155 abar=100000001201310 class 0: zeros mod p1 = 0
+  line 156 abar=100000001213100 class 0: zeros mod p1 = 0
+  line 157 abar=100000001220440 class 0: zeros mod p1 = 0
+  line 158 abar=100000001232230 class 0: zeros mod p1 = 0
+  line 159 abar=100000001244020 class 0: zeros mod p1 = 0
+  batch done [1651s]
+  line 160 abar=100000002402120 class 0: zeros mod p1 = 0
+  line 161 abar=100000002414410 class 0: zeros mod p1 = 0
+  line 162 abar=100000002421200 class 0: zeros mod p1 = 0
+  line 163 abar=100000002433040 class 0: zeros mod p1 = 0
+  line 164 abar=100000002440330 class 0: zeros mod p1 = 0
+  batch done [1562s]
+  line 165 abar=100000003103430 class 0: zeros mod p1 = 0
+  line 166 abar=100000003110220 class 0: zeros mod p1 = 0
+  line 167 abar=100000003122010 class 0: zeros mod p1 = 0
+  line 168 abar=100000003134300 class 0: zeros mod p1 = 0
+  line 169 abar=100000003141140 class 0: zeros mod p1 = 0
+  batch done [1519s]
+  line 170 abar=100000004304240 class 0: zeros mod p1 = 0
+  line 171 abar=100000004311030 class 0: zeros mod p1 = 0
+  line 172 abar=100000004323320 class 0: zeros mod p1 = 0
+  line 173 abar=100000004330110 class 0: zeros mod p1 = 0
+  line 174 abar=100000004342400 class 0: zeros mod p1 = 0
+  batch done [1552s]
+(b) lines with candidate zeros (class 0 mod p1): [29, 40, 41, 52, 95, 99, 141]
+fine Thu Dec 17 08:14:59 CET 2026

@@ -1,0 +1,6 @@
+weight 5.0 sum d r_d = 120 sum (N/d) r_d = 0
+order at cusp 1/1: 0
+order at cusp 1/11: 5
+b(m) = a11(121m-5) mod 1331, m = 1..10: [242, 1210, 605, 605, 847, 363, 1210, 1089, 1210, 242]
+m <= 60 with b(m) != 0 mod 121: []
+m <= 60 with b(m) != 0 mod 1331: 54

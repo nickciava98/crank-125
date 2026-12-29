@@ -1,0 +1,5 @@
+S = 23: zeri 3200, rette 800, piani 0
+S = 48: zeri 3200, rette 800, piani 0
+S = 73: zeri 3200, rette 800, piani 0
+S = 23: forme-zero mod 5 3200, sollevamenti sopravvissuti in F_p 0, equidistribuite mod 25 (esatto) 0
+python3 bbot_mod25.py 23 48 73  1153.63s user 5.38s system 64% cpu 30:02.57 total

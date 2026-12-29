@@ -1,0 +1,11 @@
+N=14 (n=74): |A_0| = 1260225
+forme lineari (a != 0) equidistribuite su A_0: 312500 su 9765624
+  ricontrollo esatto [0, 0, 0, 0, 0, 0, 0, 0, 0, 1] [252045, 252045, 252045, 252045, 252045]
+  ricontrollo esatto [0, 0, 0, 0, 0, 0, 0, 0, 0, 2] [252045, 252045, 252045, 252045, 252045]
+  ricontrollo esatto [0, 0, 0, 0, 0, 0, 0, 0, 0, 3] [252045, 252045, 252045, 252045, 252045]
+  ricontrollo esatto [0, 0, 0, 0, 0, 0, 0, 0, 0, 4] [252045, 252045, 252045, 252045, 252045]
+  ricontrollo esatto [0, 0, 0, 0, 0, 0, 1, 0, 0, 1] [252045, 252045, 252045, 252045, 252045]
+  ricontrollo esatto [0, 0, 0, 0, 0, 0, 1, 0, 0, 2] [252045, 252045, 252045, 252045, 252045]
+  ricontrollo esatto [0, 0, 0, 0, 0, 0, 1, 0, 0, 3] [252045, 252045, 252045, 252045, 252045]
+(fermato il 16/12 02:10, giro 56: controllo positivo, 312 500 forme sopravvissute come atteso sull'insieme di tutte le 5-uple; il ricontrollo una per una non serve)
+  ricontrollo esatto [0, 0, 0, 0, 0, 0, 1, 0, 0, 2] [252045, 252045, 252045, 252045, 252045]

@@ -1,0 +1,3 @@
+t = 7, N = 243: a_(t^2)(N) = 245 mod 343; Mt fibres 1716, not mult. of 343: 333; St2 fibres 35, not mult.: 14
+t = 7, N = 586: a_(t^2)(N) = 294 mod 343; Mt fibres 1716, not mult. of 343: 333; St2 fibres 49, not mult.: 21
+t = 7, N = 929: a_(t^2)(N) = 0 mod 343; Mt fibres 1716, not mult. of 343: 0; St2 fibres 49, not mult.: 19

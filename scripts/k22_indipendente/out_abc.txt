@@ -1,0 +1,27 @@
+5-nuclei fino a 374 enumerati (|carica|<= 11 < 14)
+controllo uncini sui nuclei di 124 e 249: 250 tutti 5-nuclei
+n=4: forza bruta = nucleo x quoziente; p=5; classi 5, valori [1]
+n=9: forza bruta = nucleo x quoziente; p=30; classi 25, valori [1, 2]
+n=14: forza bruta = nucleo x quoziente; p=135; classi 25, valori [5, 6]
+n=19: forza bruta = nucleo x quoziente; p=490; classi 25, valori [19, 20]
+n=24: forza bruta = nucleo x quoziente; p=1575; classi 25, valori [63]
+n=29: forza bruta = nucleo x quoziente; p=4565; classi 25, valori [81, 82, 587]
+n=34: forza bruta = nucleo x quoziente; p=12310; classi 25, valori [391, 392, 896]
+n=39: forza bruta = nucleo x quoziente; p=31185; classi 25, valori [1045, 1046, 1550]
+n=44: forza bruta = nucleo x quoziente; p=75175; classi 25, valori [2705, 3208, 3209]
+n=49: forza bruta = nucleo x quoziente; p=173525; classi 25, valori [6941]
+
+(a)
+p(124) = 2841940500  somma classi = 2841940500
+numero classi: 25  valori distinti: [113677620]
+
+(b)
+n=124: nuclei 125, r-vettori mod 5 distinti 85 (r-vettori interi distinti 125)
+n=249: nuclei 125, r-vettori mod 5 distinti 80 (r-vettori interi distinti 125)
+n=374: nuclei 250, r-vettori mod 5 distinti 110 (r-vettori interi distinti 250)
+
+(c)
+T_j = [431568500, 480797375, 560826750, 571039875, 797708000]  somma = 2841940500
+T_j / 125 = [3452548.0, 3846379.0, 4486614.0, 4568319.0, 6381664.0]  resti mod 125: [0, 0, 0, 0, 0]
+  controllo n=24: forza bruta T_j = [25, 75, 200, 325, 950] = metodo nucleo x quoziente
+  controllo n=49: forza bruta T_j = [12675, 19150, 30400, 35775, 75525] = metodo nucleo x quoziente

@@ -1,0 +1,9 @@
+PASS rank mod 5 rediscovered (50 programs at n = (24, 49, 74))
+PASS AG crank mod 5 rediscovered (50 programs at n = (24, 49, 74))
+PASS rank mod 7 rediscovered (98 programs at n = (19, 26, 33))
+PASS AG crank mod 7 rediscovered (98 programs at n = (19, 26, 33))
+PASS rank not mod 11 (control)
+PASS AG crank mod 11 rediscovered (121 programs at n = (17, 28, 39))
+PASS GKS 11 rediscovered: unique survivor of 362880 candidates
+PASS GKS 25 rediscovered on 5-cores of 25j+24 <= 249: per piece, every surviving line = crank o gamma
+time 51.9 s, failures: 0

@@ -1,0 +1,2 @@
+'Crank.K125.LemmaN.lemmaN' depends on axioms: [propext, Classical.choice, Quot.sound]
+nice -n 5 lake env lean Crank/K125/LemmaN.lean  209.49s user 12.03s system 53% cpu 6:51.28 total

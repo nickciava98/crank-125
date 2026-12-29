@@ -1,0 +1,9 @@
+n=124: 7 lines mod 5
+  mod 5 line 1*nlam + 2*sumsq: 0 lifts b mod 5 survive mod 25
+  mod 5 line 1*BG + 1*nlam + 2*sumsq: 0 lifts b mod 5 survive mod 25
+  mod 5 line 1*BG + 2*nlam + 4*sumsq: 0 lifts b mod 5 survive mod 25
+  mod 5 line 1*BG + 3*nlam + 1*sumsq: 0 lifts b mod 5 survive mod 25
+  mod 5 line 1*BG + 4*nlam + 3*sumsq: 0 lifts b mod 5 survive mod 25
+  mod 5 line 1*l + 4*lam1: 0 lifts b mod 5 survive mod 25
+  mod 5 line 1*crank: 0 lifts b mod 5 survive mod 25
+total mod-25 survivors: 0

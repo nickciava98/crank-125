@@ -1,0 +1,11 @@
+j=3 mod 49: residues of M' with X != 0: 7 of 49; 35 in it: True; 329 in it: False
+j=3 mod 343: residues of M' with X != 0: 45 of 343; 35 in it: True; 329 in it: False
+j=5 mod 49: residues of M' with X != 0: 7 of 49; 35 in it: True; 329 in it: False
+j=5 mod 343: residues of M' with X != 0: 45 of 343; 35 in it: True; 329 in it: False
+j=6 mod 49: residues of M' with X != 0: 7 of 49; 35 in it: True; 329 in it: False
+j=6 mod 343: residues of M' with X != 0: 45 of 343; 35 in it: True; 329 in it: False
+j=3: formula {243: 2, 586: 1, 1272: 3, 2644: 3, 929: 0, 1615: 0, 1958: 0, 2301: 0}  direct {243: 2, 586: 1, 1272: 3, 2644: 3, 929: 0, 1615: 0, 1958: 0, 2301: 0}  agree: True
+j=5: formula {243: 2, 586: 1, 1272: 3, 2644: 3, 929: 0, 1615: 0, 1958: 0, 2301: 0}  direct {243: 2, 586: 1, 1272: 3, 2644: 3, 929: 0, 1615: 0, 1958: 0, 2301: 0}  agree: True
+j=6: formula {243: 2, 586: 1, 1272: 3, 2644: 3, 929: 0, 1615: 0, 1958: 0, 2301: 0}  direct {243: 2, 586: 1, 1272: 3, 2644: 3, 929: 0, 1615: 0, 1958: 0, 2301: 0}  agree: True
+M' <= 3000 with the three normalized pieces not all equal: 0 []
+support of Y3 mod 7: [0]

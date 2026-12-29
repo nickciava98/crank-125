@@ -1,0 +1,47 @@
+name = "l15"
+version = "0.1.0"
+defaultTargets = ["L15"]
+
+[leanOptions]
+relaxedAutoImplicit = false
+maxSynthPendingDepth = 3
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.36.0"
+
+[[lean_lib]]
+name = "L15"
+
+[[lean_lib]]
+name = "L15Fast"
+precompileModules = true
+
+[[lean_exe]]
+name = "bench"
+root = "L15Bench.Main"
+
+[[lean_exe]]
+name = "bench25"
+root = "L15Bench25.Main"
+
+[[lean_exe]]
+name = "zeros25"
+root = "L15Zeros25.Main"
+
+[[lean_lib]]
+name = "L15Fast2"
+precompileModules = true
+
+[[lean_exe]]
+name = "benchF"
+root = "L15BenchF.Main"
+
+[[lean_lib]]
+name = "L15Fast3"
+precompileModules = true
+
+[[lean_lib]]
+name = "L15Fast4"
+precompileModules = true

@@ -1,0 +1,14 @@
+t = 11 z = 10 riempimenti 55 segmenti 34 m (2 blocchi) = 275
+classe C1 d = 2 forme 51 A = 9
+classe C0 d = 1 forme 52 A = 18
+classe DL d = 2 forme 25 A = 9
+classe DR d = 2 forme 25 A = 9
+riquadri d(A+1): {'C1': 20, 'C0': 19, 'D': 40}
+modelli a due blocchi valutati 86011 discordanze forme/stringhe 0
+C1 massimo ordinate fuori dalle eccezioni 164 <= m = 275 True
+C0 massimo ordinate fuori dalle eccezioni 275 <= m = 275 True
+D: firme sinistre 221 destre 49 coppie oltre m 336 realizzabili oltre m 0 massimo realizzabile 108 <= m = 275
+U: contesti 144 oltre m 1
+    U oltre m ('L=0 | R=K', 30, 5) esiste solo per K = 0
+U: peggiore fra quelli entro m ('L=0 | R=K-1', 130, 170)
+ESITO ogni cella ha al piu |C|/t ordinate per ogni K >= 1

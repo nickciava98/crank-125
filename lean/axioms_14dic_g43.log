@@ -1,0 +1,224 @@
+Crank.cc : ∀ (k : ℕ), 1 ≤ k → Crank.allValid k = true ∧ Crank.classes k = List.replicate 5 ((Crank.E k).length / 5)
+'Crank.cc' depends on axioms: [propext,
+ Classical.choice,
+ Crank.atkin_swinnerton_dyer,
+ Quot.sound,
+ Crank.boxD0._native.native_decide.ax_1_1,
+ Crank.boxD1._native.native_decide.ax_1_1,
+ Crank.boxD2._native.native_decide.ax_1_1,
+ Crank.boxD3._native.native_decide.ax_1_1,
+ Crank.boxD4._native.native_decide.ax_1_1,
+ Crank.good_2._native.native_decide.ax_1_1]
+Crank.CA.ca7 : ∀ (k : ℕ),
+  Crank.CA.allValid 8 (7 * k + 5) 7 = true ∧
+    Crank.CA.classes 8 (7 * k + 5) 7 (Crank.CA.crankW 7) = List.replicate 7 ((Crank.CA.E (56 * k + 47)).length / 7)
+'Crank.CA.ca7' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Crank.CA.andrews_garvan_7,
+ Crank.CA.cert1_7._native.native_decide.ax_1_1,
+ Crank.CA.certC0_7._native.native_decide.ax_1_1,
+ Crank.CA.certC1_7._native.native_decide.ax_1_1,
+ Crank.CA.certD_7._native.native_decide.ax_1_1]
+Crank.CA.ca11 : ∀ (k : ℕ),
+  Crank.CA.allValid 10 (11 * k + 3) 11 = true ∧
+    Crank.CA.classes 10 (11 * k + 3) 11 (Crank.CA.crankW 11) =
+      List.replicate 11 ((Crank.CA.E (110 * k + 39)).length / 11)
+'Crank.CA.ca11' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Crank.CA.andrews_garvan_11,
+ Crank.CA.cert1_11._native.native_decide.ax_1_1,
+ Crank.CA.certC0_11._native.native_decide.ax_1_1,
+ Crank.CA.certC1_11._native.native_decide.ax_1_1,
+ Crank.CA.certD_11._native.native_decide.ax_1_1]
+'Crank.CA.ca7_rank' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Crank.CA.atkin_swinnerton_dyer_7,
+ Crank.CA.cert1_7._native.native_decide.ax_1_1,
+ Crank.CA.certC0_7._native.native_decide.ax_1_1,
+ Crank.CA.certC1_7._native.native_decide.ax_1_1,
+ Crank.CA.certD_7._native.native_decide.ax_1_1]
+'Crank.CA.ca_part1_7' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Crank.CA.cert1_7._native.native_decide.ax_1_1,
+ Crank.CA.certC0_7._native.native_decide.ax_1_1,
+ Crank.CA.certC1_7._native.native_decide.ax_1_1,
+ Crank.CA.certD_7._native.native_decide.ax_1_1]
+'Crank.CA.ca_part2_11' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Crank.CA.cert1_11._native.native_decide.ax_1_1,
+ Crank.CA.certC0_11._native.native_decide.ax_1_1,
+ Crank.CA.certC1_11._native.native_decide.ax_1_1,
+ Crank.CA.certD_11._native.native_decide.ax_1_1]
+Crank.TR.transfer : ∀ (cellOf : List ℕ → List (List ℕ × List ℕ)) (T : ℕ),
+  0 < T →
+    ∀ (A : List ℕ → Bool) (v : List ℕ → ℕ) (W : List (List ℕ)),
+      W.Nodup →
+        Crank.TR.Cells W cellOf T →
+          Crank.TR.ValidA W cellOf T A v →
+            ∀ i < T,
+              T *
+                  ((List.filter (fun y => A y && decide (v y % T = i)) W).length +
+                    (List.filter (fun x => !A x && decide (Crank.TR.sA cellOf T A v x = i)) W).length) =
+                W.length
+'Crank.TR.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Crank.TR.roundtrip' depends on axioms: [propext, Classical.choice, Quot.sound]
+Crank.TR.transfer_T : ∀ (t a K : ℕ),
+  Crank.TR.Adm t a K →
+    ∀ (σ : List ℕ → ℕ),
+      ∀ i < t ^ a,
+        t ^ a *
+            ((List.filter (fun y => Crank.ordered y && decide (σ y % t ^ a = i))
+                  (Crank.wordsOf (Crank.TR.zt t a * K + Crank.TR.zt t a - 1))).length +
+              (List.filter (fun x => decide (Crank.CA.s (Crank.TR.zt t a) K (t ^ a) σ x = i))
+                  (Crank.CA.E (Crank.TR.zt t a * K + Crank.TR.zt t a - 1))).length) =
+          Nat.fib (Crank.TR.zt t a * K + Crank.TR.zt t a)
+'Crank.TR.transfer_T' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Crank.CA.cert1_11._native.native_decide.ax_1_1,
+ Crank.CA.cert1_7._native.native_decide.ax_1_1,
+ Crank.CA.certC0_11._native.native_decide.ax_1_1,
+ Crank.CA.certC0_7._native.native_decide.ax_1_1,
+ Crank.CA.certC1_11._native.native_decide.ax_1_1,
+ Crank.CA.certC1_7._native.native_decide.ax_1_1,
+ Crank.CA.certD_11._native.native_decide.ax_1_1,
+ Crank.CA.certD_7._native.native_decide.ax_1_1]
+'Crank.TR.equi_parts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Crank.CA.cert1_11._native.native_decide.ax_1_1,
+ Crank.CA.cert1_7._native.native_decide.ax_1_1,
+ Crank.CA.certC0_11._native.native_decide.ax_1_1,
+ Crank.CA.certC0_7._native.native_decide.ax_1_1,
+ Crank.CA.certC1_11._native.native_decide.ax_1_1,
+ Crank.CA.certC1_7._native.native_decide.ax_1_1,
+ Crank.CA.certD_11._native.native_decide.ax_1_1,
+ Crank.CA.certD_7._native.native_decide.ax_1_1]
+'Crank.TR.converse_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Crank.TR.roundtrip_T' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Crank.CA.cert1_11._native.native_decide.ax_1_1,
+ Crank.CA.cert1_7._native.native_decide.ax_1_1,
+ Crank.CA.certC0_11._native.native_decide.ax_1_1,
+ Crank.CA.certC0_7._native.native_decide.ax_1_1,
+ Crank.CA.certC1_11._native.native_decide.ax_1_1,
+ Crank.CA.certC1_7._native.native_decide.ax_1_1,
+ Crank.CA.certD_11._native.native_decide.ax_1_1,
+ Crank.CA.certD_7._native.native_decide.ax_1_1]
+'Crank.TR.valid_all_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Crank.TR.c5_not_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Crank.TR.cc_from_transfer' depends on axioms: [propext,
+ Classical.choice,
+ Crank.atkin_swinnerton_dyer,
+ Quot.sound,
+ Crank.boxD0._native.native_decide.ax_1_1,
+ Crank.boxD1._native.native_decide.ax_1_1,
+ Crank.boxD2._native.native_decide.ax_1_1,
+ Crank.boxD3._native.native_decide.ax_1_1,
+ Crank.boxD4._native.native_decide.ax_1_1,
+ Crank.good_2._native.native_decide.ax_1_1]
+'Crank.TR.ca7_from_transfer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Crank.CA.andrews_garvan_7,
+ Crank.CA.cert1_7._native.native_decide.ax_1_1,
+ Crank.CA.certC0_7._native.native_decide.ax_1_1,
+ Crank.CA.certC1_7._native.native_decide.ax_1_1,
+ Crank.CA.certD_7._native.native_decide.ax_1_1]
+'Crank.TR.ca11_from_transfer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Crank.CA.andrews_garvan_11,
+ Crank.CA.cert1_11._native.native_decide.ax_1_1,
+ Crank.CA.certC0_11._native.native_decide.ax_1_1,
+ Crank.CA.certC1_11._native.native_decide.ax_1_1,
+ Crank.CA.certD_11._native.native_decide.ax_1_1]
+'Crank.TR.transfer_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Crank.TR.equi_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Crank.TR.transfer_mult' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Crank.TR.converse_cc' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Crank.boxD0._native.native_decide.ax_1_1,
+ Crank.boxD1._native.native_decide.ax_1_1,
+ Crank.boxD2._native.native_decide.ax_1_1,
+ Crank.boxD3._native.native_decide.ax_1_1,
+ Crank.boxD4._native.native_decide.ax_1_1,
+ Crank.good_2._native.native_decide.ax_1_1]
+'Crank.TR.converse_gen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Crank.K125.Prod.check_true' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Crank.K125.Prod.check_true._native.native_decide.ax_1_1]
+'Crank.K125.Prod.prod_cert' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Crank.K125.Prod.check_true._native.native_decide.ax_1_1]
+'Crank.K125.Auto.auto_cert' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Crank.K125.Auto.part0._native.native_decide.ax_1_1,
+ Crank.K125.Auto.part1._native.native_decide.ax_1_1,
+ Crank.K125.Auto.part2._native.native_decide.ax_1_1]
+'Crank.K125.AutoK.auto3_cert' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Crank.K125.AutoK.cpart0._native.native_decide.ax_1_1,
+ Crank.K125.AutoK.cpart1._native.native_decide.ax_1_1,
+ Crank.K125.AutoK.cpart2._native.native_decide.ax_1_1,
+ Crank.K125.AutoK.cpart3._native.native_decide.ax_1_1,
+ Crank.K125.AutoK.cpart4._native.native_decide.ax_1_1,
+ Crank.K125.AutoK.cpart5._native.native_decide.ax_1_1,
+ Crank.K125.AutoK.cpart6._native.native_decide.ax_1_1,
+ Crank.K125.AutoK.cpart7._native.native_decide.ax_1_1,
+ Crank.K125.AutoK.cpart8._native.native_decide.ax_1_1]
+'Crank.K125.AutoK.zeros_nine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Crank.K125.AutoK.zeros_nine._native.native_decide.ax_1_1]
+'Crank.K125.AutoK.auto3R_cert' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Crank.K125.AutoK.rpart0._native.native_decide.ax_1_1,
+ Crank.K125.AutoK.rpart1._native.native_decide.ax_1_1,
+ Crank.K125.AutoK.rpart2._native.native_decide.ax_1_1,
+ Crank.K125.AutoK.rpart3._native.native_decide.ax_1_1,
+ Crank.K125.AutoK.rpart4._native.native_decide.ax_1_1,
+ Crank.K125.AutoK.rpart5._native.native_decide.ax_1_1,
+ Crank.K125.AutoK.rpart6._native.native_decide.ax_1_1,
+ Crank.K125.AutoK.rpart7._native.native_decide.ax_1_1,
+ Crank.K125.AutoK.rpart8._native.native_decide.ax_1_1]
+'Crank.K125.AutoK.zerosR_nine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Crank.K125.AutoK.zerosR_nine._native.native_decide.ax_1_1]
+'Crank.K125.Cells.no_grouping' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Crank.K125.Cells.forms124' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Crank.K125.Cells.cert124._native.native_decide.ax_1_1]
+'Crank.K125.not_free_prod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Crank.K125.not_free_prod'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Crank.K125.Theta.theta_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Crank.K125.Theta.theta_crank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Crank.K125.Theta.theta_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Crank.K125.Theta.theta_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Crank.K125.Prod5.prod5_cert_74' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Crank.K125.Prod5.check74._native.native_decide.ax_1_1]
+'Crank.K125.Prod5.prod5_cert_99' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Crank.K125.Prod5.check99._native.native_decide.ax_1_1]
+'Crank.K125.Prod5.prod5_cert_124' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Crank.K125.Prod5.check124._native.native_decide.ax_1_1]
+'Crank.K125.not_free_of_fibre' depends on axioms: [propext, Classical.choice, Quot.sound]

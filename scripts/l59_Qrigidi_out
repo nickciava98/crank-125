@@ -1,0 +1,6 @@
+automa: stati raggiungibili 178 contesti realizzabili [(0, 0), (0, 3)]
+enumerazione diretta, lunghezza 5 contesti [(0, 0), (0, 3)] parole {(0, 3): ['2111'], (0, 0): ['221']}
+enumerazione diretta, lunghezza 10 contesti [(0, 0), (0, 3)] parole {(0, 3): ['21112111'], (0, 0): ['2212111']}
+enumerazione diretta, lunghezza 15 contesti [(0, 0), (0, 3)] parole {(0, 3): ['211121112111'], (0, 0): ['22121112111']}
+enumerazione diretta, lunghezza 20 contesti [(0, 0), (0, 3)] parole {(0, 3): ['2111211121112111'], (0, 0): ['221211121112111']}
+enumerazione diretta, lunghezza 25 contesti [(0, 0), (0, 3)] parole {(0, 3): ['21112111211121112111'], (0, 0): ['2212111211121112111']}

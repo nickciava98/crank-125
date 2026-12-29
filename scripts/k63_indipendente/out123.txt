@@ -1,0 +1,58 @@
+P0 cores |kappa| vs a5(n), n<=204: PASS
+  k= 1 count=    1 dist=[1, 0, 0, 0, 0]
+  k= 2 count=    3 dist=[1, 0, 1, 1, 0]
+  k= 3 count=    7 dist=[1, 2, 1, 1, 2]
+  k= 4 count=   14 dist=[2, 3, 3, 3, 3]
+  k= 5 count=   25 dist=[5, 5, 5, 5, 5]
+  k= 6 count=   41 dist=[9, 8, 8, 8, 8]
+  k= 7 count=   63 dist=[13, 12, 13, 13, 12]
+  k= 8 count=   92 dist=[18, 19, 18, 18, 19]
+  k= 9 count=  129 dist=[25, 26, 26, 26, 26]
+  k=29 count= 4089 dist=[817, 818, 818, 818, 818]
+  k=30 count= 4525 dist=[905, 905, 905, 905, 905]
+P1a count necklaces == (k^3+5k)/6, k<=30, and DP==enumeration: PASS
+P3 Lemma N by enumeration k<=30: PASS
+P3 Lemma N by DP k<=204: PASS
+P1 cardinalities R1'(5K+4), K=0..4: [37, 679, 4990, 22625, 80160] -> PASS
+  K= 0 N=  4 |R1'|=37 nonequid pairs=16/16 ok es.(a,j)=(1,1) dist=[8, 7, 7, 9, 6]
+  K= 1 N=  9 |R1'|=679 nonequid pairs=16/16 ok es.(a,j)=(1,1) dist=[134, 136, 137, 134, 138]
+  K= 2 N= 14 |R1'|=4990 nonequid pairs= 0/16 ok
+  K= 3 N= 19 |R1'|=22625 nonequid pairs= 0/16 ok
+  K= 4 N= 24 |R1'|=80160 nonequid pairs= 0/16 ok
+  K= 5 N= 29 |R1'|=227447 nonequid pairs=16/16 ok es.(a,j)=(1,1) dist=[45484, 45493, 45493, 45475, 45502]
+  K= 6 N= 34 |R1'|=580940 nonequid pairs=16/16 ok es.(a,j)=(1,1) dist=[116206, 116186, 116176, 116206, 116166]
+  K= 7 N= 39 |R1'|=1303830 nonequid pairs= 0/16 ok
+  K= 8 N= 44 |R1'|=2738625 nonequid pairs= 0/16 ok
+  K= 9 N= 49 |R1'|=5273550 nonequid pairs= 0/16 ok
+  K=10 N= 54 |R1'|=9765192 nonequid pairs=16/16 ok es.(a,j)=(1,1) dist=[1953054, 1953028, 1953028, 1953080, 1953002]
+  K=11 N= 59 |R1'|=16905854 nonequid pairs=16/16 ok es.(a,j)=(1,1) dist=[3381106, 3381178, 3381214, 3381106, 3381250]
+  K=12 N= 64 |R1'|=28591620 nonequid pairs= 0/16 ok
+  K=13 N= 69 |R1'|=45919125 nonequid pairs= 0/16 ok
+  K=14 N= 74 |R1'|=72594320 nonequid pairs= 0/16 ok
+  K=15 N= 79 |R1'|=110016692 nonequid pairs=16/16 ok es.(a,j)=(1,1) dist=[22003336, 22003340, 22003340, 22003332, 22003344]
+  K=16 N= 84 |R1'|=165386649 nonequid pairs=16/16 ok es.(a,j)=(1,1) dist=[33077400, 33077322, 33077283, 33077400, 33077244]
+  K=17 N= 89 |R1'|=239287660 nonequid pairs= 0/16 ok
+  K=18 N= 94 |R1'|=345254750 nonequid pairs= 0/16 ok
+  K=19 N= 99 |R1'|=482014770 nonequid pairs= 0/16 ok
+  K=20 N=104 |R1'|=672107564 nonequid pairs=16/16 ok es.(a,j)=(1,1) dist=[134421448, 134421556, 134421556, 134421340, 134421664]
+  K=21 N=109 |R1'|=910015629 nonequid pairs=16/16 ok es.(a,j)=(1,1) dist=[182003268, 182003110, 182003031, 182003268, 182002952]
+  K=22 N=114 |R1'|=1235747280 nonequid pairs= 0/16 ok
+  K=23 N=119 |R1'|=1630250000 nonequid pairs= 0/16 ok
+  K=24 N=124 |R1'|=2161680030 nonequid pairs= 0/16 ok
+  K=25 N=129 |R1'|=2793957447 nonequid pairs=16/16 ok es.(a,j)=(1,1) dist=[558791562, 558791441, 558791441, 558791683, 558791320]
+  K=26 N=134 |R1'|=3630092535 nonequid pairs=16/16 ok es.(a,j)=(1,1) dist=[726018084, 726018554, 726018789, 726018084, 726019024]
+  K=27 N=139 |R1'|=4603652730 nonequid pairs= 0/16 ok
+  K=28 N=144 |R1'|=5884406625 nonequid pairs= 0/16 ok
+  K=29 N=149 |R1'|=7340252810 nonequid pairs= 0/16 ok
+  K=30 N=154 |R1'|=9238949839 nonequid pairs=16/16 ok es.(a,j)=(1,1) dist=[1847790056, 1847789909, 1847789909, 1847790203, 1847789762]
+  K=31 N=159 |R1'|=11373815628 nonequid pairs=16/16 ok es.(a,j)=(1,1) dist=[2274763338, 2274763102, 2274762984, 2274763338, 2274762866]
+  K=32 N=164 |R1'|=14119840960 nonequid pairs= 0/16 ok
+  K=33 N=169 |R1'|=17160622250 nonequid pairs= 0/16 ok
+  K=34 N=174 |R1'|=21076703620 nonequid pairs= 0/16 ok
+  K=35 N=179 |R1'|=25321893274 nonequid pairs=16/16 ok es.(a,j)=(1,1) dist=[5064378584, 5064378702, 5064378702, 5064378466, 5064378820]
+  K=36 N=184 |R1'|=30760965514 nonequid pairs=16/16 ok es.(a,j)=(1,1) dist=[6152193290, 6152193082, 6152192978, 6152193290, 6152192874]
+  K=37 N=189 |R1'|=36630080490 nonequid pairs= 0/16 ok
+  K=38 N=194 |R1'|=44067206625 nonequid pairs= 0/16 ok
+  K=39 N=199 |R1'|=51986493970 nonequid pairs= 0/16 ok
+  K=40 N=204 |R1'|=62069252116 nonequid pairs=16/16 ok es.(a,j)=(1,1) dist=[12413850194, 12413850576, 12413850576, 12413849812, 12413850958]
+P2 equidistribution K<=40 (eq iff K mod 5 in {2,3,4}, all 16 pairs): PASS

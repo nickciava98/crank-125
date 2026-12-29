@@ -1,0 +1,73 @@
+m=5 L=25 N=3000 alpha(m)=5 min n per classe=120
+classi con m|p: 5  con m|F(n+1): 5  con m|c: 5
+  m|c su n = 4 mod 25 (p:1 F:1)
+  m|c su n = 9 mod 25 (p:1 F:1)
+  m|c su n = 14 mod 25 (p:1 F:1)
+  m|c su n = 19 mod 25 (p:1 F:1)
+  m|c su n = 24 mod 25 (p:1 F:1)
+testimone piu' grande di m non| c: n = 50
+
+m=25 L=125 N=5000 alpha(m)=25 min n per classe=40
+classi con m|p: 5  con m|F(n+1): 5  con m|c: 5
+  m|c su n = 24 mod 125 (p:1 F:1)
+  m|c su n = 49 mod 125 (p:1 F:1)
+  m|c su n = 74 mod 125 (p:1 F:1)
+  m|c su n = 99 mod 125 (p:1 F:1)
+  m|c su n = 124 mod 125 (p:1 F:1)
+testimone piu' grande di m non| c: n = 369
+
+m=125 L=625 N=20000 alpha(m)=125 min n per classe=32
+classi con m|p: 15  con m|F(n+1): 5  con m|c: 5
+  m|c su n = 124 mod 625 (p:1 F:1)
+  m|c su n = 249 mod 625 (p:1 F:1)
+  m|c su n = 374 mod 625 (p:1 F:1)
+  m|c su n = 499 mod 625 (p:1 F:1)
+  m|c su n = 624 mod 625 (p:1 F:1)
+testimone piu' grande di m non| c: n = 1234
+
+m=625 L=15625 N=200000 alpha(m)=625 min n per classe=12
+classi con m|p: 25  con m|F(n+1): 25  con m|c: 0
+testimone piu' grande di m non| c: n = 45624
+
+m=7 L=392 N=20000 alpha(m)=8 min n per classe=51
+classi con m|p: 56  con m|F(n+1): 49  con m|c: 7
+  m|c su n = 47 mod 392 (p:1 F:1)
+  m|c su n = 103 mod 392 (p:1 F:1)
+  m|c su n = 159 mod 392 (p:1 F:1)
+  m|c su n = 215 mod 392 (p:1 F:1)
+  m|c su n = 271 mod 392 (p:1 F:1)
+  m|c su n = 327 mod 392 (p:1 F:1)
+  m|c su n = 383 mod 392 (p:1 F:1)
+testimone piu' grande di m non| c: n = 1148
+
+m=49 L=392 N=20000 alpha(m)=56 min n per classe=51
+classi con m|p: 32  con m|F(n+1): 7  con m|c: 0
+testimone piu' grande di m non| c: n = 788
+
+m=343 L=19208 N=200000 alpha(m)=392 min n per classe=10
+classi con m|p: 32  con m|F(n+1): 49  con m|c: 0
+testimone piu' grande di m non| c: n = 38364
+
+m=11 L=1210 N=20000 alpha(m)=10 min n per classe=16
+classi con m|p: 110  con m|F(n+1): 121  con m|c: 11
+  m|c su n = 39 mod 1210 (p:1 F:1)
+  m|c su n = 149 mod 1210 (p:1 F:1)
+  m|c su n = 259 mod 1210 (p:1 F:1)
+  m|c su n = 369 mod 1210 (p:1 F:1)
+  m|c su n = 479 mod 1210 (p:1 F:1)
+  m|c su n = 589 mod 1210 (p:1 F:1)
+  m|c su n = 699 mod 1210 (p:1 F:1)
+  m|c su n = 809 mod 1210 (p:1 F:1)
+  m|c su n = 919 mod 1210 (p:1 F:1)
+  m|c su n = 1029 mod 1210 (p:1 F:1)
+  m|c su n = 1139 mod 1210 (p:1 F:1)
+testimone piu' grande di m non| c: n = 3629
+
+m=121 L=13310 N=140000 alpha(m)=110 min n per classe=10
+classi con m|p: 110  con m|F(n+1): 121  con m|c: 0
+testimone piu' grande di m non| c: n = 39309
+
+m=1331 L=146410 N=1500000 alpha(m)=1210 min n per classe=10
+classi con m|p: 110  con m|F(n+1): 121  con m|c: 0
+testimone piu' grande di m non| c: n = 285819
+

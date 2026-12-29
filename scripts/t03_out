@@ -1,0 +1,99 @@
+# t03_verifica.py, 12/12/2026: uscite dei giri (comandi nell'intestazione di ogni riga [modo] T z K sigma)
+[esaustiva] T=5 z=5 K=1 n=9 sigma=rank celle=3 |W|=F(10)=55 T|C| sempre=True celle non valide=0 peggiore nOrd/m=3.3333 identità=True ritorno=True
+    ordinate per classe=[6, 6, 6, 6, 6]
+    E_n per classe=[5, 5, 5, 5, 5] |E|=25 uguali=True sha256=4521632671aa2532
+ESITO ok
+[esaustiva] T=5 z=5 K=2 n=14 sigma=rank celle=24 |W|=F(15)=610 T|C| sempre=True celle non valide=0 peggiore nOrd/m=2.4000 identità=True ritorno=True
+    ordinate per classe=[27, 27, 27, 27, 27]
+    E_n per classe=[95, 95, 95, 95, 95] |E|=475 uguali=True sha256=e7bf3ee75de559e9
+ESITO ok
+[esaustiva] T=5 z=5 K=3 n=19 sigma=rank celle=265 |W|=F(20)=6765 T|C| sempre=True celle non valide=0 peggiore nOrd/m=1.8000 identità=True ritorno=True
+    ordinate per classe=[98, 98, 98, 98, 98]
+    E_n per classe=[1255, 1255, 1255, 1255, 1255] |E|=6275 uguali=True sha256=ae71f355cb76f244
+ESITO ok
+[esaustiva] T=5 z=5 K=4 n=24 sigma=rank celle=2971 |W|=F(25)=75025 T|C| sempre=True celle non valide=0 peggiore nOrd/m=2.4000 identità=True ritorno=True
+    ordinate per classe=[315, 315, 315, 315, 315]
+    E_n per classe=[14690, 14690, 14690, 14690, 14690] |E|=73450 uguali=True sha256=da77a9bd365f3267
+ESITO ok
+[esaustiva] T=5 z=5 K=2 n=14 sigma=art celle=24 |W|=F(15)=610 T|C| sempre=True celle non valide=0 peggiore nOrd/m=2.4000 identità=True ritorno=True
+    ordinate per classe=[26, 24, 27, 27, 31]
+    E_n per classe=[96, 98, 95, 95, 91] |E|=475 uguali=False sha256=8cef7e8867f54fc1
+ESITO ok
+[esaustiva] T=5 z=5 K=3 n=19 sigma=crank celle=265 |W|=F(20)=6765 T|C| sempre=True celle non valide=0 peggiore nOrd/m=1.8000 identità=True ritorno=True
+    ordinate per classe=[98, 98, 98, 98, 98]
+    E_n per classe=[1255, 1255, 1255, 1255, 1255] |E|=6275 uguali=True sha256=fecc33b132c7dce9
+ESITO ok
+[esaustiva] T=7 z=8 K=2 n=23 sigma=crank celle=96 |W|=F(24)=46368 T|C| sempre=True celle non valide=0 peggiore nOrd/m=0.9048 identità=True ritorno=True
+    ordinate per classe=[179, 179, 180, 179, 179, 180, 179]
+    E_n per classe=[6445, 6445, 6444, 6445, 6445, 6444, 6445] |E|=45113 uguali=False sha256=d40ae439b946ba87
+ESITO ok
+[esaustiva] T=7 z=8 K=3 n=31 sigma=crank celle=4717 |W|=F(32)=2178309 T|C| sempre=True celle non valide=0 peggiore nOrd/m=0.9048 identità=True ritorno=True
+    ordinate per classe=[978, 977, 977, 978, 978, 977, 977]
+    E_n per classe=[310209, 310210, 310210, 310209, 310209, 310210, 310210] |E|=2171467 uguali=False sha256=6fefdc158d655c2b
+ESITO ok
+[esaustiva] T=7 z=8 K=2 n=23 sigma=rank celle=96 |W|=F(24)=46368 T|C| sempre=True celle non valide=0 peggiore nOrd/m=0.9048 identità=True ritorno=True
+    ordinate per classe=[179, 180, 179, 179, 179, 179, 180]
+    E_n per classe=[6445, 6444, 6445, 6445, 6445, 6445, 6444] |E|=45113 uguali=False sha256=ac4ff8887f0233a4
+ESITO ok
+[esaustiva] T=11 z=10 K=1 n=19 sigma=crank celle=3 |W|=F(20)=6765 T|C| sempre=True celle non valide=0 peggiore nOrd/m=0.8545 identità=True ritorno=True
+    ordinate per classe=[44, 45, 44, 45, 45, 44, 44, 45, 45, 44, 45]
+    E_n per classe=[571, 570, 571, 570, 570, 571, 571, 570, 570, 571, 570] |E|=6275 uguali=False sha256=6ac9584c2640bca9
+ESITO ok
+[esaustiva] T=11 z=10 K=2 n=29 sigma=crank celle=248 |W|=F(30)=832040 T|C| sempre=True celle non valide=0 peggiore nOrd/m=0.6909 identità=True ritorno=True
+    ordinate per classe=[415, 415, 415, 415, 415, 415, 415, 415, 415, 415, 415]
+    E_n per classe=[75225, 75225, 75225, 75225, 75225, 75225, 75225, 75225, 75225, 75225, 75225] |E|=827475 uguali=True sha256=3ad7f1ca335f24b3
+ESITO ok
+[esaustiva] T=25 z=25 K=0 n=24 sigma=s25 celle=1 |W|=F(25)=75025 T|C| sempre=True celle non valide=0 peggiore nOrd/m=0.5248 identità=True ritorno=True
+    ordinate per classe=[63, 63, 63, 63, 63, 63, 63, 63, 63, 63, 63, 63, 63, 63, 63, 63, 63, 63, 63, 63, 63, 63, 63, 63, 63]
+    E_n per classe=[2938, 2938, 2938, 2938, 2938, 2938, 2938, 2938, 2938, 2938, 2938, 2938, 2938, 2938, 2938, 2938, 2938, 2938, 2938, 2938, 2938, 2938, 2938, 2938, 2938] |E|=73450 uguali=True sha256=04735dc86a0c6e67
+ESITO ok
+[esaustiva] T=25 z=25 K=0 n=24 sigma=art celle=1 |W|=F(25)=75025 T|C| sempre=True celle non valide=0 peggiore nOrd/m=0.5248 identità=True ritorno=True
+    ordinate per classe=[51, 59, 56, 77, 75, 86, 82, 99, 81, 94, 83, 82, 73, 75, 63, 62, 48, 57, 37, 45, 35, 38, 33, 45, 39]
+    E_n per classe=[2950, 2942, 2945, 2924, 2926, 2915, 2919, 2902, 2920, 2907, 2918, 2919, 2928, 2926, 2938, 2939, 2953, 2944, 2964, 2956, 2966, 2963, 2968, 2956, 2962] |E|=73450 uguali=False sha256=ee3d1e3d320cc938
+ESITO ok
+[celle] T=7 z=8 K=5 n=47 sigma=crank p(n)=124754 T|p(n)=True celle con ordinate=41387 T|C| sempre=True celle non valide=0 peggiore nOrd/m=0.9048 identità=True
+    sigma equidistribuita sulle ordinate=True; classi di s su E_n: min=686771746 max=686771746 uguali=True
+ESITO ok
+[celle] T=7 z=8 K=5 n=47 sigma=rank p(n)=124754 T|p(n)=True celle con ordinate=41387 T|C| sempre=True celle non valide=0 peggiore nOrd/m=0.9048 identità=True
+    sigma equidistribuita sulle ordinate=True; classi di s su E_n: min=686771746 max=686771746 uguali=True
+ESITO ok
+[celle] T=11 z=10 K=3 n=39 sigma=crank p(n)=31185 T|p(n)=True celle con ordinate=3178 T|C| sempre=True celle non valide=0 peggiore nOrd/m=0.6909 identità=True
+    sigma equidistribuita sulle ordinate=True; classi di s su E_n: min=9300270 max=9300270 uguali=True
+ESITO ok
+[celle] T=25 z=25 K=1 n=49 sigma=s25 p(n)=173525 T|p(n)=True celle con ordinate=3 T|C| sempre=True celle non valide=0 peggiore nOrd/m=0.0005 identità=True
+    sigma equidistribuita sulle ordinate=True; classi di s su E_n: min=503443820 max=503443820 uguali=True
+ESITO ok
+[celle] T=49 z=56 K=0 n=55 sigma=art p(n)=451276 T|p(n)=False celle con ordinate=1 T|C| sempre=True celle non valide=0 peggiore nOrd/m=0.0001 identità=True
+    sigma equidistribuita sulle ordinate=False; classi di s su E_n: min=4609198202 max=4609208981 uguali=False
+ESITO ok
+[celle] T=25 z=25 K=1 n=49 sigma=art p(n)=173525 T|p(n)=True celle con ordinate=3 T|C| sempre=True celle non valide=0 peggiore nOrd/m=0.0005 identità=True
+    sigma equidistribuita sulle ordinate=False; classi di s su E_n: min=503443041 max=503444656 uguali=False
+ESITO ok
+[campione] T=49 z=56 K=1 n=111 campioni=900 T|C| sempre=True celle oltre |C|/T=0 peggiore nOrd*T/|C|=4.926e-13 tipi={'2b': 783, '1b': 117}
+ESITO ok
+[campione] T=25 z=25 K=3 n=99 campioni=900 T|C| sempre=True celle oltre |C|/T=0 peggiore nOrd*T/|C|=8.842e-05 tipi={'2b': 890, '1b': 10}
+ESITO ok
+[campione] T=125 z=125 K=1 n=249 campioni=300 T|C| sempre=True celle oltre |C|/T=0 peggiore nOrd*T/|C|=6.358e-36 tipi={'2b': 271, '1b': 29}
+ESITO ok
+[celle] T=5 z=20 K=1 n=39 sigma=rank p(n)=31185 T|p(n)=True celle con ordinate=3 T|C| sempre=True celle non valide=0 peggiore nOrd/m=0.0020 identità=True
+    sigma equidistribuita sulle ordinate=True; classi di s su E_n: min=20460594 max=20460594 uguali=True
+ESITO ok
+[celle] T=5 z=20 K=1 n=39 sigma=crank p(n)=31185 T|p(n)=True celle con ordinate=3 T|C| sempre=True celle non valide=0 peggiore nOrd/m=0.0020 identità=True
+    sigma equidistribuita sulle ordinate=True; classi di s su E_n: min=20460594 max=20460594 uguali=True
+ESITO ok
+[celle] T=11 z=20 K=1 n=39 sigma=crank p(n)=31185 T|p(n)=True celle con ordinate=3 T|C| sempre=True celle non valide=0 peggiore nOrd/m=0.0044 identità=True
+    sigma equidistribuita sulle ordinate=True; classi di s su E_n: min=9300270 max=9300270 uguali=True
+ESITO ok
+[celle] T=7 z=24 K=1 n=47 sigma=crank p(n)=124754 T|p(n)=True celle con ordinate=3 T|C| sempre=True celle non valide=0 peggiore nOrd/m=0.0003 identità=True
+    sigma equidistribuita sulle ordinate=True; classi di s su E_n: min=686771746 max=686771746 uguali=True
+ESITO ok
+[celle] T=5 z=20 K=1 n=39 sigma=art p(n)=31185 T|p(n)=True celle con ordinate=3 T|C| sempre=True celle non valide=0 peggiore nOrd/m=0.0020 identità=True
+    sigma equidistribuita sulle ordinate=False; classi di s su E_n: min=20460569 max=20460611 uguali=False
+ESITO ok
+[esaustiva] T=5 z=20 K=0 n=19 sigma=art celle=1 |W|=F(20)=6765 T|C| sempre=True celle non valide=0 peggiore nOrd/m=0.3622 identità=True ritorno=True
+    ordinate per classe=[100, 92, 100, 95, 103]
+    E_n per classe=[1253, 1261, 1253, 1258, 1250] |E|=6275 uguali=False sha256=d5fa5887030f8759
+ESITO ok
+[celle] T=25 z=25 K=2 n=74 sigma=s25 p(n)=7089500 T|p(n)=True celle con ordinate=10234 T|C| sempre=True celle non valide=0 peggiore nOrd/m=0.0005 identità=True
+    sigma equidistribuita sulle ordinate=True; classi di s su E_n: min=84459402835542 max=84459402835542 uguali=True
+ESITO ok

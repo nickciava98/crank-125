@@ -1,0 +1,46 @@
+r=0 m=0: non proporzionale a una serie razionale
+r=0 m=1: non proporzionale a una serie razionale
+r=0 m=2: nulla
+r=0 m=3: non proporzionale a una serie razionale
+r=0 m=4: nulla
+r=1 m=0: non proporzionale a una serie razionale
+r=1 m=1: non proporzionale a una serie razionale
+r=1 m=2: non proporzionale a una serie razionale
+r=1 m=3: non proporzionale a una serie razionale
+r=1 m=4: non proporzionale a una serie razionale
+r=2 m=0: non proporzionale a una serie razionale
+r=2 m=1: non proporzionale a una serie razionale
+r=2 m=2: non proporzionale a una serie razionale
+r=2 m=3: nulla
+r=2 m=4: non proporzionale a una serie razionale
+r=3 m=0: non proporzionale a una serie razionale
+r=3 m=1: non proporzionale a una serie razionale
+r=3 m=2: non proporzionale a una serie razionale
+r=3 m=3: non proporzionale a una serie razionale
+r=3 m=4: non proporzionale a una serie razionale
+r=4 m=0: nulla
+r=4 m=1: nulla
+r=4 m=2: non proporzionale a una serie razionale
+r=4 m=3: non proporzionale a una serie razionale
+r=4 m=4: non proporzionale a una serie razionale
+--- diviso per F(ω^β, q^5)
+r=0 m=0: diviso per F(ω^β,q^5) razionale per β in [1]
+r=0 m=1: diviso per F(ω^β,q^5) razionale per β in [1]
+r=0 m=3: diviso per F(ω^β,q^5) razionale per β in [1]
+r=1 m=0: diviso per F(ω^β,q^5) razionale per β in [1]
+r=1 m=1: diviso per F(ω^β,q^5) razionale per β in [1]
+r=1 m=2: diviso per F(ω^β,q^5) razionale per β in [1]
+r=1 m=3: diviso per F(ω^β,q^5) razionale per β in [1]
+r=1 m=4: diviso per F(ω^β,q^5) razionale per β in [1]
+r=2 m=0: diviso per F(ω^β,q^5) razionale per β in [1]
+r=2 m=1: diviso per F(ω^β,q^5) razionale per β in [1]
+r=2 m=2: diviso per F(ω^β,q^5) razionale per β in [1]
+r=2 m=4: diviso per F(ω^β,q^5) razionale per β in [1]
+r=3 m=0: diviso per F(ω^β,q^5) razionale per β in [1]
+r=3 m=1: diviso per F(ω^β,q^5) razionale per β in [1]
+r=3 m=2: diviso per F(ω^β,q^5) razionale per β in [1]
+r=3 m=3: diviso per F(ω^β,q^5) razionale per β in [1]
+r=3 m=4: diviso per F(ω^β,q^5) razionale per β in [1]
+r=4 m=2: diviso per F(ω^β,q^5) razionale per β in [1]
+r=4 m=3: diviso per F(ω^β,q^5) razionale per β in [1]
+r=4 m=4: diviso per F(ω^β,q^5) razionale per β in [1]

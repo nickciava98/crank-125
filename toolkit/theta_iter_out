@@ -1,0 +1,7 @@
+n-vector size formula and sum 0 on all cores <= 624: 0 exceptions
+theta_i: images are cores of 5m+4 with crank 3i, injective, a5(5m+4) = 5 a5(m), m <= 124: 0 exceptions
+N=124: a5=125, classes 125, sizes [1]
+N=249: a5=125, classes 125, sizes [1]
+N=374: a5=250, classes 125, sizes [2]
+N=499: a5=375, classes 125, sizes [3]
+N=624: a5=625, classes 125, sizes [5]

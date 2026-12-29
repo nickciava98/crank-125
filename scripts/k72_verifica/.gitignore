@@ -1,0 +1,6 @@
+*.bin
+sample*.txt
+__pycache__/
+crank125_c
+a0b
+r1

@@ -1,0 +1,47 @@
+V19 - verifica indipendente (scritta da zero dal solo DEFINIZIONI.md), 16/12/2026
+
+Codice: verifica.c (C, un solo thread). Enumera tutte le partizioni di N, calcola r, la cella di
+Garvan (g1,g2), l'abaco (cariche, taglie del quoziente) e x(lambda) in (Z/5)^9; accumula i conteggi
+per (cella, x); per ogni forma a != 0 ottiene le 5 taglie di fibra con una trasformata coordinata per
+coordinata in Z[y]/(y^5-1). Tutto in interi esatti (int32/uint64), equidistribuzione = 5 taglie uguali.
+
+Controlli del metodo (tutti superati, a N=24, 74, 99):
+- coerenza abaco: sum c_r = 0 e |lambda| = |nucleo| + 5*sum m_r su ogni partizione (0 fallimenti);
+- biiezione dell'abaco (N=24 e 74, opzione "check"): per ogni coppia (vettore di cariche, (m_0..m_4))
+  la molteplicita' e' esattamente prod p(m_r): 775 gruppi a N=24, 138 000 a N=74, 0 discordanze;
+- trasformata contro forza bruta: 3 000 forme casuali per N, taglie globali, spread per cella e numero
+  di celle equidistribuite ricalcolati direttamente: 0 discordanze.
+
+ESITI
+1. Celle di Garvan a n=74 tutte da 283 580: CONFERMATO (min = max = 283 580, p(74) = 7 089 500).
+2. Forme globalmente equidistribuite = 87 700: CONFERMATO (87 700 su 1 953 124).
+3. Forme equidistribuite in ogni cella = 0: CONFERMATO. Di piu': nessuna forma e' equidistribuita
+   nemmeno in una sola cella (istogramma "#celle equidistribuite": 0 -> 1 953 124 forme).
+4. Margine M = 1 065: CONFERMATO. Raggiunto da 320 forme, es. a = (1,3,1,0,1,4,4,1,0) nell'ordine
+   (c1,c2,c3,c4,m0,m1,m2,m3,m4).
+5. Controllo positivo a n=24: CONFERMATO. p = 1 575, 25 celle tutte da 63; g1 globalmente
+   equidistribuita (315 x 5). Per informazione, a n=24: 87 700 forme globalmente equidistribuite,
+   0 equidistribuite in ogni cella, M = 6 (720 forme).
+6. (facoltativo) n=99: CONFERMATO. p(99) = 169 229 875, 25 celle tutte da 6 769 195; 87 700 forme
+   globalmente equidistribuite; 0 forme equidistribuite in ogni cella (anche qui nessuna in una sola
+   cella). Extra: M = 7 880 (320 forme, stessa a di esempio). Tempo: ~62 s CPU.
+
+COMANDI (dalla cartella k56_indipendente, 1 core)
+  cc -O3 -Wall -o verifica verifica.c
+  ./verifica 74 check   > out_n74.txt   # punti 1-4 (+ controllo abaco), ~6 s
+  ./verifica 24 check   > out_n24.txt   # punto 5, ~1.5 s
+  ./verifica 99         > out_n99.txt   # punto 6, ~1-2 min, ~0.5 GB RAM
+Output completi in out_n24.txt, out_n74.txt, out_n99.txt.
+
+AMBIGUITA' RISOLTE
+- Forme: contate tutte le a in (Z/5)^9 \ {0}, quindi a e i suoi multipli 2a, 3a, 4a separatamente
+  (87 700 = 4 x 21 925).
+- Punto 4: per ogni cella "taglia della classe j" = #{lambda nella cella : L_a = j}; spread di cella
+  = max_j - min_j; M = min sulle forme globalmente equidistribuite del max sulle 25 celle.
+- Punto 5, "g1 come funzione di lambda": istogramma di g1 su tutte le partizioni di 24 (non una forma
+  lineare in x).
+- c3: x_j e d_i solo per j = 1..m (parti non nulle); floor per i negativi implementato come
+  (x - (x mod 5))/5 con x mod 5 in {0..4}; per m = 0 la somma e' vuota.
+- Abaco: le beta_i sono strettamente decrescenti, quindi le posizioni su ogni filo escono gia' in
+  ordine p_1 > p_2 > ...; carica e taglia del quoziente calcolate come da definizione.
+- s: indici mod 5, r_5 = r_0.

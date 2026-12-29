@@ -1,0 +1,2 @@
+selftest n=74: 7089500 partitions, 0 mismatches
+python3 $D/crank125_new.py selftest 74  515.34s user 2.12s system 56% cpu 15:18.31 total

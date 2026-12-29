@@ -1,0 +1,21 @@
+α=1 r=0: discordanze fino a x^200 = 0
+α=1 r=1: discordanze fino a x^200 = 0
+α=1 r=2: discordanze fino a x^200 = 0
+α=1 r=3: discordanze fino a x^200 = 0
+α=1 r=4: nulla True
+α=2 r=0: discordanze fino a x^200 = 0
+α=2 r=1: discordanze fino a x^200 = 0
+α=2 r=2: discordanze fino a x^200 = 0
+α=2 r=3: discordanze fino a x^200 = 0
+α=2 r=4: nulla True
+α=3 r=0: discordanze fino a x^200 = 0
+α=3 r=1: discordanze fino a x^200 = 0
+α=3 r=2: discordanze fino a x^200 = 0
+α=3 r=3: discordanze fino a x^200 = 0
+α=3 r=4: nulla True
+α=4 r=0: discordanze fino a x^200 = 0
+α=4 r=1: discordanze fino a x^200 = 0
+α=4 r=2: discordanze fino a x^200 = 0
+α=4 r=3: discordanze fino a x^200 = 0
+α=4 r=4: nulla True
+TUTTO OK

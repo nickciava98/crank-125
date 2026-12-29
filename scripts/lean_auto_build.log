@@ -1,0 +1,62 @@
+⚠ [18250/18267] Replayed Crank.Defs
+warning: Crank/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18251/18267] Ran Crank.Defs:irArts
+warning: Crank/Defs.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18254/18267] Replayed Crank.Words
+warning: Crank/Words.lean:91:41: Variable name `hw` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hw
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [18256/18267] Replayed Crank.K125.Eval
+warning: Crank/K125/Eval.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18257/18267] Ran Crank.K125.Eval:irArts
+warning: Crank/K125/Eval.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18258/18267] Replayed Crank.K125.AutoDefs
+warning: Crank/K125/AutoDefs.lean:510:10: `ite_cond_eq_false` has been deprecated: Use `ite_eq_right_of_eq_false` instead
+
+Hint: Replace the deprecated name:
+  i̵t̵e̵_̵c̵o̵n̵d̵_̵e̵q̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲_̲o̲f̲_̲e̲q̲_̲f̲a̲l̲s̲e̲
+warning: Crank/K125/AutoDefs.lean:511:10: `ite_cond_eq_true` has been deprecated: Use `ite_eq_left_of_eq_true` instead
+
+Hint: Replace the deprecated name:
+  i̵t̵e̵_̵c̵o̵n̵d̵_̵e̵q̵_̵t̵r̵u̵e̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲_̲o̲f̲_̲e̲q̲_̲t̲r̲u̲e̲
+warning: Crank/K125/AutoDefs.lean:564:28: This simp argument is unused:
+  List.filter_cons
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Crank/K125/AutoDefs.lean:593:12: `ite_cond_eq_false` has been deprecated: Use `ite_eq_right_of_eq_false` instead
+
+Hint: Replace the deprecated name:
+  i̵t̵e̵_̵c̵o̵n̵d̵_̵e̵q̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲_̲o̲f̲_̲e̲q̲_̲f̲a̲l̲s̲e̲
+warning: Crank/K125/AutoDefs.lean:597:41: This simp argument is unused:
+  List.filter_cons
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [h]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Crank/K125/AutoDefs.lean:597:62: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Crank/K125/AutoDefs.lean:597:62: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+✔ [18260/18267] Built Crank.K125.AutoC1 (681s)
+✔ [18262/18267] Built Crank.K125.AutoC2 (683s)
+✔ [18264/18267] Built Crank.K125.AutoC0 (731s)
+✖ [18266/18267] Building Crank.K125.Auto (69s)
+trace: .> LEAN_PATH=~/lean/crank/.lake/packages/Cli/.lake/build/lib/lean:~/lean/crank/.lake/packages/batteries/.lake/build/lib/lean:~/lean/crank/.lake/packages/Qq/.lake/build/lib/lean:~/lean/crank/.lake/packages/aesop/.lake/build/lib/lean:~/lean/crank/.lake/packages/proofwidgets/.lake/build/lib/lean:~/lean/crank/.lake/packages/importGraph/.lake/build/lib/lean:~/lean/crank/.lake/packages/LeanSearchClient/.lake/build/lib/lean:~/lean/crank/.lake/packages/plausible/.lake/build/lib/lean:~/lean/crank/.lake/packages/mathlib/.lake/build/lib/lean:../lean/.lake/build/lib/lean ~/.elan/toolchains/leanprover--lean4---v4.36.0/bin/lean ../lean/Crank/K125/Auto.lean -o ../lean/.lake/build/lib/lean/Crank/K125/Auto.olean -i ../lean/.lake/build/lib/lean/Crank/K125/Auto.ilean -c ../lean/.lake/build/ir/Crank/K125/Auto.c --setup ../lean/.lake/build/ir/Crank/K125/Auto.setup.json --json
+error: Crank/K125/Auto.lean:14:91: unsolved goals
+⊢ deltas = List.take 6 deltas ++ (List.take 5 (List.drop 6 deltas) ++ List.drop 11 deltas)
+Some required targets logged failures:
+- Crank.K125.Auto
+error: build failed
+
+real	13m48.544s
+user	16m30.676s
+sys	0m53.544s

@@ -1,0 +1,29 @@
+size formula + abacus bijection checked for n <= 29
+core counts n<=29: [1, 1, 2, 3, 5, 2, 6, 5, 7, 5, 12, 6, 12, 6, 10, 11, 16, 7, 20, 15, 12, 12, 22, 10, 25, 12, 20, 18, 30, 10]
+literal (size-tuples weighted by core counts): {4: 62, 9: 4884, 14: 108245, 19: 1214255}
+S=4 |X|=62 (enum 62) mod5=2  |X'|=57 mod5=2
+S=9 |X|=4884 (enum 4884) mod5=4  |X'|=2774 mod5=4
+S=14 |X|=108245 (enum 108245) mod5=0  |X'|=45720 mod5=0
+S=19 |X|=1214255 (enum 1214255) mod5=0  |X'|=443130 mod5=0
+S=29 |X|=48076382 (enum 48076382) mod5=2  |X'|=15905502 mod5=2
+S, |X_S| mod 5, |X'_S| mod 5 for S=4 mod 5 up to 100:
+4 2 2 OK
+9 4 4 OK
+14 0 0 OK
+19 0 0 OK
+24 0 0 OK
+29 2 2 OK
+34 0 0 OK
+39 0 0 OK
+44 0 0 OK
+49 0 0 OK
+54 2 2 OK
+59 4 4 OK
+64 0 0 OK
+69 0 0 OK
+74 0 0 OK
+79 2 2 OK
+84 4 4 OK
+89 0 0 OK
+94 0 0 OK
+99 0 0 OK

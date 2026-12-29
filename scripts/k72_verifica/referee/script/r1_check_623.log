@@ -1,0 +1,4 @@
+cores: 3437899 size formula matches a_5 up to 3119
+Lemma N shape and (k^3+5k)/6 verified for k<200 (brute force DP)
+prime 2147483629 K<= 623 failures at K=2,3,4 mod 5: []
+prime 2147483587 K<= 623 failures at K=2,3,4 mod 5: []

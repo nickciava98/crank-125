@@ -1,0 +1,15 @@
+V17 — verifica indipendente del giro 53 (15/12/2026). Subagent senza accesso a scripts/, toolkit/, ramo F: codice
+scritto da zero dalle definizioni ed eseguito da stdin (il guardiano dell'ambiente gli ha bloccato la scrittura dei file;
+questo testo e' trascritto dal suo rapporto finale).
+
+V17a CONFERMA. p(24) = 1575, p(49) = 173525; 25 celle di Garvan; per cella 62 con 5∤w e 1 con 5|w (n=24),
+6434 con 5∤w e 507 con 5|w (n=49). s(lambda) = w su tutte le partizioni (0 eccezioni). Invariante rispetto
+al segno di c2 = ±sum i|Q_i|.
+V17b CONFERMA. a5 dalla serie, controllato con conteggio diretto fino a 29. Per i 120 valori n = 25K+24 <= 2999:
+25(|A|+|B|) = p(n) sempre; |A| = 2|B| mod 5 sempre; 79 valori con 125 | p(n), in tutti |A| = |B| = 0 mod 5
+(conseguenza automatica della congruenza precedente).
+V17c CONFERMA. Formula della taglia su 8135 7-nuclei e 1451 5-nuclei. t=7: |Aut L'| = 672 (qfauto), 14 mappe affini
+della classe: 1 identita', 6 di ordine 7 (spostamenti di c1 = 1..6, uno ciascuno, su 1162 nuclei veri), 7 involuzioni
+senza spostamento costante; s r s = r^{-1}: diedrale D7. t=5: |Aut L'| = 240, 10 mappe: 4 di ordine 5 (spostamenti
+1..4, su 290 nuclei), 5 involuzioni, identita': D5. Nota: la traslazione non e' intera come mappa di tutto Z^7
+(7b = (2,3,4,-2,-1,0,-6)), lo e' sulla classe.

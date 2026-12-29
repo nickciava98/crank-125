@@ -1,0 +1,68 @@
+Mon Dec 14 18:22:41 CET 2026
+⚠ [18262/18315] Replayed Crank.Defs
+⚠ [18263/18315] Ran Crank.Defs:irArts
+⚠ [18266/18315] Replayed Crank.Words
+
+  [apply] _hw
+
+⚠ [18268/18315] Replayed Crank.K125.Eval
+⚠ [18269/18315] Ran Crank.K125.Eval:irArts
+⚠ [18270/18315] Replayed Crank.K125.AutoDefs
+
+Hint: Replace the deprecated name:
+  i̵t̵e̵_̵c̵o̵n̵d̵_̵e̵q̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲_̲o̲f̲_̲e̲q̲_̲f̲a̲l̲s̲e̲
+
+Hint: Replace the deprecated name:
+  i̵t̵e̵_̵c̵o̵n̵d̵_̵e̵q̵_̵t̵r̵u̵e̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲_̲o̲f̲_̲e̲q̲_̲t̲r̲u̲e̲
+  List.filter_cons
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [h]
+
+
+Hint: Replace the deprecated name:
+  i̵t̵e̵_̵c̵o̵n̵d̵_̵e̵q̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲_̲o̲f̲_̲e̲q̲_̲f̲a̲l̲s̲e̲
+  List.filter_cons
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [h]
+
+
+
+✔ [18274/18315] Built Crank.K125.AutoRDefs (87s)
+✔ [18276/18315] Built Crank.K125.AutoK5 (546s)
+✔ [18277/18315] Built Crank.K125.AutoK7 (553s)
+✔ [18278/18315] Built Crank.K125.AutoK6 (633s)
+✔ [18279/18315] Built Crank.K125.AutoK1 (634s)
+✔ [18280/18315] Built Crank.K125.AutoK3 (642s)
+✔ [18281/18315] Built Crank.K125.AutoK4 (642s)
+✔ [18282/18315] Built Crank.K125.AutoK2 (643s)
+✔ [18283/18315] Built Crank.K125.AutoK8 (644s)
+✔ [18284/18315] Built Crank.K125.AutoK0 (1266s)
+⚠ [18294/18315] Built Crank.K125.AutoK (75s)
+
+Hint: Replace the deprecated name:
+  i̵t̵e̵_̵c̵o̵n̵d̵_̵e̵q̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲_̲o̲f̲_̲e̲q̲_̲f̲a̲l̲s̲e̲
+  List.filter_cons
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [h]
+
+
+
+✔ [18296/18315] Built Crank.K125.AutoR8 (3284s)
+✔ [18298/18315] Built Crank.K125.AutoR7 (2831s)
+✔ [18300/18315] Built Crank.K125.AutoR5 (2798s)
+✔ [18302/18315] Built Crank.K125.AutoR6 (3278s)
+✔ [18304/18315] Built Crank.K125.AutoR3 (3199s)
+✔ [18306/18315] Built Crank.K125.AutoR4 (3207s)
+✔ [18308/18315] Built Crank.K125.AutoR1 (3201s)
+✔ [18310/18315] Built Crank.K125.AutoR2 (3219s)
+✔ [18312/18315] Built Crank.K125.AutoR0 (4840s)
+✔ [18314/18315] Built Crank.K125.AutoR (110s)
+Build completed successfully (18315 jobs).
+real 5613.55
+user 28041.18
+sys 156.34
+Mon Dec 14 19:56:14 CET 2026
+FINE

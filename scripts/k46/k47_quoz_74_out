@@ -1,0 +1,22 @@
+n=74 0=0 p(n)=7089500 chiavi distinte (cella,dato)=5466975
+  c2=0: cella  0 vs  5  multinsiemi UGUALI
+  c2=0: cella  0 vs 10  multinsiemi UGUALI
+  c2=0: cella  0 vs 15  multinsiemi UGUALI
+  c2=0: cella  0 vs 20  multinsiemi UGUALI
+  c2=1: cella  1 vs  6  multinsiemi UGUALI
+  c2=1: cella  1 vs 11  multinsiemi UGUALI
+  c2=1: cella  1 vs 16  multinsiemi UGUALI
+  c2=1: cella  1 vs 21  multinsiemi UGUALI
+  c2=2: cella  2 vs  7  multinsiemi UGUALI
+  c2=2: cella  2 vs 12  multinsiemi UGUALI
+  c2=2: cella  2 vs 17  multinsiemi UGUALI
+  c2=2: cella  2 vs 22  multinsiemi UGUALI
+  c2=3: cella  3 vs  8  multinsiemi UGUALI
+  c2=3: cella  3 vs 13  multinsiemi UGUALI
+  c2=3: cella  3 vs 18  multinsiemi UGUALI
+  c2=3: cella  3 vs 23  multinsiemi UGUALI
+  c2=4: cella  4 vs  9  multinsiemi UGUALI
+  c2=4: cella  4 vs 14  multinsiemi UGUALI
+  c2=4: cella  4 vs 19  multinsiemi UGUALI
+  c2=4: cella  4 vs 24  multinsiemi UGUALI
+ESITO: in ogni cella la distribuzione dipende solo da c2

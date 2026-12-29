@@ -1,0 +1,6 @@
+S = 19: |X'_S| = 443130
+  U = A1: e0-e1: R_U libera e dentro X' su 406 elementi (0.09%), violazioni 0
+  U = A1+A1: e0-e1, e2-e3: R_U libera e dentro X' su 123 elementi (0.03%), violazioni 0
+  U = A2: e0-e1, e1-e2: R_U libera e dentro X' su 2302 elementi (0.52%), violazioni 0
+  U = l=0: e1-e2-e3+e4, e1+e4-2e0: R_U libera e dentro X' su 1015 elementi (0.23%), violazioni 0
+  U = A3: e0-e1, e1-e2, e2-e3: R_U libera e dentro X' su 0 elementi (0.00%), violazioni 0

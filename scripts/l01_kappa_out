@@ -1,0 +1,9 @@
+abaco e taglia del nucleo: ok
+nuclei di taglia =4 (mod 5), <=59: 275 | kappa != -(crank_G+1): 0
+rappresentanti del coset mod 5L: 125 fallimenti: 0
+n = 9 partizioni 30 con kappa = -(crank_G(nucleo)+1): 30
+n = 14 partizioni 135 con kappa = -(crank_G(nucleo)+1): 135
+n = 19 partizioni 490 con kappa = -(crank_G(nucleo)+1): 490
+n = 24 partizioni 1575 con kappa = -(crank_G(nucleo)+1): 1575
+beta libero di ordine 5, kappa +1: ok
+Lemma 1 (theta) biiezione per j <= 9: ok

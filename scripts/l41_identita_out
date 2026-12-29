@@ -1,0 +1,14 @@
+k = 0 somma = 5 p(5k+4) = 5 True parte J <= 3 mod 5 = 0
+k = 1 somma = 30 p(5k+4) = 30 True parte J <= 3 mod 5 = 0
+k = 2 somma = 135 p(5k+4) = 135 True parte J <= 3 mod 5 = 0
+k = 3 somma = 490 p(5k+4) = 490 True parte J <= 3 mod 5 = 0
+k = 4 somma = 1575 p(5k+4) = 1575 True parte J <= 3 mod 5 = 0
+k = 5 somma = 4565 p(5k+4) = 4565 True parte J <= 3 mod 5 = 0
+k = 6 somma = 12310 p(5k+4) = 12310 True parte J <= 3 mod 5 = 0
+k = 7 somma = 31185 p(5k+4) = 31185 True parte J <= 3 mod 5 = 0
+k = 8 somma = 75175 p(5k+4) = 75175 True parte J <= 3 mod 5 = 0
+k = 10 somma = 386155 p(5k+4) = 386155 True parte J <= 3 mod 5 = 0
+k = 20 somma = 304801365 p(5k+4) = 304801365 True parte J <= 3 mod 5 = 0
+k = 30 somma = 60356673280 p(5k+4) = 60356673280 True parte J <= 3 mod 5 = 0
+k = 40 somma = 5590088317495 p(5k+4) = 5590088317495 True parte J <= 3 mod 5 = 0
+identita per k <= 40: True

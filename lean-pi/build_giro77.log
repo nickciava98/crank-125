@@ -1,0 +1,188 @@
+⚠ [18266/18346] Replayed Pi.Theta
+
+⚠ [18267/18346] Ran Pi.Theta:irArts
+⚠ [18268/18346] Replayed Pi.Reduce
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+
+⚠ [18270/18346] Replayed Pi.Delta
+
+
+⚠ [18294/18346] Replayed Pi.LemmaA
+
+
+
+
+
+
+
+
+⚠ [18296/18346] Replayed Pi.Triple
+⚠ [18297/18346] Ran Pi.Triple:irArts
+⚠ [18298/18346] Replayed Pi.ThetaProd
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+
+
+
+
+⚠ [18304/18346] Replayed Pi.Dissect
+
+
+
+
+⚠ [18306/18346] Replayed Pi.DissectProd
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+
+⚠ [18308/18346] Replayed Pi.DissectBase
+⚠ [18309/18346] Ran Pi.DissectBase:irArts
+⚠ [18310/18346] Replayed Pi.DissectSeries
+
+⚠ [18311/18346] Ran Pi.DissectSeries:irArts
+⚠ [18320/18346] Replayed Pi.Adiss
+
+
+
+
+
+
+⚠ [18322/18346] Replayed Pi.Zero
+
+
+  if_true
+
+  [apply] simp only [classes4, if_false, Bool.false_eq_true, ↓reduceIte] at hH hG
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+  if_false
+
+  [apply] simp only [classes4, if_true, Bool.false_eq_true, ↓reduceIte] at hH hG
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [18324/18346] Replayed Pi.Kron2D
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+⚠ [18325/18346] Ran Pi.Kron2D:irArts
+⚠ [18326/18346] Replayed Pi.KronSpec
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+⚠ [18328/18346] Replayed Pi.Jacobi
+  Polynomial.toLaurent_C
+
+  [apply] simp only [map_mul, Polynomial.toLaurent_X_pow, toL_gauss, map_sub, map_pow, map_neg, map_one, map_natCast,
+    Polynomial.toLaurent_X, T_pow, mul_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+  Polynomial.toLaurent_X_pow
+
+  [apply] simp only [map_mul, Polynomial.toLaurent_C, toL_gauss, map_sub, map_pow, map_neg, map_one, map_natCast,
+    Polynomial.toLaurent_X, T_pow, mul_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+
+
+
+
+
+⚠ [18330/18346] Replayed Pi.LemmaK
+
+⚠ [18332/18346] Replayed Pi.PropR
+
+
+⚠ [18334/18346] Replayed Pi.Bj
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+⚠ [18336/18346] Replayed Pi.Vdef
+
+
+
+
+
+
+
+
+
+⚠ [18338/18346] Replayed Pi.LemmaN
+info: Pi/LemmaN.lean:258:0: 'Crank.K125.LemmaN.lemmaN' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [18339/18346] Ran Pi.LemmaN:irArts
+✔ [18340/18346] Built Pi.Psi (4.8s)
+✔ [18342/18346] Built Pi.Neck (4.9s)
+✔ [18344/18346] Built Pi (4.5s)
+Build completed successfully (18346 jobs).
+exit 0

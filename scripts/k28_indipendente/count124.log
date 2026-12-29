@@ -1,0 +1,1 @@
+./enum2 count 124 5 reps124.txt > count124_mod5.txt  1485.91s user 1.76s system 298% cpu 8:17.68 total

@@ -1,0 +1,1 @@
+fino a q^600: T1 discordanze 0, T2 discordanze 0; controllo negativo (T2 con +q^3 H): 85

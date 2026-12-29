@@ -1,0 +1,6 @@
+4 cells 1 invalid 0
+9 cells 7 invalid 3
+14 cells 46 invalid 2
+19 cells 357 invalid 0
+24 cells 3325 invalid 0
+29 cells 34448 invalid 0

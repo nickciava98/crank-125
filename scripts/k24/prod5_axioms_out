@@ -1,0 +1,13 @@
+'Crank.K125.Prod5.prod5_cert_74' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Crank.K125.Prod5.check74._native.native_decide.ax_1_1]
+'Crank.K125.Prod5.prod5_cert_99' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Crank.K125.Prod5.check99._native.native_decide.ax_1_1]
+'Crank.K125.Prod5.prod5_cert_124' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Crank.K125.Prod5.check124._native.native_decide.ax_1_1]
+'Crank.K125.not_free_of_fibre' depends on axioms: [propext, Classical.choice, Quot.sound]

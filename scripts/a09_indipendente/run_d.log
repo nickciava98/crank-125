@@ -1,0 +1,2 @@
+(d) n=49 words=1000000 seed=20261209 checks=1447303 fails=0 F_empty=0 cell_checks=1447303 cell_fails=0 time=3.2s
+(d) n=74 words=1000000 seed=20261209 checks=1970581 fails=0 F_empty=0 cell_checks=1770621 cell_fails=0 time=5.0s

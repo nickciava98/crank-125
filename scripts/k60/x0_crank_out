@@ -1,0 +1,14 @@
+w=0: 5-uple 1, diag iniettiva e a minimo nullo: True, T non vuote 0
+w=1: 5-uple 5, diag iniettiva e a minimo nullo: True, T non vuote 5
+w=2: 5-uple 20, diag iniettiva e a minimo nullo: True, T non vuote 20
+w=3: 5-uple 65, diag iniettiva e a minimo nullo: True, T non vuote 65
+w=4: 5-uple 190, diag iniettiva e a minimo nullo: True, T non vuote 190
+w=5: 5-uple 506, diag iniettiva e a minimo nullo: True, T non vuote 505
+w=6: 5-uple 1265, diag iniettiva e a minimo nullo: True, T non vuote 1265
+w=7: 5-uple 2990, diag iniettiva e a minimo nullo: True, T non vuote 2990
+w=8: 5-uple 6765, diag iniettiva e a minimo nullo: True, T non vuote 6765
+M=2: |X0| = 35, classi [7, 7, 7, 7, 7], equidistribuita: True
+M=3: |X0| = 140, classi [28, 28, 28, 28, 28], equidistribuita: True
+M=4: |X0| = 490, classi [98, 98, 98, 98, 98], equidistribuita: True
+M=7: |X0| = 12195, classi [2439, 2439, 2439, 2439, 2439], equidistribuita: True
+M=8: |X0| = 31465, classi [6293, 6293, 6293, 6293, 6293], equidistribuita: True

@@ -1,0 +1,6 @@
+K(Phi(lambda)) = crank GKS Teorema 3 su ogni partizione di n = 9..29, e conteggi = programmazione dinamica: OK
+crank GKS (Teorema 3) con classi uguali su P_n, n = 4, 9, ..., 124: OK
+n 9 validita' automa quoziente vs definizione: discordanze 0
+n 14 validita' automa quoziente vs definizione: discordanze 0
+n 19 validita' automa quoziente vs definizione: discordanze 0
+n 24 validita' automa quoziente vs definizione: discordanze 0

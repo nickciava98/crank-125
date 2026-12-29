@@ -1,0 +1,3 @@
+(a, multinsieme) provati 78749; uniformi ai bersagli: 100; anche a N = 4, 9: 100
+  con a != 0: 84 [((np.int64(3), np.int64(1), np.int64(4), np.int64(2)), (0, 0, 1, 1, 2)), ((np.int64(2), np.int64(4), np.int64(1), np.int64(3)), (0, 0, 1, 1, 3)), ((np.int64(4), np.int64(3), np.int64(2), np.int64(1)), (0, 0, 1, 1, 3)), ((np.int64(3), np.int64(1), np.int64(4), np.int64(2)), (0, 0, 1, 1, 4)), ((np.int64(3), np.int64(1), np.int64(4), np.int64(2)), (0, 0, 1, 2, 2)), ((np.int64(4), np.int64(3), np.int64(2), np.int64(1)), (0, 0, 1, 2, 2)), ((np.int64(1), np.int64(2), np.int64(3), np.int64(4)), (0, 0, 1, 2, 3)), ((np.int64(2), np.int64(4), np.int64(1), np.int64(3)), (0, 0, 1, 2, 3))]
+  nessun piano: ostruzione di periodicita' (|Y_4| = 315 non multiplo di 25)

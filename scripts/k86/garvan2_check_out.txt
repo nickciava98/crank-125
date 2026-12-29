@@ -1,0 +1,1 @@
+n <= 30: 28629 partizioni; discordanze (1)..(4) = [0, 0, 0, 0]; controllo negativo (floor stampato): 23202 discordanze

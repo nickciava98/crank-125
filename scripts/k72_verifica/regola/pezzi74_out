@@ -1,0 +1,9 @@
+n=74 K=2 N=14 M=2  p(n)=7089500
+|A_0| = 252045   |B| = 31535   25(|A_0|+|B|) = 7089500   equal to p(n): True
+|R_1| = 4990  R_1 by value = [998, 998, 998, 998, 998]
+|A_free| = |A_0|-|R_1| = 247055   divisible by 5: True
+|B-c| = 5  B-c by value = [1, 1, 1, 1, 1]
+|B-nc| = |B|-|B-c| = 31530   divisible by 5: True
+per cell and value v: A_free/5 + R1[v] + B_nc/5 + B_c[v] = [56716, 56716, 56716, 56716, 56716]
+p(n)/125 = 56716   all equal: True
+PIECES 74 247055 4990 31530 5 [998, 998, 998, 998, 998] [1, 1, 1, 1, 1]

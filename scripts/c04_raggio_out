@@ -1,0 +1,46 @@
+(a) Li2(zeta) = (0.06579736266142892+0.99735469138121j)  pi^2/150 = 0.06579736267392905  Cl2(2pi/5) = Im = 0.99735469138121
+    distribuzione: sum_r Li2(x z^r) = (0.0004862955643011868+0j)  Li2(x^5)/5 = 0.00048629556430112685
+    distribuzione: sum_r Li2(x z^r) = (0.005257125466210294+0.04080238778689782j)  Li2(x^5)/5 = (0.005257125466210241+0.040802387786897765j)
+(b) log Pi(v; e^-t) - Li2(v)/t - log(1-v)/2  (atteso O(t))
+    v = zeta^1 t = 0.050  differenza (-0.0020833330833515684+0.002867635667148427j)
+    v = zeta^1 t = 0.020  differenza (-0.0008333327083870912+0.0011469968606094838j)
+    v = zeta^1 t = 0.010  differenza (-0.00041666541674917346+0.0005734955712215495j)
+    v = zeta^2 t = 0.050  differenza (-0.002083333083301886+0.0006769317084289739j)
+    v = zeta^2 t = 0.020  differenza (-0.0008333327080138897+0.0002707676143769433j)
+    v = zeta^2 t = 0.010  differenza (-0.0004166654161978922+0.00013538373779820034j)
+    log|Pi(v; xi e^-t)| - pi^2/(150t) per xi primitiva (atteso c log(1/t) + O(1))
+    v = zeta t = 0.040  -1.4115
+    v = zeta t = 0.020  -1.6186
+    v = zeta t = 0.010  -1.8261
+    v = zeta t = 0.005  -2.0339
+    v = 1 t = 0.040  -1.7253
+    v = 1 t = 0.020  -2.0711
+    v = 1 t = 0.010  -2.4172
+    v = 1 t = 0.005  -2.7636
+(c) tabelle casuali, seme 1
+  l=1 alpha=4 beta=2 j=3  E uguali per n=9..34: ------  |O_N(j)| (rapporto con exp(2pi sqrt(N/c))): 54:5.65e+03(130) 104:3.13e+05(1.67e+03) 154:7.22e+06(1.24e+04) 204:1.04e+08(6.85e+04)
+  l=1 alpha=3 beta=2 j=3  E uguali per n=9..34: ------  |O_N(j)| (rapporto con exp(2pi sqrt(N/c))): 54:5.65e+03(130) 104:3.13e+05(1.67e+03) 154:7.22e+06(1.24e+04) 204:1.04e+08(6.85e+04)
+  l=3 alpha=3 beta=0 j=1  E uguali per n=9..34: ------  |O_N(j)| (rapporto con exp(2pi sqrt(N/c))): 54:4.24e+04(0.000276) 104:2.18e+07(9.49e-05) 154:3.24e+09(4.85e-05) 204:2.42e+11(2.97e-05)
+  l=2 alpha=4 beta=0 j=1  E uguali per n=9..34: ------  |O_N(j)| (rapporto con exp(2pi sqrt(N/c))): 54:5.77e+04(0.000376) 104:3.46e+07(0.000151) 154:5.78e+09(8.66e-05) 204:4.72e+11(5.79e-05)
+  l=3 alpha=0 beta=3 j=2  E uguali per n=9..34: ------  |O_N(j)| (rapporto con exp(2pi sqrt(N/c))): 54:4.01e+03(92.4) 104:2.84e+05(1.52e+03) 154:7.35e+06(1.26e+04) 204:1.14e+08(7.49e+04)
+  l=3 alpha=4 beta=3 j=2  E uguali per n=9..34: ------  |O_N(j)| (rapporto con exp(2pi sqrt(N/c))): 54:2.91e+03(67.2) 104:1.98e+05(1.06e+03) 154:5.04e+06(8.66e+03) 204:7.71e+07(5.07e+04)
+  l=3 alpha=2 beta=3 j=2  E uguali per n=9..34: ------  |O_N(j)| (rapporto con exp(2pi sqrt(N/c))): 54:3.07e+03(70.7) 104:1.96e+05(1.05e+03) 154:4.86e+06(8.35e+03) 204:7.33e+07(4.82e+04)
+  l=3 alpha=4 beta=0 j=1  E uguali per n=9..34: ------  |O_N(j)| (rapporto con exp(2pi sqrt(N/c))): 54:1.95e+04(0.000127) 104:1e+07(4.37e-05) 154:1.5e+09(2.24e-05) 204:1.12e+11(1.38e-05)
+  l=2 alpha=0 beta=3 j=2  E uguali per n=9..34: ------  |O_N(j)| (rapporto con exp(2pi sqrt(N/c))): 54:2.69e+03(61.9) 104:1.6e+05(853) 154:3.8e+06(6.54e+03) 204:5.6e+07(3.68e+04)
+  l=3 alpha=2 beta=1 j=1  E uguali per n=9..34: ------  |O_N(j)| (rapporto con exp(2pi sqrt(N/c))): 54:8.43e+03(194) 104:9.12e+05(4.87e+03) 154:2.95e+07(5.07e+04) 204:5.32e+08(3.5e+05)
+  l=3 alpha=1 beta=4 j=4  E uguali per n=9..34: ------  |O_N(j)| (rapporto con exp(2pi sqrt(N/c))): 54:3.3e+03(76) 104:2.07e+05(1.1e+03) 154:5.07e+06(8.71e+03) 204:7.59e+07(4.99e+04)
+  l=1 alpha=4 beta=3 j=2  E uguali per n=9..34: ------  |O_N(j)| (rapporto con exp(2pi sqrt(N/c))): 54:5.65e+03(130) 104:3.13e+05(1.67e+03) 154:7.22e+06(1.24e+04) 204:1.04e+08(6.85e+04)
+  l=2 alpha=1 beta=1 j=1  E uguali per n=9..34: ------  |O_N(j)| (rapporto con exp(2pi sqrt(N/c))): 54:5.65e+03(130) 104:3.13e+05(1.67e+03) 154:7.22e+06(1.24e+04) 204:1.04e+08(6.85e+04)
+  l=3 alpha=3 beta=0 j=1  E uguali per n=9..34: ------  |O_N(j)| (rapporto con exp(2pi sqrt(N/c))): 54:4.99e+04(0.000325) 104:2.5e+07(0.000109) 154:3.69e+09(5.52e-05) 204:2.74e+11(3.36e-05)
+  l=2 alpha=4 beta=2 j=3  E uguali per n=9..34: ------  |O_N(j)| (rapporto con exp(2pi sqrt(N/c))): 54:4.83e+03(111) 104:2.79e+05(1.49e+03) 154:6.58e+06(1.13e+04) 204:9.61e+07(6.32e+04)
+  l=1 alpha=4 beta=3 j=2  E uguali per n=9..34: ------  |O_N(j)| (rapporto con exp(2pi sqrt(N/c))): 54:5.65e+03(130) 104:3.13e+05(1.67e+03) 154:7.22e+06(1.24e+04) 204:1.04e+08(6.85e+04)
+  l=2 alpha=4 beta=4 j=4  E uguali per n=9..34: ------  |O_N(j)| (rapporto con exp(2pi sqrt(N/c))): 54:5.09e+03(117) 104:2.89e+05(1.55e+03) 154:6.76e+06(1.16e+04) 204:9.82e+07(6.46e+04)
+  l=3 alpha=3 beta=1 j=1  E uguali per n=9..34: ------  |O_N(j)| (rapporto con exp(2pi sqrt(N/c))): 54:4.05e+03(93.5) 104:2.82e+05(1.51e+03) 154:7.18e+06(1.23e+04) 204:1.1e+08(7.22e+04)
+  l=3 alpha=0 beta=3 j=2  E uguali per n=9..34: ------  |O_N(j)| (rapporto con exp(2pi sqrt(N/c))): 54:6.76e+03(156) 104:4.18e+05(2.23e+03) 154:1.01e+07(1.74e+04) 204:1.51e+08(9.91e+04)
+  l=2 alpha=4 beta=2 j=3  E uguali per n=9..34: ------  |O_N(j)| (rapporto con exp(2pi sqrt(N/c))): 54:5.65e+03(130) 104:3.13e+05(1.67e+03) 154:7.22e+06(1.24e+04) 204:1.04e+08(6.85e+04)
+  l=1 alpha=2 beta=0 j=1  E uguali per n=9..34: ------  |O_N(j)| (rapporto con exp(2pi sqrt(N/c))): 54:3.86e+05(0.00251) 104:3.05e+08(0.00133) 154:6.04e+10(0.000904) 204:5.59e+12(0.000686)
+  l=2 alpha=3 beta=3 j=2  E uguali per n=9..34: ------  |O_N(j)| (rapporto con exp(2pi sqrt(N/c))): 54:3e+03(69.1) 104:1.73e+05(924) 154:4.07e+06(6.99e+03) 204:5.94e+07(3.9e+04)
+  l=2 alpha=1 beta=4 j=4  E uguali per n=9..34: ------  |O_N(j)| (rapporto con exp(2pi sqrt(N/c))): 54:2.11e+04(487) 104:1.69e+06(9.01e+03) 154:4.82e+07(8.28e+04) 204:8.1e+08(5.32e+05)
+  l=2 alpha=1 beta=3 j=2  E uguali per n=9..34: ------  |O_N(j)| (rapporto con exp(2pi sqrt(N/c))): 54:2.15e+04(495) 104:1.71e+06(9.13e+03) 154:4.87e+07(8.38e+04) 204:8.18e+08(5.37e+05)
+  l=3 alpha=2 beta=2 j=3  E uguali per n=9..34: ------  |O_N(j)| (rapporto con exp(2pi sqrt(N/c))): 54:1.16e+04(268) 104:1.11e+06(5.93e+03) 154:3.44e+07(5.91e+04) 204:6.05e+08(3.98e+05)
+tabelle 40 casi (tabella, n) con classi uguali su E_n: 0

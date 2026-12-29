@@ -1,0 +1,21 @@
+r 0 H punti mod 20 dove le medie su G differiscono: 1120
+r 0 G punti mod 20 dove le medie su G differiscono: 1408
+r 1 H punti mod 20 dove le medie su G differiscono: 0
+r 1 G punti mod 20 dove le medie su G differiscono: 2112
+r 2 H punti mod 20 dove le medie su G differiscono: 1344
+r 2 G punti mod 20 dove le medie su G differiscono: 1536
+r 3 H punti mod 20 dove le medie su G differiscono: 512
+r 3 G punti mod 20 dove le medie su G differiscono: 0
+G-orbite su (Z/20)^4: 3146
+classi Z^4/M0: 400
+componenti S5 sulle classi: 86
+relazioni R2: 314
+rango di R2: 13
+r 0 H : nello span di R2 (mod p): False
+r 0 G : nello span di R2 (mod p): False
+r 1 H : differenza nulla sulle G-orbite (criterio di simmetria)
+r 1 G : nello span di R2 (mod p): False
+r 2 H : nello span di R2 (mod p): False
+r 2 G : nello span di R2 (mod p): False
+r 3 H : nello span di R2 (mod p): False
+r 3 G : differenza nulla sulle G-orbite (criterio di simmetria)

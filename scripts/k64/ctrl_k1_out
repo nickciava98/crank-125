@@ -1,0 +1,5 @@
+N = 4 (K = 0): somma dei caratteri mod 5 di L_1,1 in F_p = 49550
+N = 9 (K = 1): somma dei caratteri mod 5 di L_1,1 in F_p = 777498
+N = 14 (K = 2): somma dei caratteri mod 5 di L_1,1 in F_p = 0
+N = 19 (K = 3): somma dei caratteri mod 5 di L_1,1 in F_p = 0
+N = 24 (K = 4): somma dei caratteri mod 5 di L_1,1 in F_p = 0

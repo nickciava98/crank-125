@@ -1,0 +1,16 @@
+(a) lemmaK_dissect, q^0..q^399: discordanze = 0
+(a-neg) segno di bK(2,3) invertito: discordanze = 56
+(c) P=1000000021 lemmaK_Bser, q^0..q^399: discordanze = 0
+(c-neg) P=1000000021 psi(3) = +psi2 (psi non dispari): discordanze = 218
+(b) P=1000000021 alpha=1, x^0..x^199: propR 0, propR_closed 0, propR_vanish 0 (coefficienti non nulli a n = 0, 1 mod 5: 80)
+(b) P=1000000021 alpha=2, x^0..x^199: propR 0, propR_closed 0, propR_vanish 0 (coefficienti non nulli a n = 0, 1 mod 5: 80)
+(b) P=1000000021 alpha=3, x^0..x^199: propR 0, propR_closed 0, propR_vanish 0 (coefficienti non nulli a n = 0, 1 mod 5: 80)
+(b) P=1000000021 alpha=4, x^0..x^199: propR 0, propR_closed 0, propR_vanish 0 (coefficienti non nulli a n = 0, 1 mod 5: 80)
+(b-neg) P=1000000021 alpha=1, K con psi1-psi2 e psi1+psi2 scambiati, z^2+z^3 al posto di z+z^4: propR 160, propR_closed 113, propR_vanish 0 (non nulli 80)
+(c) P=1000000531 lemmaK_Bser, q^0..q^399: discordanze = 0
+(c-neg) P=1000000531 psi(3) = +psi2 (psi non dispari): discordanze = 218
+(b) P=1000000531 alpha=1, x^0..x^199: propR 0, propR_closed 0, propR_vanish 0 (coefficienti non nulli a n = 0, 1 mod 5: 80)
+(b) P=1000000531 alpha=2, x^0..x^199: propR 0, propR_closed 0, propR_vanish 0 (coefficienti non nulli a n = 0, 1 mod 5: 80)
+(b) P=1000000531 alpha=3, x^0..x^199: propR 0, propR_closed 0, propR_vanish 0 (coefficienti non nulli a n = 0, 1 mod 5: 80)
+(b) P=1000000531 alpha=4, x^0..x^199: propR 0, propR_closed 0, propR_vanish 0 (coefficienti non nulli a n = 0, 1 mod 5: 80)
+(b-neg) P=1000000531 alpha=1, K con psi1-psi2 e psi1+psi2 scambiati, z^2+z^3 al posto di z+z^4: propR 160, propR_closed 113, propR_vanish 0 (non nulli 80)

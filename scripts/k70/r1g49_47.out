@@ -1,0 +1,16 @@
+n=47: nuclei 609; |A ∩ R₁ʳ(g1)| per g1:
+  g1=0: |R₁ʳ| = 1049, mod 7 = 6
+  g1=1: |R₁ʳ| = 1049, mod 7 = 6
+  g1=2: |R₁ʳ| = 1049, mod 7 = 6
+  g1=3: |R₁ʳ| = 1049, mod 7 = 6
+  g1=4: |R₁ʳ| = 1049, mod 7 = 6
+  g1=5: |R₁ʳ| = 1049, mod 7 = 6
+  g1=6: |R₁ʳ| = 1049, mod 7 = 6
+  g1=0: zeri 0, forme equidistribuite 0; esempi []
+  g1=1: zeri 0, forme equidistribuite 0; esempi []
+  g1=2: zeri 0, forme equidistribuite 0; esempi []
+  g1=3: zeri 0, forme equidistribuite 0; esempi []
+  g1=4: zeri 0, forme equidistribuite 0; esempi []
+  g1=5: zeri 0, forme equidistribuite 0; esempi []
+  g1=6: zeri 0, forme equidistribuite 0; esempi []
+n=47: forme equidistribuite su R₁ʳ(g1) per ogni g1 (regola uniforme): 0

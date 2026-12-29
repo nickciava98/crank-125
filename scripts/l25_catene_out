@@ -1,0 +1,16 @@
+pre ord post ord n 9 p(n) 30 |g(P) ∩ Phi(P)| 20 catene (lunghezza: numero) sulle x in E ∩ g(P): {1: 3, 2: 3, 3: 2, 5: 1, 10: 1}
+pre ord post ord n 14 p(n) 135 |g(P) ∩ Phi(P)| 68 catene (lunghezza: numero) sulle x in E ∩ g(P): {1: 39, 2: 12, 3: 7, 4: 3, 5: 2, 6: 2, 7: 1, 10: 1}
+pre ord post ord n 19 p(n) 490 |g(P) ∩ Phi(P)| 193 catene (lunghezza: numero) sulle x in E ∩ g(P): {1: 211, 2: 43, 3: 20, 4: 7, 5: 7, 6: 4, 7: 1, 8: 2, 11: 2}
+pre ord post ord n 24 p(n) 1575 |g(P) ∩ Phi(P)| 494 catene (lunghezza: numero) sulle x in E ∩ g(P): {1: 837, 2: 137, 3: 53, 4: 21, 5: 13, 6: 8, 7: 4, 8: 4, 11: 2, 12: 2}
+pre ord post rev n 9 p(n) 30 |g(P) ∩ Phi(P)| 20 catene (lunghezza: numero) sulle x in E ∩ g(P): {1: 3, 2: 3, 3: 2, 5: 1, 10: 1}
+pre ord post rev n 14 p(n) 135 |g(P) ∩ Phi(P)| 53 catene (lunghezza: numero) sulle x in E ∩ g(P): {1: 57, 2: 12, 3: 7, 4: 2, 5: 2, 7: 1, 8: 1}
+pre ord post rev n 19 p(n) 490 |g(P) ∩ Phi(P)| 98 catene (lunghezza: numero) sulle x in E ∩ g(P): {1: 327, 2: 43, 3: 15, 4: 5, 5: 1, 7: 1}
+pre ord post rev n 24 p(n) 1575 |g(P) ∩ Phi(P)| 157 catene (lunghezza: numero) sulle x in E ∩ g(P): {1: 1296, 2: 95, 3: 22, 4: 3, 5: 1, 6: 1}
+pre rev post ord n 9 p(n) 30 |g(P) ∩ Phi(P)| 20 catene (lunghezza: numero) sulle x in E ∩ g(P): {1: 3, 2: 3, 3: 2, 5: 1, 10: 1}
+pre rev post ord n 14 p(n) 135 |g(P) ∩ Phi(P)| 68 catene (lunghezza: numero) sulle x in E ∩ g(P): {1: 39, 2: 12, 3: 7, 4: 3, 5: 2, 6: 2, 7: 1, 10: 1}
+pre rev post ord n 19 p(n) 490 |g(P) ∩ Phi(P)| 193 catene (lunghezza: numero) sulle x in E ∩ g(P): {1: 211, 2: 43, 3: 20, 4: 7, 5: 7, 6: 4, 7: 1, 8: 2, 11: 2}
+pre rev post ord n 24 p(n) 1575 |g(P) ∩ Phi(P)| 494 catene (lunghezza: numero) sulle x in E ∩ g(P): {1: 837, 2: 137, 3: 53, 4: 21, 5: 13, 6: 8, 7: 4, 8: 4, 11: 2, 12: 2}
+pre rev post rev n 9 p(n) 30 |g(P) ∩ Phi(P)| 20 catene (lunghezza: numero) sulle x in E ∩ g(P): {1: 3, 2: 3, 3: 2, 5: 1, 10: 1}
+pre rev post rev n 14 p(n) 135 |g(P) ∩ Phi(P)| 53 catene (lunghezza: numero) sulle x in E ∩ g(P): {1: 57, 2: 12, 3: 7, 4: 2, 5: 2, 7: 1, 8: 1}
+pre rev post rev n 19 p(n) 490 |g(P) ∩ Phi(P)| 98 catene (lunghezza: numero) sulle x in E ∩ g(P): {1: 327, 2: 43, 3: 15, 4: 5, 5: 1, 7: 1}
+pre rev post rev n 24 p(n) 1575 |g(P) ∩ Phi(P)| 157 catene (lunghezza: numero) sulle x in E ∩ g(P): {1: 1296, 2: 95, 3: 22, 4: 3, 5: 1, 6: 1}

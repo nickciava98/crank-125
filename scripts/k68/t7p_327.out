@@ -1,0 +1,7 @@
+t=7 N=327: zeri delle somme di caratteri (due primi): 0
+forme equidistribuite (a_0..a_{t-2}, j, u, v): 0
+con u = v = 0: 0 ; con (u, v) ≠ 0: 0
+
+real	0m50.070s
+user	0m32.288s
+sys	0m0.580s

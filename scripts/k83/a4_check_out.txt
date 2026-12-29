@@ -1,0 +1,1 @@
+|kappa| <= 200, classe 4: 40 taglie con i cinque conteggi uguali, 0 discordanze; controllo negativo (classe 3): 40 taglie con conteggi diversi

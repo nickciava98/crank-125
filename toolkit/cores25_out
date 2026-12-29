@@ -1,0 +1,8 @@
+N=124: 125 cores, distinct r mod 5 / 25 / 125: 85 / 125 / 125
+N=249: 125 cores, distinct r mod 5 / 25 / 125: 80 / 125 / 125
+N=374: 250 cores, distinct r mod 5 / 25 / 125: 110 / 250 / 250
+  L equidistributed mod 25 on all N up to 124: 10000
+  L equidistributed mod 25 on all N up to 249: 10000
+  L equidistributed mod 25 on all N up to 374: 10000
+L up to units of Z/25: 500
+pairs (L, M) equidistributed in Z25 x Z5 on every N: 0

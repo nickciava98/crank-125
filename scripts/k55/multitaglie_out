@@ -1,0 +1,12 @@
+a5(m) controllata sui nuclei veri fino a 60; taglie con residuo <= 3 e a5 non multiplo di 5 fino a 1000: 566
+S = 19: classe [0, 0, 0, 0, 2, 17], |classe| = 4 (mod 5)
+S = 44: classe [0, 0, 0, 0, 1, 43], |classe| = 1 (mod 5)
+S = 69: classe [0, 0, 0, 0, 1, 68], |classe| = 4 (mod 5)
+S = 94: classe [0, 0, 0, 0, 1, 93], |classe| = 1 (mod 5)
+S = 119: classe [0, 0, 0, 0, 1, 118], |classe| = 1 (mod 5)
+S = 269: classe [0, 0, 0, 0, 2, 267], |classe| = 1 (mod 5)
+S = 519: classe [0, 0, 0, 0, 1, 518], |classe| = 4 (mod 5)
+S = 769: classe [0, 0, 0, 0, 2, 767], |classe| = 4 (mod 5)
+bersagli S = 25k + 19 <= 1000 senza una classe trovata: []
+S = 19: somma delle classi per multinsieme di taglie = 443130
+S = 44: somma delle classi per multinsieme di taglie = 794461755

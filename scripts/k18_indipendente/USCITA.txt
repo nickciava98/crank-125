@@ -1,0 +1,49 @@
+VERIFICA INDIPENDENTE V9 — 12/12/2026
+Codice scritto da zero leggendo solo k18_DEFINIZIONI.md: fast.c (C, clang -O3, 1 core), brute.py e brute_s3.py (forza bruta Python).
+
+ESITI
+(a) CONFERMATA. s = 1, 2, 3, 4, n = 124: nessuna (delta, a, f) con stat equidistribuita mod 5 su E_124.
+    Tabelle (classi di isomorfismo di automi con tutti gli stati raggiungibili, numerazione BFS canonica):
+      s=1: 1   s=2: 12   s=3: 216 (432 etichettate)   s=4: 5248 (31488 etichettate)
+    Per ogni tabella: 5^(s+1) * 5^(s-1) casi (a ridotto, f con f(0)=0), cioe' 125 / 3125 / 78125 / 1953125 casi
+    per tabella; totale s=4: 5248 * 1953125 = 1.025e10 casi ridotti (= 4^8 * 5^12 casi ingenui a meno delle simmetrie).
+    Zeri: 0 in tutte le tabelle. Nessun candidato: l'aritmetica e' esatta (vedi sotto), non serve un secondo primo.
+(b) CONFERMATA. s = 2, n = 9 (|E_9| = 25): N_9 = 500 su tutte le 16 tabelle e tutte le 5^6 coppie (a, f).
+    L'unica tabella con soluzioni e' delta(0,1)=1, delta(0,2)=1, delta(1,1)=1, delta(1,2)=0, con 500; le altre 15 danno 0.
+    Uguale con forza bruta pura (brute.py b 9) e con il metodo veloce.
+(c) CONFERMATA sul campione. s = 5, n = 124: 60 tabelle delta casuali (uniformi tra le 5^10 tabelle etichettate,
+    rigetto finche' tutti gli stati sono raggiungibili), seme xorshift64 = 20261212 (./fast random 5 124 60 20261212),
+    60 tabelle distinte, 5^6 * 5^4 = 9765625 casi ridotti ciascuna (5.9e8 totali): 0 soluzioni.
+
+NESSUNA statistica equidistribuita trovata a n = 124.
+
+RIDUZIONI (con prova breve)
+R1 Gauge. Per g: stati -> Z/5 con g(0)=0, a'(q,x) = a(q,x) + g(delta(q,x)) - g(q), f'(q) = f(q) - g(q).
+   Lungo la parola la somma telescopica da' stat' = stat - g(q_0) + g(q_m) - g(q_m) = stat esattamente.
+   Scelto un albero BFS da 0 (uno spigolo entrante per ogni stato != 0), g(t) = g(p) - a(p,x) sullo spigolo (p,x)->t
+   annulla a sui s-1 spigoli d'albero. La mappa (a,f) <-> (g, a' sui s+1 spigoli non d'albero, f') e' biiettiva:
+   5^(2s)*5^s = 5^(s-1) * 5^(s+1) * 5^s. Quindi N(delta) = 5^(s-1) * #{(a'_nt, f') equidistribuite}.
+R2 Costante. f -> f + c sposta stat di c: equidistribuzione invariata, quindi f(0) = 0 e si moltiplica per 5.
+R3 Stati irraggiungibili: non entrano mai nella lettura; a, f su di essi sono liberi (fattore 5^3 per stato) e
+   l'automa si riduce alla parte raggiungibile con meno stati. Per (a) bastano quindi gli automi con tutti gli stati
+   raggiungibili, e a meno di rinumerazione degli stati != 0 (forma BFS canonica: 1, 12, 216, 5248).
+R4 Istogramma esatto. Con a = 0 sull'albero, stat = sum_e a(e) N_e(w) + f(fine) mod 5 sugli s+1 spigoli non d'albero:
+   basta l'istogramma di (stato finale, N_e mod 5) su W_n (DP sulla somma, interi a 128 bit) meno quello sulle parole
+   ordinate (DP a zaino sulle parti: 1^a, poi blocchi 2 1^(m-2) per parti m >= 2 in ordine non decrescente; interi a
+   64 bit, p(124) = 2841940500). Poi trasformata esatta in Z[x]/(x^5-1) (rotazioni e somme, niente radici in un campo
+   finito): per ogni a' si ottiene il vettore esatto delle 5 classi. Equidistribuita <=> 5 coordinate uguali.
+   Quindi niente candidati: ogni verifica e' esatta (l'equivalente di Z[zeta_5]: sum c_j zeta^j = 0 <=> c_j tutti uguali).
+
+CONTROLLI CONTRO LA FORZA BRUTA
+- Distribuzione completa delle 5 classi, forza bruta su E_n parola per parola vs metodo veloce (con gauge applicato):
+  1200 terne casuali (s in 1..5, delta qualsiasi anche con stati irraggiungibili, a, f), n = 7, 12, 19, 22: 0 discordanze.
+- Conteggio delle soluzioni: s = 2, n = 9, 14, 19, tutte le 16 tabelle: identico (500, 0, 0).
+- s = 3, n = 9, tutte le 216 tabelle canoniche, tutte le 5^9 (a,f) in forza bruta: totale 382500, 0 discordanze
+  per tabella (prova della R1-R2 sul conteggio, non solo sulla distribuzione).
+- n = 124: la somma delle 5 classi da' |E_124| = F(125) - p(124) = 59425114757512640370934625 (divisibile per 5).
+
+TEMPI (1 core, CPU user)
+  s=1,2,3 a n=124: < 2 s in tutto;  s=4 a n=124: 326 s;  s=5 campione 60 tabelle: 34 s;
+  forza bruta s=3 n=9: 104 s.
+
+FILE: fast.c, brute.py, brute_s3.py, canon{1,2,3,4}_n124.txt, random5_n124.txt, brute_s3_n9.log

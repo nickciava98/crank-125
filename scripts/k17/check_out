@@ -1,0 +1,4 @@
+check n=9 s=2: raw 187500, zero 500, mismatches 0, reduced solutions 1
+check n=14 s=2: raw 187500, zero 0, mismatches 0, reduced solutions 0
+check n=24 s=2: raw 187500, zero 0, mismatches 0, reduced solutions 0
+check n=9 s=3: raw 421875000, zero 382500, mismatches 0, reduced solutions 153

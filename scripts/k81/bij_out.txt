@@ -1,0 +1,8 @@
+r 0 H classi + 0 - 2 offset 0 uguaglianza netta: True senza cancellazioni: False
+r 0 G classi + 1 - 2 offset 0 uguaglianza netta: True senza cancellazioni: False
+r 1 H classi + 4 - 1 offset 0 uguaglianza netta: True senza cancellazioni: False
+r 1 G classi + 0 - 1 offset 0 uguaglianza netta: True senza cancellazioni: False
+r 2 H classi + 4 - 0 offset 0 uguaglianza netta: True senza cancellazioni: False
+r 2 G classi + 3 - 4 offset 0 uguaglianza netta: True senza cancellazioni: False
+r 3 H classi + 3 - 4 offset 0 uguaglianza netta: True senza cancellazioni: False
+r 3 G classi + 2 - 3 offset 0 uguaglianza netta: True senza cancellazioni: False

@@ -1,0 +1,21 @@
+nb=5 pesi=None indice 125: |Aut(L)| = 76800000 = {2: 13, 3: 1, 5: 5}, generatori 7
+classe (4, 0, 0): orbita del centro 400000, stabilizzatore di ordine 192 = {2: 6, 3: 1}
+classe (3, 0, 0): orbita del centro 400000, stabilizzatore di ordine 192 = {2: 6, 3: 1}
+classe (2, 0, 0): orbita del centro 400000, stabilizzatore di ordine 192 = {2: 6, 3: 1}
+classe (1, 0, 0): orbita del centro 400000, stabilizzatore di ordine 192 = {2: 6, 3: 1}
+classe (3, 0, 1): orbita del centro 600000, stabilizzatore di ordine 128 = {2: 7}
+classe (2, 0, 1): orbita del centro 600000, stabilizzatore di ordine 128 = {2: 7}
+classe (1, 0, 1): orbita del centro 600000, stabilizzatore di ordine 128 = {2: 7}
+classe (4, 0, 1): orbita del centro 600000, stabilizzatore di ordine 128 = {2: 7}
+classe (1, 0, 2): orbita del centro 600000, stabilizzatore di ordine 128 = {2: 7}
+classe (4, 0, 2): orbita del centro 600000, stabilizzatore di ordine 128 = {2: 7}
+classe (3, 0, 2): orbita del centro 600000, stabilizzatore di ordine 128 = {2: 7}
+classe (2, 0, 2): orbita del centro 600000, stabilizzatore di ordine 128 = {2: 7}
+classe (4, 0, 3): orbita del centro 400000, stabilizzatore di ordine 192 = {2: 6, 3: 1}
+classe (3, 0, 3): orbita del centro 400000, stabilizzatore di ordine 192 = {2: 6, 3: 1}
+classe (2, 0, 3): orbita del centro 400000, stabilizzatore di ordine 192 = {2: 6, 3: 1}
+classe (1, 0, 3): orbita del centro 400000, stabilizzatore di ordine 192 = {2: 6, 3: 1}
+classe (2, 0, 4): orbita del centro 480000, stabilizzatore di ordine 160 = {2: 5, 5: 1}; sottogruppo generato 160; ordine 5 con f: 4
+classe (1, 0, 4): orbita del centro 480000, stabilizzatore di ordine 160 = {2: 5, 5: 1}; sottogruppo generato 160; ordine 5 con f: 4
+classe (4, 0, 4): orbita del centro 480000, stabilizzatore di ordine 160 = {2: 5, 5: 1}; sottogruppo generato 160; ordine 5 con f: 4
+classe (3, 0, 4): orbita del centro 480000, stabilizzatore di ordine 160 = {2: 5, 5: 1}; sottogruppo generato 160; ordine 5 con f: 4

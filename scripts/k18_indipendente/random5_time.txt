@@ -1,0 +1,1 @@
+./fast random 5 124 60 20261212 > random5_n124.txt  34.33s user 0.13s system 72% cpu 47.274 total

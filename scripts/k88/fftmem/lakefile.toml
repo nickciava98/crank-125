@@ -1,0 +1,7 @@
+name = "fftmem"
+[[lean_lib]]
+name = "F"
+precompileModules = true
+[[lean_exe]]
+name = "fm"
+root = "Main"

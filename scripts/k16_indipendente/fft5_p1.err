@@ -1,0 +1,20 @@
+enum+fft done
+partitions 169229875 cpu 70.7s
+       71.04 real        62.20 user         8.56 sys
+          4883644416  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+             5670824  page reclaims
+                   2  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   4  voluntary context switches
+                6459  involuntary context switches
+        613794592007  instructions retired
+        278492422053  cycles elapsed
+          4886318776  peak memory footprint

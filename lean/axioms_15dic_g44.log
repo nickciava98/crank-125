@@ -1,0 +1,16 @@
+'Crank.K125.AutoK4.auto4_cert' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Crank.K125.AutoK4.facts._native.native_decide.ax_1_1,
+ Crank.K125.AutoK4.kpart0._native.native_decide.ax_1_1,
+ Crank.K125.AutoK4.kpart1._native.native_decide.ax_1_1,
+ Crank.K125.AutoK4.kpart2._native.native_decide.ax_1_1,
+ Crank.K125.AutoK4.kpart3._native.native_decide.ax_1_1,
+ Crank.K125.AutoK4.kpart4._native.native_decide.ax_1_1,
+ Crank.K125.AutoK4.kpart5._native.native_decide.ax_1_1,
+ Crank.K125.AutoK4.kpart6._native.native_decide.ax_1_1,
+ Crank.K125.AutoK4.kpart7._native.native_decide.ax_1_1,
+ Crank.K125.AutoK4.kpart8._native.native_decide.ax_1_1]
+Crank.K125.AutoK4.auto4_cert : ∀ (δ : Fin 4 → Fin 2 → Fin 4) (a : Fin 4 → Fin 2 → ZMod 5) (f : Fin 4 → ZMod 5),
+  ¬Crank.K125.Equi fun r =>
+      ↑(List.filter (fun w => decide ((Crank.K125.AutoK.stat δ a f w).val = ↑r)) Crank.K125.Auto.E124).length

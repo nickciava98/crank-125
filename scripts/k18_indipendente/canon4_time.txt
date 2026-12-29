@@ -1,0 +1,1 @@
+./fast canon 4 124 > canon4_n124.txt  325.52s user 1.35s system 73% cpu 7:23.32 total

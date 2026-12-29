@@ -1,0 +1,7 @@
+t = 5, n = 24: 25 cores, 0 float candidates, 0 exact L', 0 valid for all n so far [] [0s]
+t = 5, n = 49: 25 cores, 0 float candidates, 0 exact L', 0 valid for all n so far [] [0s]
+t = 5, n = 74: 50 cores, 0 float candidates, 0 exact L', 0 valid for all n so far [] [0s]
+t = 5, n = 99: 75 cores, 0 float candidates, 0 exact L', 0 valid for all n so far [] [0s]
+t = 5, n = 124: 125 cores, 0 float candidates, 0 exact L', 0 valid for all n so far [] [0s]
+t = 5, n = 249: 125 cores, 0 float candidates, 0 exact L', 0 valid for all n so far [] [0s]
+done

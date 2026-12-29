@@ -1,0 +1,48 @@
+Verifica indipendente V11 (giro 125), 13/12/2026
+Codice scritto da zero in questa cartella: base.py, cores.py, verifica_piccoli.py, abc.py, d.py.
+Output grezzi: out_abc.txt, out_d.txt. Letto solo k22_DEFINIZIONI.md.
+
+CONTROLLI PRELIMINARI (forza bruta)
+- p(n): ricorrenza pentagonale di Eulero = enumerazione, n <= 30.
+- Su tutte le 2714 partizioni con n <= 20 (t = 5): s(lambda) dalla formula di Garvan (3.6) = Sum|Q_i| dall'abaco;
+  quoziente e nucleo invarianti per due B diversi multipli di 5; nucleo dall'abaco = nucleo per rimozione
+  ripetuta di uncini di bordo di lunghezza 5; il nucleo non ha uncini multipli di 5; |lambda| = |nucleo| + 5s;
+  r_k(lambda) = r_k(nucleo) + s per ogni k.
+- Numero di 5-nuclei (definizione con le lunghezze di uncino, enumerazione) = enumerazione per cariche sull'abaco,
+  n <= 30; p(n) = Sum_s #nuclei(n-5s) * N5(s) per n <= 30 (N_t(s) = t-uple di partizioni di taglia totale s).
+- Per t = 11: p(n) = Sum_s #11-nuclei(n-11s) * N11(s) per n <= 30.
+- Crank: distribuzione delle 25 classi calcolata per forza bruta (c su ogni partizione, quoziente dall'abaco)
+  = distribuzione calcolata con nucleo x quoziente, per n = 4, 9, ..., 49 (10 valori, fino a p(49) = 173 525).
+
+(a) CONFERMATA
+Metodo: per s = 0..24, ogni 5-nucleo k di taglia 124-5s. Poiche' r(lambda) = r(k) + s(1,...,1), c1 e r2-r3
+dipendono solo dal nucleo. Se s = 0 mod 5 la classe (c1, r2-r3) riceve N5(s); altrimenti (c1, j) riceve il numero
+di 5-uple (m_0..m_4) con Sum m_i = s, Sum i*m_i = j mod 5, pesate Prod p(m_i).
+Risultato: p(124) = 2 841 940 500 = somma delle classi; 25 classi, tutte con 113 677 620 elementi.
+
+(b) CONFERMATA
+5-nuclei enumerati per vettore di cariche (|carica| <= 11, cercato fino a 14), ciascuno ricostruito come partizione;
+quelli di 124 e 249 ricontrollati con le lunghezze di uncino.
+- n = 124: 125 nuclei, 85 r-vettori distinti mod 5 (125 distinti come interi).
+- n = 249: 125 nuclei, 80 r-vettori distinti mod 5.
+- n = 374: 250 nuclei, 110 r-vettori distinti mod 5.
+
+(c) CONFERMATA
+T_j = Sum_{s = j mod 5} #nuclei(124-5s) * N5(s), perche' s(lambda) = Sum|Q_i| (verificato sopra).
+T_0..T_4 = 431 568 500, 480 797 375, 560 826 750, 571 039 875, 797 708 000; somma = p(124).
+Divisi per 125: 3 452 548, 3 846 379, 4 486 614, 4 568 319, 6 381 664 (resto 0 per tutti).
+Controllo per forza bruta su n = 24 e 49: stesso metodo = enumerazione.
+
+(d) CONFERMATA
+11-nuclei di 6, 17, 28 trovati per enumerazione delle partizioni e test degli uncini; pesi N11(0)=1, N11(1)=11,
+N11(2)=77; pesi totali 11, 297, 3718 = p(6), p(17), p(28).
+Ricerca esaustiva: la matrice R dei r-vettori degli 11 nuclei di 6 ha rango 11 su F_11, quindi u <-> v = R u e'
+una biiezione. L'equidistribuzione su 6 (pesi 1) obbliga v a essere una permutazione di F_11. Normalizzando
+v = (0, 1, *) (equivale a u -> a u + b(1,...,1), a != 0) restano 9! = 362 880 permutazioni, tutte provate:
+ognuna da' un unico u, testato su 17 e 28.
+Risultato: 1 sola classe. Rappresentante normalizzato (9, 5, 10, 4, 4, 1, 6, 3, 3, 8, 2); il vettore GKS
+(0, -6, -4, -2, -2, -1, 1, 2, 2, 4, 6) = (0, 5, 7, 9, 9, 10, 1, 2, 2, 4, 6) mod 11 e' 7*rappr + 3*(1,...,1).
+Insieme completo delle soluzioni in F_11^11: 110 vettori = 10 scalari x 11 traslazioni. GKS e' equidistribuita su
+6, 17 e 28.
+
+DISCREPANZE: nessuna.

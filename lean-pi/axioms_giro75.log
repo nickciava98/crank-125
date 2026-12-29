@@ -1,0 +1,23 @@
+'Pi.E1s_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pi.step1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pi.theta_eq_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pi.step1_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pi.adiss' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Pi.cert0G._native.native_decide.ax_1_1,
+ Pi.cert0H._native.native_decide.ax_1_1,
+ Pi.cert1G._native.native_decide.ax_1_1,
+ Pi.cert1H._native.native_decide.ax_1_1,
+ Pi.cert2G._native.native_decide.ax_1_1,
+ Pi.cert2H._native.native_decide.ax_1_1,
+ Pi.cert3G._native.native_decide.ax_1_1,
+ Pi.cert3H._native.native_decide.ax_1_1]
+'Pi.cert4H' depends on axioms: [propext, Classical.choice, Quot.sound, Pi.cert4H._native.native_decide.ax_1_1]
+'Pi.cert4G' depends on axioms: [propext, Classical.choice, Quot.sound, Pi.cert4G._native.native_decide.ax_1_1]
+'Pi.theta_deltaZ_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pi.lemmaA4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Pi.cert4G._native.native_decide.ax_1_1,
+ Pi.cert4H._native.native_decide.ax_1_1]

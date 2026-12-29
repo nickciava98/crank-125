@@ -1,0 +1,40 @@
+Verifica indipendente Teorema CA25 (t=25, z=25) - 09/12/2026
+Codice riscritto da zero da a09_DEFINIZIONI_CA25.md + a05 punti 1-2 (nessun altro file letto).
+Script: common.py, selftest.py, run_be.py, run_acf.py, run_d.py, run_cf_analysis.py. Python 3, 8 processi.
+
+Autotest (selftest.py): core/quoziente su tutte le partizioni n<=30 (28629): |lambda| = |nucleo| + 5|Q| sempre,
+nucleo ricostruito da c e' un 5-nucleo; c e Q indipendenti da M (M=25,30,35, n=20); Phi/Psi biiezione (n=10,15,24);
+beta conserva la taglia del nucleo e ruota kappa di 1 (n=24). 0 errori.
+
+(a) Classi di sigma25:
+  n=24: p=1575,    ogni residuo 63      -> 25 uguali  OK
+  n=49: p=173525,  ogni residuo 6941    -> 25 uguali  OK
+  n=74: p=7089500, ogni residuo 283580  -> 25 uguali  OK
+  L(c) (theta^-1) sempre intero e kappa(L(c)) sempre definito (nessuna eccezione sollevata).
+
+(b) Parole di somma 24: 75025; ordinate 1575; code non decrescenti tranne l'ultima (r<=1 incluse): 4509.
+
+(c) Celle di Phi(lambda):
+  n=49: 1639 celle con ordinate (1638 a un blocco, 1 a due blocchi); max ordinate: 1 blocco 1575 (m=3001),
+        2 blocchi 109302 (m=225150025); rapporto max 0.524825; celle oltre m: 0. Ordinate totali 173525.
+  n=74: 56082 celle con ordinate (47105 a un blocco, 8977 a due); max: 1 blocco 1575 (m=3001), 2 blocchi 104794;
+        rapporto max 0.524825; celle oltre m: 0. Ordinate totali 7089500.
+
+(d) Lemma B, z=25, seme 20261209, 10^6 parole uniformi per n (8 flussi random.Random, seme*1000+n*10+i):
+  n=49: 1447303 controlli (blocco libero, riempimento uniforme casuale), 0 fallimenti; F vuoto: 0.
+  n=74: 1970581 controlli, 0 fallimenti; F vuoto: 0.
+  In piu': rifacendo un pezzo (blocco L o R) lo scheletro resta identico: 1447303 / 1770621 controlli, 0 fallimenti.
+
+(e) n=24 (una cella = W_24, m=3001): V = 63 per ogni residuo; Comp assegnato alle 73450 non ordinate in ordine
+  lessicografico; classi di s: 2938 per ogni residuo = (75025-1575)/25. OK
+
+(f) n=49, 1639 celle con ordinate (dettaglio per cella: f_cells49_comp.txt). Nessun Comp negativo.
+  Somma dei Comp su queste celle: 230058722 per ogni residuo.
+  Somma |C| su queste celle = 5751641575 (1638*75025 + 75025^2).
+  Celle senza ordinate: F(50) - 5751641575 = 6834627450 parole (= 91098*75025, divisibile per 25),
+  contributo 273385098 per residuo (|C|/25 ciascuna; ricavato per differenza da F(50) = 12586269025).
+  Classe di ogni residuo su E_49: 230058722 + 273385098 = 503443820
+  = F(50)/25 - #sigma25^{-1}(i) = 503450761 - 6941 = (F(50) - p(49))/25. OK per tutti i 25 residui.
+
+Discrepanze: nessuna.
+Tempi: (a)+(c)+(f) partizioni 24/49/74: 0.1s / 0.4s / 15.8s; (b)+(e) 0.2s; (d) 3.2s + 5.0s; analisi (c)/(f) < 5s.

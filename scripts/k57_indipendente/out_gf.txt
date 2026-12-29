@@ -1,0 +1,12 @@
+[step2] a5(5j+4)=5a5(j) for all 5j+4<=1024: True
+[cores] enumerated 5-cores count == a5(m) from E(x^5)^5/E(x) for m<=600: True
+[b-lemma] crank equidistributed on 5-cores of size m, every m=4 mod 5, m<=600: True (failures [])
+          (sizes not =4 mod 5 that happen to be equidistributed: 0)
+[GF] n in 24..1024 (n=24 mod 25, 41 values): good multisets 16; == list: True
+     non-good multisets failing at EVERY tested n: 110/110
+[GF vs enumeration] per-residue counts identical for all 126 multisets at n=24,49,74: True
+[step2] sum_lambda y^S_b == 5[x^N]F exactly in Z[y]/(y^5-1), all 126 multisets, n<= 524: True
+[step3] E(q) == E(q^25)(R(q^5)^-1 - q - q^2 R(q^5)) up to q^600: True
+[step4] prod_b g(w^b z) == 1 - 11 z^5 - z^10 in Q(w): True
+[step5] criterion (N_m=0 in Q(w) for all m=4 mod 5): 16 multisets; == list: True; == GF list: True
+        K distribution over 126: [(2, 35), (3, 56), (4, 26), (5, 8), (6, 1)]; among good: [(2, 16)]

@@ -1,0 +1,31 @@
+Thu Dec 17 03:55:42 CET 2026
+Cert0H exit 0
+Cert0G exit 0
+Cert1H exit 0
+Cert1G exit 0
+Cert2G exit 0
+Cert2H exit 0
+Cert3G exit 0
+Cert3H exit 0
+ Pi.cert1G._native.native_decide.ax_1_1,
+ Pi.cert1H._native.native_decide.ax_1_1,
+ Pi.cert2G._native.native_decide.ax_1_1,
+ Pi.cert2H._native.native_decide.ax_1_1,
+ Pi.cert3G._native.native_decide.ax_1_1,
+ Pi.cert3H._native.native_decide.ax_1_1]
+info: Pi/Axioms.lean:3:0: 'Pi.pi_cores' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Pi.cert0G._native.native_decide.ax_1_1,
+ Pi.cert0H._native.native_decide.ax_1_1,
+ Pi.cert1G._native.native_decide.ax_1_1,
+ Pi.cert1H._native.native_decide.ax_1_1,
+ Pi.cert2G._native.native_decide.ax_1_1,
+ Pi.cert2H._native.native_decide.ax_1_1,
+ Pi.cert3G._native.native_decide.ax_1_1,
+ Pi.cert3H._native.native_decide.ax_1_1]
+info: Pi/Axioms.lean:4:0: 'Pi.cores_eq_theta' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Pi/Axioms.lean:5:0: 'Pi.theta_delta_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (18289 jobs).
+Axioms exit 0
+Thu Dec 17 04:25:14 CET 2026

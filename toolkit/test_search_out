@@ -1,0 +1,13 @@
+PASS t=5 n=124: lines on cores = {GKS} (1, 1)
+PASS t=7 n=96: lines on cores = {GKS} (1, 1)
+PASS t=5 n=124 piece 0: Garvan plane among the 125 planes found 1
+PASS t=5 n=124 piece 1: Garvan plane among the 750 planes found 1
+PASS t=5 n=124 piece 2: Garvan plane among the 750 planes found 1
+PASS t=5 n=124 piece 3: Garvan plane among the 750 planes found 1
+PASS t=5 n=124 piece 4: Garvan plane among the 750 planes found 1
+PASS t=5 n=99 piece 0: Garvan plane among the 125 planes found 1
+PASS t=5 n=99 piece 1: Garvan plane among the 750 planes found 1
+PASS t=5 n=99 piece 2: Garvan plane among the 750 planes found 1
+PASS t=5 n=99 piece 3: Garvan plane among the 750 planes found 1
+PASS t=5 n=99 piece 4: Garvan plane among the 750 planes found 1
+PASS t=7 n=47 piece 0: Garvan plane among the 1 planes found 1

@@ -1,0 +1,31 @@
+VERIFICA INDIPENDENTE k66 — 16/12/2026. Codice scritto da zero, interi esatti (Python). Script: common.py, p0_basi.py, p12_R1.py, p12b_bruto.py, p3_Bfixed.py, p4_caratteri.py; output in out_*.txt, R1_dist.json.
+
+BASI (p0)
+- Nuclei da cariche (|k|=(5/2)Σc²+Σ i c_i) vs Π(1-q^5k)^5/(1-q^k): coincidono fino a taglia 210 (richiesto 60). PASS
+- Abaco (perle in λ_j - j + L, L multiplo di 5, carica = perle sul runner i - L/5): su tutte le 4508 partizioni con |λ|<=22 il nucleo ottenuto scorrendo le perle non ha 5-uncini e |nucleo| = formula; ogni c con taglia<=22 è la carica di un nucleo. PASS
+- Ambiguità di convenzione: anche la convenzione coniugata (d_i -> -d_{4-i}) soddisfa la stessa formula; la distribuzione di d sulle partizioni di taglia fissata è invariante per coniugio (assert in p3), quindi il punto 3 non dipende dalla scelta.
+- Collane: Σ_k = (k³+5k)/6 per ogni k<=60, 5∤k (DP con inclusione-esclusione su min=0); DP = enumerazione esplicita per k<=30. PASS
+  Distribuzione di Q(m): k=1 [1,0,0,0,0], k=2 [1,0,1,1,0], k=3 [1,2,1,1,2], k=4 [2,3,3,3,3] (= ψ_j(k) modulo costanti).
+
+PUNTO 1 — |R1(K)|, K=0..8: 37, 679, 4990, 22625, 80160, 227632, 584335, 1328780, 2851750. Tutti coincidono. PASS
+  Controprova: per K<=3 enumerazione bruta di ogni quintupla (nucleo, n, k, m, π esplicita): stessi totali e stesse 16x5 distribuzioni.
+
+PUNTO 2 — L_{α,j} su R1(K), K<=40, 16 coppie. PASS
+- K ≡ 2,3,4 (mod 5): 16/16 coppie equidistribuite per ogni K (es. K=2, (1,1): [998]*5; K=3: [4525]*5).
+- K ≡ 0,1 (mod 5): 0/16 per ogni K<=40 (es. K=0 (1,1): [8,7,7,9,6]; K=1: [134,136,137,134,138]; K=5: [45524,45528,45528,45520,45532]).
+- Nota: nuclei e collane contati esplicitamente (collane via DP verificata contro enumerazione esplicita fino a k=30; oltre, per k fino a 204, è la DP), π con p(r).
+
+PUNTO 3 — f_r su B_fixed(M), M<=30, enumerazione esplicita di κ e R. PASS
+- M ≡ 2,3,4: equidistribuita per tutti i 18 valori di M (M=2: [1]*5, M=7: [17]*5, ..., M=29: [15499]*5).
+- M ≡ 0,1: f_r non è definita dall'enunciato; provate tutte e tre f_2,f_3,f_4: nessuna equidistribuita per nessun M<=30 (es. M=5 f_2=[7,6,6,6,6]; M=6 f_2=[9,12,12,9,13]; M=30 f_3=[19760,19436,19635,19635,19436]).
+
+PUNTO 4
+(a) Somma di caratteri come elemento di Z[Z/5] modulo costanti (= uguaglianza esatta in Z[ω]): somma diretta = [q^K] V·Σp(r)q^r per tutte le 16 coppie e ogni K<=40 (richiesto <=15). PASS
+    Il fatto che regge (a), verificato direttamente per ogni k<=204 con 5∤k: la distribuzione di Q(m) sulle collane con k parti è e_{k mod 5} più una costante, quindi Σ ω^{jQ(m)} = ψ_j(k); il peso non dipende da n.
+(b) CORRETTO. C(q)=(q^5;q^5)^5/(q;q) è la gf dei 5-nuclei (verificato), e (q^5;q^5)^{-5} = G(q^5) = Σ g_l q^{5l} è serie nella sola q^5. Quindi [q^K]V·(1/(q;q)) = Σ_l g_l [q^{K-5l}]V·C, con K-5l ≡ K (mod 5): se [q^K]V·C = 0 per ogni K della classe, anche [q^K]V·P = 0. Numericamente [q^K]V·C = 0 per K≡2,3,4, K<=40, tutte le 16 coppie; ≠0 per K≡0,1.
+    Osservazioni critiche:
+    - È solo una condizione sufficiente (non c'è il viceversa), e serve su TUTTI i K della classe: una verifica fino a K0 dà la conclusione solo fino a K0, non una dimostrazione.
+    - Somma di caratteri = 0 in Z[ω] equivale a equidistribuzione (l'unica relazione è 1+ω+...+ω^4=0), quindi basta un carattere per coppia. Le coppie (α,j) e (cα,cj) sono coniugate di Galois: le 16 coppie danno in realtà 4 classi (rapporto α/j).
+    - In (a) occorre che V sia la 5-dissezione con indice M -> 5M+4: coerente con N=5K+4=|κ'|+nk+5|π|.
+
+Nessuna discordanza trovata, neppure sui casi più piccoli.

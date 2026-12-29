@@ -1,0 +1,38 @@
+abacus check |R| = |rho0| + 5|S| for |R| <= 15: OK
+B_fixed M=2: |B_fixed|=5 classes [1, 1, 1, 1, 1] fibres S=1 non-equidistributed fibres=0 OK
+B_fixed M=3: |B_fixed|=10 classes [2, 2, 2, 2, 2] fibres S=1 non-equidistributed fibres=0 OK
+B_fixed M=4: |B_fixed|=20 classes [4, 4, 4, 4, 4] fibres S=1 non-equidistributed fibres=0 OK
+B_fixed M=7: |B_fixed|=85 classes [17, 17, 17, 17, 17] fibres S=6 non-equidistributed fibres=0 OK
+B_fixed M=8: |B_fixed|=135 classes [27, 27, 27, 27, 27] fibres S=6 non-equidistributed fibres=0 OK
+B_fixed M=9: |B_fixed|=200 classes [40, 40, 40, 40, 40] fibres S=6 non-equidistributed fibres=0 OK
+B_fixed M=12: |B_fixed|=640 classes [128, 128, 128, 128, 128] fibres S=26 non-equidistributed fibres=0 OK
+B_fixed M=13: |B_fixed|=895 classes [179, 179, 179, 179, 179] fibres S=26 non-equidistributed fibres=0 OK
+B_fixed M=14: |B_fixed|=1265 classes [253, 253, 253, 253, 253] fibres S=26 non-equidistributed fibres=0 OK
+B_fixed M=17: |B_fixed|=3245 classes [649, 649, 649, 649, 649] fibres S=91 non-equidistributed fibres=0 OK
+B_fixed M=18: |B_fixed|=4405 classes [881, 881, 881, 881, 881] fibres S=91 non-equidistributed fibres=0 OK
+B_fixed M=19: |B_fixed|=5865 classes [1173, 1173, 1173, 1173, 1173] fibres S=91 non-equidistributed fibres=0 OK
+B_fixed M=22: |B_fixed|=13510 classes [2702, 2702, 2702, 2702, 2702] fibres S=281 non-equidistributed fibres=0 OK
+B_fixed M=23: |B_fixed|=17550 classes [3510, 3510, 3510, 3510, 3510] fibres S=281 non-equidistributed fibres=0 OK
+B_fixed M=24: |B_fixed|=22810 classes [4562, 4562, 4562, 4562, 4562] fibres S=281 non-equidistributed fibres=0 OK
+B_fixed M=27: |B_fixed|=48110 classes [9622, 9622, 9622, 9622, 9622] fibres S=787 non-equidistributed fibres=0 OK
+B_fixed M=28: |B_fixed|=61280 classes [12256, 12256, 12256, 12256, 12256] fibres S=787 non-equidistributed fibres=0 OK
+B_fixed M=29: |B_fixed|=77495 classes [15499, 15499, 15499, 15499, 15499] fibres S=787 non-equidistributed fibres=0 OK
+B_fixed M=32: |B_fixed|=154095 classes [30819, 30819, 30819, 30819, 30819] fibres S=2052 non-equidistributed fibres=0 OK
+f equidistributed on every fibre S and on the total for all M<= 32, M=2,3,4 mod 5: True
+qfauto: |Aut(L')| = 28800, generators 2
+group closure: 28800 elements
+M=2 mod 5: elements of order 5 with integral translation on the coset: 24; admitting some affine f with f.g=f+1: 24; with the Remark's f: 4
+  g = x -> A x + t with f.g = f+1 (g = power 3 of a found element):
+  A = [['0', '0', '0', '0', '0', '0', '-1', '0'], ['-1/5', '-2/5', '2/5', '1/5', '-1/5', '3/5', '2/5', '1/5'], ['-2/5', '1/5', '-1/5', '2/5', '-2/5', '-4/5', '-1/5', '-3/5'], ['2/5', '-1/5', '1/5', '-2/5', '2/5', '-1/5', '1/5', '-2/5'], ['-2/5', '1/5', '-1/5', '-3/5', '-2/5', '1/5', '-1/5', '-3/5'], ['-3/5', '-1/5', '1/5', '-2/5', '2/5', '-1/5', '1/5', '3/5'], ['1/5', '-3/5', '-2/5', '-1/5', '-4/5', '-3/5', '-2/5', '-1/5'], ['1', '1', '1', '1', '0', '0', '0', '0']]
+  t = ['0', '2/5', '-1/5', '-4/5', '-1/5', '1/5', '-2/5', '0']
+  checked on 7375 actual core pairs (totals <= 32, = M mod 5): g maps total to total, g^5 = id, f.g = f+1; failures 0
+M=3 mod 5: elements of order 5 with integral translation on the coset: 24; admitting some affine f with f.g=f+1: 16; with the Remark's f: 4
+  g = x -> A x + t with f.g = f+1 (g = power 1 of a found element):
+  A = [['-2/5', '-4/5', '-1/5', '-3/5', '3/5', '1/5', '4/5', '2/5'], ['-1/5', '-2/5', '-3/5', '1/5', '-1/5', '-2/5', '-3/5', '-4/5'], ['0', '0', '0', '0', '-1', '0', '0', '0'], ['1/5', '2/5', '3/5', '-1/5', '1/5', '2/5', '-2/5', '-1/5'], ['3/5', '1/5', '4/5', '2/5', '-2/5', '-4/5', '-1/5', '-3/5'], ['-1/5', '-2/5', '-3/5', '-4/5', '-1/5', '-2/5', '-3/5', '1/5'], ['-1', '0', '0', '0', '0', '0', '0', '0'], ['1/5', '2/5', '-2/5', '-1/5', '1/5', '2/5', '3/5', '-1/5']]
+  t = ['1/5', '-2/5', '0', '-3/5', '1/5', '-2/5', '0', '-3/5']
+  checked on 4690 actual core pairs (totals <= 32, = M mod 5): g maps total to total, g^5 = id, f.g = f+1; failures 0
+M=4 mod 5: elements of order 5 with integral translation on the coset: 24; admitting some affine f with f.g=f+1: 24; with the Remark's f: 4
+  g = x -> A x + t with f.g = f+1 (g = power 4 of a found element):
+  A = [['-3/5', '-1/5', '1/5', '-2/5', '2/5', '4/5', '1/5', '3/5'], ['2/5', '-1/5', '1/5', '3/5', '2/5', '-1/5', '1/5', '3/5'], ['-3/5', '-1/5', '-4/5', '-2/5', '2/5', '-1/5', '1/5', '-2/5'], ['2/5', '-1/5', '1/5', '-2/5', '-3/5', '-1/5', '1/5', '-2/5'], ['-1/5', '-2/5', '-3/5', '-4/5', '-1/5', '-2/5', '-3/5', '1/5'], ['-1/5', '-2/5', '2/5', '1/5', '-1/5', '-2/5', '-3/5', '-4/5'], ['4/5', '3/5', '2/5', '1/5', '4/5', '3/5', '2/5', '1/5'], ['-1/5', '-2/5', '-3/5', '1/5', '-1/5', '3/5', '2/5', '1/5']]
+  t = ['2/5', '2/5', '-3/5', '-3/5', '-1/5', '-1/5', '-1/5', '-1/5']
+  checked on 5035 actual core pairs (totals <= 32, = M mod 5): g maps total to total, g^5 = id, f.g = f+1; failures 0

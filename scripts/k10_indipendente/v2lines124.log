@@ -1,0 +1,8 @@
+n=124 p=2841940500 candidates_modP=28 exact_vectors=28 lines=7
+   nlam + 2 sumsq
+   BG + nlam + 2 sumsq
+   BG + 2 nlam + 4 sumsq
+   BG + 3 nlam + sumsq
+   BG + 4 nlam + 3 sumsq
+   len + 4 lam1
+   crank

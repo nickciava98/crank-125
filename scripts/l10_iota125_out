@@ -1,0 +1,15 @@
+1) n = 124 uniformi, decomposizione A {('H', (True, True, True, True, True, True)): 1363, ('restoA', None): 113, ('C0', (True, True, True, True, True, True)): 24}
+1) n = 124 uniformi, decomposizione B {('H', (True, True, True, True, True, True)): 1363, ('residuo', None): 76, ('coppie2', (True, True, True, True, True, True)): 61}
+2) n = 124 H campioni 150 {(True, True, True, True, True, True): 150}
+2) n = 124 C0 campioni 150 {(True, True, True, True, True, True): 150}
+2) n = 124 C0const campioni 150 {(True, True, True, True, True, True): 150}
+2) n = 124 coppie2 campioni 150 {(True, True, True, True, True, True): 150}
+2) n = 249 H campioni 150 {(True, True, True, True, True, True): 150}
+2) n = 249 C0 campioni 150 {(True, True, True, True, True, True): 150}
+2) n = 249 C0const campioni 150 {(True, True, True, True, True, True): 150}
+2) n = 249 coppie2 campioni 150 {(True, True, True, True, True, True): 150}
+3) 25-nuclei di 124, C0 {(True, True, True, True, True, True): 150}
+3) 25-nuclei di 124, C0const {(True, True, True, True, True, True): 150}
+3) 25-nuclei di 124, coppie2 {(True, True, True, True, True, True): 150}
+4) decomposizione A parole 2264 collisioni 0
+4) decomposizione B parole 1724 collisioni 0

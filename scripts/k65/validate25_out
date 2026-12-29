@@ -1,0 +1,8 @@
+seq=(): residuo {4: 315, 9: 34705, 14: 1417900}, forme del nucleo equidistribuite a N = 4, 9, 14: 0; GKS fra queste: False
+seq=(1,): residuo {4: 5, 9: 45, 14: 1595}, forme del nucleo equidistribuite a N = 4, 9, 14: 0; GKS fra queste: False
+seq=(2,): residuo {4: 5, 9: 10, 14: 25}, forme del nucleo equidistribuite a N = 4, 9, 14: 20; GKS fra queste: True
+seq=(3,): residuo {4: 5, 9: 10, 14: 175}, forme del nucleo equidistribuite a N = 4, 9, 14: 0; GKS fra queste: False
+seq=(4,): residuo {4: 5, 9: 10, 14: 25}, forme del nucleo equidistribuite a N = 4, 9, 14: 20; GKS fra queste: True
+seq=(5,): residuo {4: 315, 9: 34705, 14: 1417900}, forme del nucleo equidistribuite a N = 4, 9, 14: 0; GKS fra queste: False
+seq=(6,): residuo {4: 315, 9: 34705, 14: 1417900}, forme del nucleo equidistribuite a N = 4, 9, 14: 0; GKS fra queste: False
+seq=(7,): residuo {4: 5, 9: 10, 14: 25}, forme del nucleo equidistribuite a N = 4, 9, 14: 20; GKS fra queste: True

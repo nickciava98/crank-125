@@ -1,0 +1,5 @@
+N = 9, codes 0..299: 10 normal tables, 10 with an equidistributed (a, f)
+N = 10, codes 0..2999: 184 normal tables, 0 with an equidistributed (a, f)
+N = 11, codes 0..2999: 184 normal tables, 0 with an equidistributed (a, f)
+N = 12, codes 0..2999: 184 normal tables, 0 with an equidistributed (a, f)
+N = 9, codes 40000..40599: 82 normal tables, 74 with an equidistributed (a, f)

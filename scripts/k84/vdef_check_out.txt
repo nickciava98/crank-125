@@ -1,0 +1,15 @@
+scatola |c_i| <= 12 completa per |kappa| < 155: True
+(d) P=1000000021 alpha=1, V/E fino a x^29 dalle definizioni: discordanze 0 (coefficienti non nulli 12)
+(d) P=1000000021 alpha=2, V/E fino a x^29 dalle definizioni: discordanze 0 (coefficienti non nulli 12)
+(d) P=1000000021 alpha=3, V/E fino a x^29 dalle definizioni: discordanze 0 (coefficienti non nulli 12)
+(d) P=1000000021 alpha=4, V/E fino a x^29 dalle definizioni: discordanze 0 (coefficienti non nulli 12)
+(d-neg) P=1000000021 alpha=1, psi non dispari: discordanze 30 (non nulli 30)
+(d) P=1000000531 alpha=1, V/E fino a x^29 dalle definizioni: discordanze 0 (coefficienti non nulli 12)
+(d) P=1000000531 alpha=2, V/E fino a x^29 dalle definizioni: discordanze 0 (coefficienti non nulli 12)
+(d) P=1000000531 alpha=3, V/E fino a x^29 dalle definizioni: discordanze 0 (coefficienti non nulli 12)
+(d) P=1000000531 alpha=4, V/E fino a x^29 dalle definizioni: discordanze 0 (coefficienti non nulli 12)
+(d-neg) P=1000000531 alpha=1, psi non dispari: discordanze 30 (non nulli 30)
+(e) P=1000000021 alpha=1 j=1: [x^M]V dalle collane enumerate = V con psi_j dell'articolo, M < 8: discordanze 0
+(e) P=1000000021 alpha=2 j=3: [x^M]V dalle collane enumerate = V con psi_j dell'articolo, M < 8: discordanze 0
+(e) P=1000000021 alpha=4 j=2: [x^M]V dalle collane enumerate = V con psi_j dell'articolo, M < 8: discordanze 0
+(e-neg) P=1000000021 alpha=1 j=1, psi_2 = 1 + xi + xi^4 (sbagliato): discordanze 7

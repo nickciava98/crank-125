@@ -1,0 +1,4 @@
+n=74 α=1 j=1: partizioni 7089500; classi (cella, terza): 125, taglie [56716]; crank mod 125: True
+tipi su 5∤w: {'R1': 124750, 'F1': 6176375}
+R1' per cella: 25 celle, taglie [998], equidistribuita in ogni cella: True
+NPROC=7 python3 k62/e2e125.py 74  475.13s user 2.40s system 281% cpu 2:49.88 total

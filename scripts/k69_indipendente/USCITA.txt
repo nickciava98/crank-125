@@ -1,0 +1,81 @@
+== Controlli preliminari ==
+t=5: #t-nuclei per taglia 0..40 con |k|=(t/2)sum c^2 + sum i c_i coincide con prod(1-q^tk)^t/(1-q^k): True
+t=7: #t-nuclei per taglia 0..40 con |k|=(t/2)sum c^2 + sum i c_i coincide con prod(1-q^tk)^t/(1-q^k): True
+t=5: conteggio collane DP == forza bruta per k<==9: True
+t=7: conteggio collane DP == forza bruta per k<==8: True
+
+== Punto 1: t=7, N=131 ==
+t=7 N=131: |R1| = 3598937706280, |R1| mod 7 = 0, nuclei <= N: 108244
+  forme equidistribuite: 0 su 823542
+  somme di caratteri nulle in Z[zeta_7] (= istogramma costante): 0 forme -> 0 su 823542 somme S(a,j)
+  controllo mod p=29 (omega=16): somme nulle mod p = 28285 (>= esatte 0: True); nonnulle mod p => nonnulle in Z[zeta]
+  controllo mod p=43 (omega=21): somme nulle mod p = 19381 (>= esatte 0: True); nonnulle mod p => nonnulle in Z[zeta]
+  controllo mod p=71 (omega=30): somme nulle mod p = 11135 (>= esatte 0: True); nonnulle mod p => nonnulle in Z[zeta]
+  controllo mod p=113 (omega=109): somme nulle mod p = 6951 (>= esatte 0: True); nonnulle mod p => nonnulle in Z[zeta]
+  forme con somma nulla modulo TUTTI i primi [29, 43, 71, 113]: 0
+  di cui equidistribuite con j=0: 0
+  controllo a campione (20 forme casuali, istogramma diretto da F) = OK
+
+== Punto 2: t=5, N=14,19,24 ==
+t=5 N=14: |R1| = 4990, |R1| mod 5 = 0, nuclei <= N: 83
+  forme equidistribuite: 80 su 3124
+  somme di caratteri nulle in Z[zeta_5] (= istogramma costante): 80 forme -> 80 su 3124 somme S(a,j)
+  controllo mod p=11 (omega=4): somme nulle mod p = 341 (>= esatte 80: True); nonnulle mod p => nonnulle in Z[zeta]
+  controllo mod p=31 (omega=2): somme nulle mod p = 169 (>= esatte 80: True); nonnulle mod p => nonnulle in Z[zeta]
+  forme con somma nulla modulo TUTTI i primi [11, 31]: 86
+  di cui equidistribuite con j=0: 0
+  controllo a campione (20 forme casuali, istogramma diretto da F) = OK
+  delle 16 forme alpha*(i^2-16), j in 1..4: equidistribuite 16/16 (distinte: 16)
+  forme equidistribuite fuori dalle 16: 64 es. [(0, 1, 3, 1, 1), (0, 1, 3, 1, 2), (0, 1, 3, 1, 3), (0, 1, 3, 1, 4), (0, 2, 1, 2, 1), (0, 2, 1, 2, 2), (0, 2, 1, 2, 3), (0, 2, 1, 2, 4)]
+t=5 N=19: |R1| = 22625, |R1| mod 5 = 0, nuclei <= N: 152
+  forme equidistribuite: 80 su 3124
+  somme di caratteri nulle in Z[zeta_5] (= istogramma costante): 80 forme -> 80 su 3124 somme S(a,j)
+  controllo mod p=11 (omega=4): somme nulle mod p = 358 (>= esatte 80: True); nonnulle mod p => nonnulle in Z[zeta]
+  controllo mod p=31 (omega=2): somme nulle mod p = 168 (>= esatte 80: True); nonnulle mod p => nonnulle in Z[zeta]
+  forme con somma nulla modulo TUTTI i primi [11, 31]: 88
+  di cui equidistribuite con j=0: 0
+  controllo a campione (20 forme casuali, istogramma diretto da F) = OK
+  delle 16 forme alpha*(i^2-16), j in 1..4: equidistribuite 16/16 (distinte: 16)
+  forme equidistribuite fuori dalle 16: 64 es. [(0, 1, 3, 1, 1), (0, 1, 3, 1, 2), (0, 1, 3, 1, 3), (0, 1, 3, 1, 4), (0, 2, 1, 2, 1), (0, 2, 1, 2, 2), (0, 2, 1, 2, 3), (0, 2, 1, 2, 4)]
+t=5 N=24: |R1| = 80160, |R1| mod 5 = 0, nuclei <= N: 233
+  forme equidistribuite: 80 su 3124
+  somme di caratteri nulle in Z[zeta_5] (= istogramma costante): 80 forme -> 80 su 3124 somme S(a,j)
+  controllo mod p=11 (omega=4): somme nulle mod p = 358 (>= esatte 80: True); nonnulle mod p => nonnulle in Z[zeta]
+  controllo mod p=31 (omega=2): somme nulle mod p = 190 (>= esatte 80: True); nonnulle mod p => nonnulle in Z[zeta]
+  forme con somma nulla modulo TUTTI i primi [11, 31]: 84
+  di cui equidistribuite con j=0: 0
+  controllo a campione (20 forme casuali, istogramma diretto da F) = OK
+  delle 16 forme alpha*(i^2-16), j in 1..4: equidistribuite 16/16 (distinte: 16)
+  forme equidistribuite fuori dalle 16: 64 es. [(0, 1, 3, 1, 1), (0, 1, 3, 1, 2), (0, 1, 3, 1, 3), (0, 1, 3, 1, 4), (0, 2, 1, 2, 1), (0, 2, 1, 2, 2), (0, 2, 1, 2, 3), (0, 2, 1, 2, 4)]
+
+== Punto 3: enumerazione diretta t=5, N=14 ==
+  5-nuclei di taglia <= 14 (partizioni con nessun uncino divisibile per 5): 83
+  cariche dall'abaco (beta-set, B multiplo di 5): taglia = (5/2)sum c^2 + sum i c_i per tutti: True
+  elementi enumerati esplicitamente: 4990
+  confronto con il metodo per conteggi: totale 4990, legge congiunta identica: True
+  (le cariche dei nuclei enumerati da partizioni coincidono come multinsieme con quelle generate: True)
+
+== Metodo ==
+Codice scritto da zero (verifica.py, in questa cartella), nessun import da k6*, ramo-F, toolkit, pubblicazione, preprint.
+- Convenzione: c_i = (perle sul corridoio i dell'abaco) - B/t, con beta-set beta_j = lambda_j - j + B, B multiplo di t;
+  taglia = (t/2) sum c_i^2 + sum i c_i (segno +). Verificata partizione per partizione a t=5, taglie <= 14, e per
+  conteggio contro prod(1-q^{tk})^t/(1-q^k) fino a 40 per t=5 e t=7.
+- Nuclei: enumerazione vettoriale di c in Z^t con sum c = 0 e taglia <= N.
+- Collane canoniche: programmazione dinamica su (k, sum i m_i mod t, sum i^2 m_i mod t, "c'e' uno zero"),
+  controllata per forza bruta (t=5 k<=9, t=7 k<=8). k e nu sono liberi con t non divide k, t non divide nu.
+- Legge congiunta esatta F(c_0..c_{t-2} mod t, Q mod t) (interi esatti), pesata con il numero di (nu, m, pi).
+- Trasformata nell'anello di gruppo Z[x]/(x^t-1) su (Z/t)^t: per ogni (a,j) da' l'istogramma esatto
+  H(a,j,v) = #{elementi con L_{a,j} = v}. Equidistribuita <=> H(a,j,.) costante <=> S(a,j) = sum_v H(a,j,v) zeta^v = 0
+  in Z[zeta_t] (unica relazione 1+zeta+...+zeta^{t-1}=0). Controllo a campione degli istogrammi su F diretto.
+- Certificato indipendente di non-nullita': S(a,j) mod p con omega di ordine t (t=7: p=29,43,71,113).
+
+== Verdetti ==
+Punto 1 (t=7, N=131): |R1| = 3598937706280, resto mod 7 = 0; forme equidistribuite 0 su 823542; somme di caratteri
+  nulle 0 (nessuna forma ha somma nulla modulo tutti e quattro i primi, quindi tutte le 823542 somme sono
+  certificate non nulle anche senza l'aritmetica esatta). PASS (calcolo completato e controllato).
+Punto 2 (t=5): N=14 |R1|=4990, N=19 |R1|=22625, N=24 |R1|=80160 (tutti = 0 mod 5); 80 forme equidistribuite su 3124
+  a ogni N; le 16 forme alpha*(i^2-16), j in 1..4 sono tutte fra queste (16/16). L'insieme delle 80 e' identico ai tre N:
+  20 vettori a, ciascuno con tutti i j in 1..4, e i 20 vettori sono esattamente a_i = alpha*((i-r)^2 - (4-r)^2) mod 5,
+  r in 0..4, alpha in 1..4 (r=0 da' le 16 forme attese; le altre 64 sono i quadrati traslati). Nessuna ha j=0. PASS.
+Punto 3 (t=5, N=14, enumerazione esplicita di nuclei come partizioni, nu, m, pi): 4990 elementi, legge congiunta
+  identica a quella del metodo per conteggi. PASS.

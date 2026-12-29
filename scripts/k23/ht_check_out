@@ -1,0 +1,7 @@
+t=5 n=24: 25 classes, sizes [63]
+t=5 n=49: 25 classes, sizes [6941]
+t=5 n=74: 25 classes, sizes [283580]
+t=5 n=99: 25 classes, sizes [6769195]
+t=7 n=47: pieces t|m: 294 partitions (0 mod 49); pieces t∤m: 49 classes, sizes [2540]
+t=7 n=96: pieces t|m: 3648589 partitions (0 mod 49); pieces t∤m: 49 classes, sizes [2336035]
+t=11 n=116: pieces t|m: 167948 partitions (0 mod 121); pieces t∤m: 121 classes, sizes [9824300]

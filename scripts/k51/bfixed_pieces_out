@@ -1,0 +1,9 @@
+pezzo |k| mod 5 in (4,): taglie [25, 175, 875, 3500, 12250], forme vive a tutti gli M: 917500 [[0, 0, 0, 0, 0, 0, 0, 1, 4, 0], [0, 0, 0, 0, 0, 0, 0, 1, 4, 1], [0, 0, 0, 0, 0, 0, 0, 1, 4, 2]]
+pezzo |k| mod 5 in (0, 1): taglie [55, 360, 1765, 7025, 24515], forme vive a tutti gli M: 0 []
+pezzo |k| mod 5 in (2, 3): taglie [55, 360, 1765, 7025, 24515], forme vive a tutti gli M: 0 []
+pezzo |k| mod 5 in (0, 3): taglie [56], forme vive a tutti gli M: 0 []
+pezzo |k| mod 5 in (1, 2): taglie [54], forme vive a tutti gli M: 0 []
+python3 k51/bfixed_pieces.py 2>&1  176.37s user 1.26s system 93% cpu 3:09.72 total
+tee k51/bfixed_pieces_out  0.00s user 0.00s system 0% cpu 3:09.71 total
+
+[exited with code 0]

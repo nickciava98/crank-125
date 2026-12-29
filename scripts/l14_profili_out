@@ -1,0 +1,51 @@
+a5 controllato con il reticolo fino a 199; a5(0..9) = [1, 1, 2, 3, 5, 2, 6, 5, 7, 5]
+N = 24 : vettori di taglie 118755 ; nel residuo 58485
+  dominio tutte le 6-uple : raggruppamenti senza classe di profilo di peso non multiplo di 25: nessuno
+  dominio residuo : raggruppamenti senza classe di profilo di peso non multiplo di 25: nessuno
+  dominio classe (4, 0, 0) : raggruppamenti senza classe di profilo di peso non multiplo di 25: nessuno
+  dominio classe (3, 0, 1) : raggruppamenti senza classe di profilo di peso non multiplo di 25: nessuno
+  dominio classe (3, 1, 0) : raggruppamenti senza classe di profilo di peso non multiplo di 25: nessuno
+  dominio classe (2, 1, 1) : raggruppamenti senza classe di profilo di peso non multiplo di 25: nessuno
+  dominio classe (0, 4, 0) : raggruppamenti senza classe di profilo di peso non multiplo di 25: nessuno
+  dominio classe (0, 3, 1) : raggruppamenti senza classe di profilo di peso non multiplo di 25: nessuno
+  dominio classe (1, 3, 0) : raggruppamenti senza classe di profilo di peso non multiplo di 25: nessuno
+  dominio classe (1, 2, 1) : raggruppamenti senza classe di profilo di peso non multiplo di 25: nessuno
+  dominio classe (0, 0, 4) : raggruppamenti senza classe di profilo di peso non multiplo di 25: nessuno
+  dominio classe (0, 1, 3) : raggruppamenti senza classe di profilo di peso non multiplo di 25: nessuno
+  dominio classe (1, 0, 3) : raggruppamenti senza classe di profilo di peso non multiplo di 25: nessuno
+  dominio classe (1, 1, 2) : raggruppamenti senza classe di profilo di peso non multiplo di 25: nessuno
+  parti chiuse (>= 2 coppie buone): livelli a coppie (ordinati) tutti multipli di 25: True ( 145 livelli )
+N = 49 : vettori di taglie 3162510 ; nel residuo 1527570
+  dominio tutte le 6-uple : raggruppamenti senza classe di profilo di peso non multiplo di 25: nessuno
+  dominio residuo : raggruppamenti senza classe di profilo di peso non multiplo di 25: nessuno
+  dominio classe (4, 0, 0) : raggruppamenti senza classe di profilo di peso non multiplo di 25: nessuno
+  dominio classe (3, 0, 1) : raggruppamenti senza classe di profilo di peso non multiplo di 25: nessuno
+  dominio classe (3, 1, 0) : raggruppamenti senza classe di profilo di peso non multiplo di 25: nessuno
+  dominio classe (2, 1, 1) : raggruppamenti senza classe di profilo di peso non multiplo di 25: nessuno
+  dominio classe (0, 4, 0) : raggruppamenti senza classe di profilo di peso non multiplo di 25: nessuno
+  dominio classe (0, 3, 1) : raggruppamenti senza classe di profilo di peso non multiplo di 25: nessuno
+  dominio classe (1, 3, 0) : raggruppamenti senza classe di profilo di peso non multiplo di 25: nessuno
+  dominio classe (1, 2, 1) : raggruppamenti senza classe di profilo di peso non multiplo di 25: nessuno
+  dominio classe (0, 0, 4) : raggruppamenti senza classe di profilo di peso non multiplo di 25: nessuno
+  dominio classe (0, 1, 3) : raggruppamenti senza classe di profilo di peso non multiplo di 25: nessuno
+  dominio classe (1, 0, 3) : raggruppamenti senza classe di profilo di peso non multiplo di 25: nessuno
+  dominio classe (1, 1, 2) : raggruppamenti senza classe di profilo di peso non multiplo di 25: nessuno
+  parti chiuse (>= 2 coppie buone): livelli a coppie (ordinati) tutti multipli di 25: True ( 615 livelli )
+N = 74 : vettori di taglie 22537515 ; nel residuo 10847880
+  dominio tutte le 6-uple : raggruppamenti senza classe di profilo di peso non multiplo di 25: nessuno
+  dominio residuo : raggruppamenti senza classe di profilo di peso non multiplo di 25: nessuno
+  dominio classe (4, 0, 0) : raggruppamenti senza classe di profilo di peso non multiplo di 25: nessuno
+  dominio classe (3, 0, 1) : raggruppamenti senza classe di profilo di peso non multiplo di 25: nessuno
+  dominio classe (3, 1, 0) : raggruppamenti senza classe di profilo di peso non multiplo di 25: nessuno
+  dominio classe (2, 1, 1) : raggruppamenti senza classe di profilo di peso non multiplo di 25: nessuno
+  dominio classe (0, 4, 0) : raggruppamenti senza classe di profilo di peso non multiplo di 25: nessuno
+  dominio classe (0, 3, 1) : raggruppamenti senza classe di profilo di peso non multiplo di 25: nessuno
+  dominio classe (1, 3, 0) : raggruppamenti senza classe di profilo di peso non multiplo di 25: nessuno
+  dominio classe (1, 2, 1) : raggruppamenti senza classe di profilo di peso non multiplo di 25: nessuno
+  dominio classe (0, 0, 4) : raggruppamenti senza classe di profilo di peso non multiplo di 25: nessuno
+  dominio classe (0, 1, 3) : raggruppamenti senza classe di profilo di peso non multiplo di 25: nessuno
+  dominio classe (1, 0, 3) : raggruppamenti senza classe di profilo di peso non multiplo di 25: nessuno
+  dominio classe (1, 1, 2) : raggruppamenti senza classe di profilo di peso non multiplo di 25: nessuno
+  parti chiuse (>= 2 coppie buone): livelli a coppie (ordinati) tutti multipli di 25: True ( 1410 livelli )
+TUTTO OK
+python3 run scripts/l14_profili 24,49,74  988.29s user 675.32s system 62% cpu 44:22.75 total

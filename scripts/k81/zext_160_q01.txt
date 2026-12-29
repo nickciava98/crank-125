@@ -1,0 +1,29 @@
+L (0, 0, 0, 0) r 0 esponenti -7 7
+   |z| 0.003162  log|z|/log q +2.50000  arg/2pi -0.12518
+   |z| 0.003162  log|z|/log q +2.50000  arg/2pi +0.12518
+   |z| 0.003162  log|z|/log q +2.50000  arg/2pi +0.37518
+   |z| 0.003162  log|z|/log q +2.50000  arg/2pi -0.37518
+   |z| 316.227766  log|z|/log q -2.50000  arg/2pi +0.37518
+   |z| 316.227766  log|z|/log q -2.50000  arg/2pi -0.37518
+   |z| 316.227766  log|z|/log q -2.50000  arg/2pi +0.12518
+   |z| 316.227766  log|z|/log q -2.50000  arg/2pi -0.12518
+L (0, 0, 0, 0) r 1 esponenti -7 7
+   |z| 17.607891  log|z|/log q -1.24571  arg/2pi -0.12669
+   |z| 17.607891  log|z|/log q -1.24571  arg/2pi +0.12669
+   |z| 17.959434  log|z|/log q -1.25429  arg/2pi +0.37650
+   |z| 17.959434  log|z|/log q -1.25429  arg/2pi -0.37650
+L (0, 0, 0, 0) r 2 esponenti -7 7
+   |z| 0.021543  log|z|/log q +1.66670  arg/2pi +0.16669
+   |z| 0.021543  log|z|/log q +1.66670  arg/2pi -0.16669
+   |z| 0.021548  log|z|/log q +1.66660  arg/2pi +0.50000
+   |z| 0.999990  log|z|/log q +0.00000  arg/2pi +0.50000
+L (0, 0, 0, 0) r 3 esponenti -7 7
+   |z| 0.844776  log|z|/log q +0.07326  arg/2pi -0.14473
+   |z| 0.844776  log|z|/log q +0.07326  arg/2pi +0.14473
+   |z| 1.183745  log|z|/log q -0.07326  arg/2pi -0.41500
+   |z| 1.183745  log|z|/log q -0.07326  arg/2pi +0.41500
+L (0, 0, 0, 0) r 4 esponenti -7 7
+   |z| 1.000000  log|z|/log q +0.00000  arg/2pi +0.40000
+   |z| 1.000000  log|z|/log q +0.00000  arg/2pi -0.40000
+   |z| 1.000000  log|z|/log q +0.00000  arg/2pi -0.20000
+   |z| 1.000000  log|z|/log q +0.00000  arg/2pi +0.20000

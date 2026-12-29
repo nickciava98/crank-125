@@ -1,0 +1,13 @@
+p(124) = 2841940500  p(116) = 1188908248  p(99) = 169229875
+t=5 a=1: 24n=1 mod 5: n = 5k+4; first n = 4; min v_5(p(n)) over 2400 values = 1 (Watson/Atkin: 1); p(4) has 1 digits
+t=5 a=2: 24n=1 mod 25: n = 25k+24; first n = 24; min v_5(p(n)) over 480 values = 2 (Watson/Atkin: 2); p(24) has 4 digits
+t=5 a=3: 24n=1 mod 125: n = 125k+99; first n = 99; min v_5(p(n)) over 96 values = 3 (Watson/Atkin: 3); p(99) has 9 digits
+t=5 a=4: 24n=1 mod 625: n = 625k+599; first n = 599; min v_5(p(n)) over 19 values = 4 (Watson/Atkin: 4); p(599) has 24 digits
+t=5 a=5: 24n=1 mod 3125: n = 3125k+2474; first n = 2474; min v_5(p(n)) over 4 values = 5 (Watson/Atkin: 5); p(2474) has 52 digits
+t=7 a=1: 24n=1 mod 7: n = 7k+5; first n = 5; min v_7(p(n)) over 1714 values = 1 (Watson/Atkin: 1); p(5) has 1 digits
+t=7 a=2: 24n=1 mod 49: n = 49k+47; first n = 47; min v_7(p(n)) over 244 values = 2 (Watson/Atkin: 2); p(47) has 6 digits
+t=7 a=3: 24n=1 mod 343: n = 343k+243; first n = 243; min v_7(p(n)) over 35 values = 2 (Watson/Atkin: 2); p(243) has 15 digits
+t=7 a=4: 24n=1 mod 2401: n = 2401k+2301; first n = 2301; min v_7(p(n)) over 5 values = 3 (Watson/Atkin: 3); p(2301) has 50 digits
+t=11 a=1: 24n=1 mod 11: n = 11k+6; first n = 6; min v_11(p(n)) over 1091 values = 1 (Watson/Atkin: 1); p(6) has 2 digits
+t=11 a=2: 24n=1 mod 121: n = 121k+116; first n = 116; min v_11(p(n)) over 99 values = 2 (Watson/Atkin: 2); p(116) has 10 digits
+t=11 a=3: 24n=1 mod 1331: n = 1331k+721; first n = 721; min v_11(p(n)) over 9 values = 3 (Watson/Atkin: 3); p(721) has 27 digits

@@ -1,0 +1,382 @@
+VERIFICA INDIPENDENTE k54 (16/12/2026) - codice scritto da zero, nessun file di k53/k51/toolkit/ramo-F letto.
+
+SINTESI
+(A) CONFERMATO. Taglia (5/2)|c|^2 + sum i c_i verificata: abaco -> partizione e' biiezione sui 5-nuclei
+    (test ganci) per n<=29; conteggi uguali alla GF prod(1-q^5n)^5/(1-q^n) (n<=29).
+    |X_4|=62, |X_9|=4884, |X_14|=108245, |X_19|=1214255 con 3 metodi (enumerazione partizioni +
+    convoluzione; somma esplicita su 6-uple di taglie per S<=19; GF fino a S=100). |X_29|=48076382.
+    |X_S| mod 5 = 2 per S=4,29,54 (anche 79); = 0 per S=19,44,69,94. (S=9,59,84 danno 4.)
+(B) CONFERMATO. |X'_S| = |X_S| mod 5 per ogni S=4 mod 5, S<=99. (|X'_4|=57, |X'_9|=2774, |X'_14|=45720.)
+(C) CONFERMATO. |Aut(L)|=240 (qfauto + chiusura del gruppo); p=(2,1,0,-1,-2)/5;
+    #M = 12,8,8,12,10 per r=0..4; elementi di ordine 5 solo per r=4 (4 elementi).
+(D) CONFERMATO. |Aut(L3)|=24000, indice 25 in A4^3; per tutte le 25 classi nessun M di ordine 5
+    nello stabilizzatore; |Stab|=16 per le 5 classi con l0+l1+l2 = l1+2l2 (mod 5), 8 per le altre 20.
+
+FILE: ab.py (A,B), cd.py (C,D), output sotto.
+
+=== ab.out ===
+size formula + abacus bijection checked for n <= 29
+core counts n<=29: [1, 1, 2, 3, 5, 2, 6, 5, 7, 5, 12, 6, 12, 6, 10, 11, 16, 7, 20, 15, 12, 12, 22, 10, 25, 12, 20, 18, 30, 10]
+literal (size-tuples weighted by core counts): {4: 62, 9: 4884, 14: 108245, 19: 1214255}
+S=4 |X|=62 (enum 62) mod5=2  |X'|=57 mod5=2
+S=9 |X|=4884 (enum 4884) mod5=4  |X'|=2774 mod5=4
+S=14 |X|=108245 (enum 108245) mod5=0  |X'|=45720 mod5=0
+S=19 |X|=1214255 (enum 1214255) mod5=0  |X'|=443130 mod5=0
+S=29 |X|=48076382 (enum 48076382) mod5=2  |X'|=15905502 mod5=2
+S, |X_S| mod 5, |X'_S| mod 5 for S=4 mod 5 up to 100:
+4 2 2 OK
+9 4 4 OK
+14 0 0 OK
+19 0 0 OK
+24 0 0 OK
+29 2 2 OK
+34 0 0 OK
+39 0 0 OK
+44 0 0 OK
+49 0 0 OK
+54 2 2 OK
+59 4 4 OK
+64 0 0 OK
+69 0 0 OK
+74 0 0 OK
+79 2 2 OK
+84 4 4 OK
+89 0 0 OK
+94 0 0 OK
+99 0 0 OK
+
+=== cd.out ===
+(C) |Aut(L)| = 240
+  r=0: #M=12 orders={1: 1, 2: 7, 3: 2, 6: 2}
+  r=1: #M=8 orders={1: 1, 2: 5, 4: 2}
+  r=2: #M=8 orders={1: 1, 2: 5, 4: 2}
+  r=3: #M=12 orders={1: 1, 2: 7, 3: 2, 6: 2}
+  r=4: #M=10 orders={1: 1, 2: 5, 5: 4}
+(D) |Aut(L3)| = 24000, index in A4^3 = 25
+  element orders in Aut(L3): {1: 1, 2: 791, 3: 200, 4: 7400, 5: 124, 6: 2200, 10: 4084, 12: 4000, 15: 800, 20: 3600, 30: 800}
+  class (l0+l1+l2, l1+2l2)=(0,0): |Stab|=16 order5=0 orders={1: 1, 2: 11, 4: 4}
+  class (l0+l1+l2, l1+2l2)=(1,1): |Stab|=16 order5=0 orders={1: 1, 2: 11, 4: 4}
+  class (l0+l1+l2, l1+2l2)=(2,2): |Stab|=16 order5=0 orders={1: 1, 2: 11, 4: 4}
+  class (l0+l1+l2, l1+2l2)=(3,3): |Stab|=16 order5=0 orders={1: 1, 2: 11, 4: 4}
+  class (l0+l1+l2, l1+2l2)=(4,4): |Stab|=16 order5=0 orders={1: 1, 2: 11, 4: 4}
+  class (l0+l1+l2, l1+2l2)=(1,0): |Stab|=8 order5=0 orders={1: 1, 2: 7}
+  class (l0+l1+l2, l1+2l2)=(2,1): |Stab|=8 order5=0 orders={1: 1, 2: 7}
+  class (l0+l1+l2, l1+2l2)=(3,2): |Stab|=8 order5=0 orders={1: 1, 2: 7}
+  class (l0+l1+l2, l1+2l2)=(4,3): |Stab|=8 order5=0 orders={1: 1, 2: 7}
+  class (l0+l1+l2, l1+2l2)=(0,4): |Stab|=8 order5=0 orders={1: 1, 2: 7}
+  class (l0+l1+l2, l1+2l2)=(2,0): |Stab|=8 order5=0 orders={1: 1, 2: 7}
+  class (l0+l1+l2, l1+2l2)=(3,1): |Stab|=8 order5=0 orders={1: 1, 2: 7}
+  class (l0+l1+l2, l1+2l2)=(4,2): |Stab|=8 order5=0 orders={1: 1, 2: 7}
+  class (l0+l1+l2, l1+2l2)=(0,3): |Stab|=8 order5=0 orders={1: 1, 2: 7}
+  class (l0+l1+l2, l1+2l2)=(1,4): |Stab|=8 order5=0 orders={1: 1, 2: 7}
+  class (l0+l1+l2, l1+2l2)=(3,0): |Stab|=8 order5=0 orders={1: 1, 2: 7}
+  class (l0+l1+l2, l1+2l2)=(4,1): |Stab|=8 order5=0 orders={1: 1, 2: 7}
+  class (l0+l1+l2, l1+2l2)=(0,2): |Stab|=8 order5=0 orders={1: 1, 2: 7}
+  class (l0+l1+l2, l1+2l2)=(1,3): |Stab|=8 order5=0 orders={1: 1, 2: 7}
+  class (l0+l1+l2, l1+2l2)=(2,4): |Stab|=8 order5=0 orders={1: 1, 2: 7}
+  class (l0+l1+l2, l1+2l2)=(4,0): |Stab|=8 order5=0 orders={1: 1, 2: 7}
+  class (l0+l1+l2, l1+2l2)=(0,1): |Stab|=8 order5=0 orders={1: 1, 2: 7}
+  class (l0+l1+l2, l1+2l2)=(1,2): |Stab|=8 order5=0 orders={1: 1, 2: 7}
+  class (l0+l1+l2, l1+2l2)=(2,3): |Stab|=8 order5=0 orders={1: 1, 2: 7}
+  class (l0+l1+l2, l1+2l2)=(3,4): |Stab|=8 order5=0 orders={1: 1, 2: 7}
+
+=== ab.py ===
+import itertools
+
+NMAX = 100
+ENUM = 29
+
+
+def partitions(n, m=None):
+    if m is None:
+        m = n
+    if n == 0:
+        yield ()
+        return
+    for k in range(min(n, m), 0, -1):
+        for rest in partitions(n - k, k):
+            yield (k,) + rest
+
+
+def is_5core(lam):
+    conj = [sum(1 for x in lam if x > j) for j in range(lam[0])] if lam else []
+    for i, li in enumerate(lam):
+        for j in range(li):
+            if (li - j - 1) + (conj[j] - i - 1) + 1 == 5:
+                return False
+    return True
+
+
+def is_5core_full(lam):
+    conj = [sum(1 for x in lam if x > j) for j in range(lam[0])] if lam else []
+    for i, li in enumerate(lam):
+        for j in range(li):
+            if ((li - j - 1) + (conj[j] - i - 1) + 1) % 5 == 0:
+                return False
+    return True
+
+
+# method 1: partitions of n tested for hooks
+core_enum = [0] * (ENUM + 1)
+core_sets = {}
+for n in range(ENUM + 1):
+    s = set()
+    for lam in partitions(n):
+        if is_5core(lam):
+            assert is_5core_full(lam)
+            s.add(lam)
+    core_sets[n] = s
+    core_enum[n] = len(s)
+
+# charges -> abacus -> partition; check size formula
+def charge_size(c):
+    return sum(5 * x * x for x in c) // 2 + sum(i * x for i, x in enumerate(c))
+
+
+def charge_partition(c, m=30):
+    beads = sorted([5 * k + i for i in range(5) for k in range(-m, c[i])], reverse=True)
+    nb = len(beads)
+    parts = [b - (nb - 1 - j) - (-5 * m) for j, b in enumerate(beads)]
+    return tuple(p for p in parts if p > 0)
+
+
+R = 6
+charge_hits = {}
+for c4 in itertools.product(range(-R, R + 1), repeat=4):
+    c = c4 + (-sum(c4),)
+    if abs(c[4]) > R:
+        continue
+    n = charge_size(c)
+    if n <= ENUM:
+        lam = charge_partition(c)
+        assert sum(lam) == n, (c, lam, n)
+        assert lam not in charge_hits
+        charge_hits[lam] = c
+for n in range(ENUM + 1):
+    assert {l for l in charge_hits if sum(l) == n} == core_sets[n], n
+print("size formula + abacus bijection checked for n <=", ENUM)
+
+# method 2: generating function prod (1-q^{5n})^5/(1-q^n)
+def gf_cores(N):
+    a = [0] * (N + 1)
+    a[0] = 1
+    for n in range(1, N + 1):
+        for k in range(n, N + 1):
+            a[k] += a[k - n]
+    for n in range(1, N // 5 + 1):
+        for _ in range(5):
+            for k in range(N, 5 * n - 1, -1):
+                a[k] -= a[k - 5 * n]
+    return a
+
+core_gf = gf_cores(NMAX)
+assert core_gf[:ENUM + 1] == core_enum
+print("core counts n<=29:", core_enum)
+
+
+def count_X(a, N, all_restricted=False):
+    # poly: dict over (size, residue) as list[N+1][5]
+    def mul(P, Q):
+        R_ = [[0] * 5 for _ in range(N + 1)]
+        for s1 in range(N + 1):
+            for r1 in range(5):
+                v = P[s1][r1]
+                if not v:
+                    continue
+                for s2 in range(N + 1 - s1):
+                    row = Q[s2]
+                    for r2 in range(5):
+                        if row[r2]:
+                            R_[s1 + s2][(r1 + r2) % 5] += v * row[r2]
+        return R_
+    P = [[0] * 5 for _ in range(N + 1)]
+    for n in range(N + 1):
+        if n % 5 != 4:
+            P[n][0] = a[n]
+    for i in range(5):
+        Q = [[0] * 5 for _ in range(N + 1)]
+        for n in range(N + 1):
+            if all_restricted and n % 5 == 4:
+                continue
+            Q[n][(i * n) % 5] = a[n]
+        P = mul(P, Q)
+    return [P[s][0] for s in range(N + 1)]
+
+
+X_enum = count_X(core_enum, ENUM)
+X_gf = count_X(core_gf, NMAX)
+Xp_gf = count_X(core_gf, NMAX, True)
+assert X_enum == X_gf[:ENUM + 1]
+
+# literal tuple enumeration for S<=19
+sizes = [n for n in range(20) for _ in range(core_enum[n])]
+lit = {4: 0, 9: 0, 14: 0, 19: 0}
+by = {n: core_enum[n] for n in range(20)}
+def rec(idx, rem, acc_w, mult):
+    pass
+for S in lit:
+    tot = 0
+    for k in range(S + 1):
+        if k % 5 == 4:
+            continue
+        for r in itertools.product(range(S - k + 1), repeat=4):
+            r4 = S - k - sum(r)
+            if r4 < 0:
+                continue
+            rr = r + (r4,)
+            if sum(i * x for i, x in enumerate(rr)) % 5:
+                continue
+            m = by[k]
+            for x in rr:
+                m *= by[x]
+            tot += m
+    lit[S] = tot
+print("literal (size-tuples weighted by core counts):", lit)
+
+for S in (4, 9, 14, 19, 29):
+    print("S=%d |X|=%d (enum %s) mod5=%d  |X'|=%d mod5=%d" % (
+        S, X_gf[S], X_enum[S] if S <= ENUM else "-", X_gf[S] % 5, Xp_gf[S], Xp_gf[S] % 5))
+print("S, |X_S| mod 5, |X'_S| mod 5 for S=4 mod 5 up to 100:")
+for S in range(4, NMAX + 1, 5):
+    print(S, X_gf[S] % 5, Xp_gf[S] % 5, "OK" if X_gf[S] % 5 == Xp_gf[S] % 5 else "DIFF")
+
+=== cd.py ===
+import subprocess
+from fractions import Fraction
+import numpy as np
+import sympy as sp
+
+GP = "gp"
+
+# A4 basis alpha_j = e_j - e_{j+1}, j=0..3, in Z^5; ell(c)=sum i c_i, ell(alpha_j) = -1
+A = np.zeros((5, 4), dtype=int)
+for j in range(4):
+    A[j, j] = 1
+    A[j + 1, j] = -1
+ell = np.arange(5)
+assert list(ell @ A) == [-1] * 4
+p = np.array([Fraction(2 - i, 5) for i in range(5)], dtype=object)
+
+
+def parse_mat(t):
+    t = t.strip()[1:-1]
+    return np.array([[int(v) for v in r.split(",")] for r in t.split(";")], dtype=int)
+
+
+def lattice(nblocks, cond):
+    # cond: rows of coefficients on (ell_0..ell_{nb-1}) mod 5; returns basis in Z^{5nb}
+    n = 4 * nblocks
+    C = []
+    for row in cond:
+        r = []
+        for j in range(nblocks):
+            r += [(-row[j]) % 5] * 4
+        C.append(r)
+    Cs = "[" + ";".join(",".join(map(str, r)) for r in C) + "]"
+    script = f"""
+C=Mat({Cs});K=lift(matkermod(C,5));K=mathnf(concat(K,5*matid({n})));
+print(K);
+"""
+    out = subprocess.run([GP, "-q", "-f"], input=script, capture_output=True, text=True).stdout
+    K = parse_mat(out.strip())
+    BigA = np.zeros((5 * nblocks, n), dtype=int)
+    for j in range(nblocks):
+        BigA[5 * j:5 * j + 5, 4 * j:4 * j + 4] = A
+    B = BigA @ K
+    return B
+
+
+def automorphisms(B):
+    G = B.T @ B
+    Gs = "[" + ";".join(",".join(map(str, r)) for r in G) + "]"
+    script = f"G={Gs};a=qfauto(G);print(a[1]);for(i=1,#a[2],print(a[2][i]));\n"
+    out = subprocess.run([GP, "-q", "-f"], input=script, capture_output=True, text=True).stdout.strip().split("\n")
+    order = int(out[0])
+    gens = []
+    k = B.shape[1]
+    for line in out[1:]:
+        gens.append(parse_mat(line).astype(np.int64))
+    for g in gens:
+        assert (g.T @ G @ g == G).all()
+    I = np.eye(k, dtype=np.int64)
+    seen = {I.tobytes(): I}
+    frontier = [I]
+    while frontier:
+        nf = []
+        for m in frontier:
+            for g in gens:
+                h = g @ m
+                key = h.tobytes()
+                if key not in seen:
+                    seen[key] = h
+                    nf.append(h)
+        frontier = nf
+    elems = list(seen.values())
+    assert len(elems) == order, (len(elems), order)
+    return order, elems
+
+
+def elem_order(m):
+    k = m.shape[0]
+    I = np.eye(k, dtype=np.int64)
+    x = m
+    for o in range(1, 1000):
+        if (x == I).all():
+            return o
+        x = x @ m
+    raise ValueError
+
+
+def coords(B, v):
+    Bs = sp.Matrix(B.tolist())
+    vs = sp.Matrix([sp.Rational(x.numerator, x.denominator) for x in v])
+    y = (Bs.T * Bs).inv() * Bs.T * vs
+    assert Bs * y == vs
+    return y
+
+
+def stabilizer(elems, y):
+    D = int(sp.ilcm(*[sp.fraction(t)[1] for t in y]))
+    yD = np.array([int(t * D) for t in y], dtype=np.int64)
+    res = []
+    for m in elems:
+        w = m @ yD - yD
+        if (w % D == 0).all():
+            res.append(m)
+    return res
+
+
+out = []
+# (C) single block
+B1 = lattice(1, [[1]])
+o1, E1 = automorphisms(B1)
+out.append(f"(C) |Aut(L)| = {o1}")
+ords1 = [elem_order(m) for m in E1]
+for r in range(5):
+    x = np.zeros(5, dtype=object)
+    x[0], x[1] = -r, r
+    assert sum(i * x[i] for i in range(5)) == r
+    y = coords(B1, [Fraction(int(x[i])) - p[i] for i in range(5)])
+    S = stabilizer(E1, y)
+    so = sorted(elem_order(m) for m in S)
+    out.append(f"  r={r}: #M={len(S)} orders={dict((o, so.count(o)) for o in set(so))}")
+print("\n".join(out))
+
+# (D) triples
+B3 = lattice(3, [[1, 1, 1], [0, 1, 2]])
+o3, E3 = automorphisms(B3)
+out2 = [f"(D) |Aut(L3)| = {o3}, index in A4^3 = {round(abs(sp.Matrix((B3.T @ B3).tolist()).det() / 125) ** 0.5)}"]
+ords3 = [elem_order(m) for m in E3]
+out2.append(f"  element orders in Aut(L3): {dict((o, ords3.count(o)) for o in sorted(set(ords3)))}")
+P3 = list(p) * 3
+for a in range(5):
+    for b in range(5):
+        x = [0] * 15
+        # block0 ell=a, block1 ell=b, block2 ell=0
+        x[0], x[1] = -a, a
+        x[5], x[6] = -b, b
+        y = coords(B3, [Fraction(x[i]) - P3[i] for i in range(15)])
+        S = stabilizer(E3, y)
+        so = [elem_order(m) for m in S]
+        out2.append(f"  class (l0+l1+l2, l1+2l2)=({(a + b) % 5},{b}): |Stab|={len(S)} order5={so.count(5)} orders={dict((o, so.count(o)) for o in sorted(set(so)))}")
+print("\n".join(out2))

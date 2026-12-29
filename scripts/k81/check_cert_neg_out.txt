@@ -1,0 +1,4 @@
+/tmp/bad1.json r 3 H relazioni 32 non valide 0 orbite discordi 12 -> FAIL
+/tmp/bad2.json r 0 G relazioni 90 non valide 0 orbite discordi 726 -> FAIL
+/tmp/bad3.json r 1 G relazioni 119 non valide 0 orbite discordi 16 -> FAIL
+QUALCHE FAIL

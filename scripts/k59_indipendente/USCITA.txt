@@ -1,0 +1,57 @@
+k59 - verifica indipendente V22 - USCITA PROVVISORIA (punti 1, 2, 4, 3b-preparazione) - 16/12/2026
+Cartella: scripts/k59_indipendente/  (codice scritto da zero; letto solo k59_DEFINIZIONI.md)
+Python python3; C con cc. Convenzione: perle in x = lam_i - i, filo x mod t,
+c_k = perle sul filo k meno vuoto, m_k = coppie (perla sopra, buco sotto) sul filo k.
+Controllata per ogni partizione enumerata: sum c = 0, |kappa| = (t/2)sum c^2 + sum k c_k,
+|lam| = |kappa| + t sum m_k, sum m_k = numero di uncini di lunghezza divisibile per t.
+Nuclei: cores.c enumera i vettori di carica; il numero di nuclei per ogni taglia 0..n coincide con i
+coefficienti di prod (1-q^{tk})^t/(1-q^k) (controllato per t=5 n<=124, t=7 n<=96, t=11 n<=116).
+Tempi: macchina condivisa (load ~25), wall-clock circa 2-3x il tempo CPU.
+
+PUNTO 1 - Fattorizzazione V = sum_j T_a(j) W_b(j)            ESITO: CONFERMA
+  Comando: python3 p1.py 25
+  Confronto ESATTO delle distribuzioni di s su Z/t (nell'anello di gruppo Z[Z_t], piu forte di V=0 in Z[omega]):
+  - t=5, n=24: 1575 partizioni, 60 nuclei, tutti i 625 a (a_0=0), TUTTI i 126 multinsiemi b: 0 discrepanze.
+  - t=7, n=47: 124754 partizioni, 903 nuclei, tutti i 117649 a, 25 multinsiemi b a caso (seme 59): 0 discrepanze.
+  Controllato anche, per nucleo: la distribuzione di b.m sulle partizioni con nucleo kappa e' uguale a W_b(j(kappa))
+  (0 discrepanze), il numero di partizioni per nucleo e' [y^j]P(y)^t, e l'insieme dei nuclei visti nelle
+  partizioni coincide con quello dei vettori di carica.  Tempo: 27 s.
+  In piu (punto 3b sotto): a t=11, n=116 il conteggio diretto in C di una coppia coincide classe per classe con
+  sum_j T_a(j) W_b(j); a t=11, n=72 coincide per 6 coppie (test_parts_vs_fact.py 72).
+
+PUNTO 2 - Simmetrie (i)-(iv) a t=11, n=116                   ESITO: CONFERMA
+  Comando: python3 p2.py 2026 200   (seme 2026, 200 forme a, u, k, b casuali)
+  449196 nuclei con |kappa|<=116, |kappa| = 6 mod 11; iota.c = |kappa| mod 11 per tutti.
+  Controlli esatti sulle distribuzioni T_a(j)[r]:
+  (i) T_{a+u1} = T_a: 0 fallimenti; (ii) T_{a+u iota}(j) = omega^{6u} T_a(j) per ogni j: 0 fallimenti;
+  (iii) T_a = T_{-rev(a)}: 0 fallimenti; (iv) V(ka,kb) = sigma_k V(a,b): 0 fallimenti; sum delle classi = p(116): ok.
+  Controlli negativi: shift 5u invece di 6u fallisce; rev(a) senza segno fallisce (i test non sono banali).
+  Tempo: 23 s.
+
+PUNTO 4 - Controlli noti                                      ESITO: CONFERMA
+  Comando: python3 zeros.py
+  Filtro in due primi P = 1 mod t (circa 2^27), poi conferma esatta (11/5/7 classi intere tutte uguali).
+  - t=5, n=124: 625 forme x 126 multinsiemi, 1165 nuclei: 2860 zeri (candidati modulari 2860). Atteso 2860. 0.8 s.
+  - t=7, n=96: 117649 forme x 1716 multinsiemi, 6930 nuclei: 79548 zeri (candidati 79548). Atteso 79548. 40 s.
+  (t=7, n=2301 non fatto: n=96 ammesso dal file.)
+
+PUNTO 3(b) - preparazione: enumeratore C delle partizioni     ESITO: PRONTO E PROVATO
+  Programma: parts.c  (cc -O3 -march=native -o parts parts.c)
+  Uso: ./parts t n pairsfile [lam1_lo lam1_hi] [dump]; pairsfile = righe di 2t interi a_0..a_{t-1} b_0..b_{t-1}
+  (fino a 64 coppie per passata; il range di lam_1 permette di dividere il lavoro su 2 processi).
+  Enumerazione ricorsiva con aggiornamento incrementale di cariche e taglie (O(1) per perla/buco),
+  conta le t classi di s per ogni coppia e il numero di partizioni con |lam| != |kappa| + t sum m (badsize).
+  Prove: python3 test_parts.py -> confronto partizione per partizione (c, m) e istogrammi di 8 coppie contro
+  l'enumeratore Python: t=5 n=24 (1575), t=7 n=30 (5604), t=11 n=40 (37338), casi limite n=1 e t=11 n=11: tutto uguale.
+  python3 test_parts_vs_fact.py 72 -> t=11 n=72 (5392783 partizioni): 6 coppie, enumerazione = fattorizzazione.
+  Tempo a n=116, una coppia (a=0 3 1 4 1 5 9 2 6 5 3, b=0 0 1 2 3 5 5 7 8 10 10):
+    ./parts 11 116 pair_timing.txt -> total 1188908248 badsize 0; classi
+    108080374 108081955 108083506 108084570 108082740 108079952 108080982 108083498 108084517 108082930 108083224
+    identiche alla previsione sum_j T_a(j) W_b(j) (timing_116.expected).  CPU 132 s, wall 346 s (macchina carica).
+  Pronto per le >=3 coppie zero dell'elenco (una sola passata per tutte le coppie).
+
+PUNTO 3(a) - IN ATTESA dell'elenco delle coppie zero e di N_ZERO.
+  Preparato e provato p3a.py: python3 p3a.py 59 [file_elenco]
+  Prova a vuoto (seme 59, 3000 forme a distinte, tutti i 352716 multinsiemi, primi 134217799 e 134217931):
+  0 candidati modulari, 0 zeri.  Tempo 119 s.  Quando arriva l'elenco: aggiungo le forme elencate e confronto
+  (stessi b per le stesse a, nessuno in piu, nessuno in meno); poi 3(b) con parts.c su >=3 coppie zero.

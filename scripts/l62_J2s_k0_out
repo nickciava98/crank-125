@@ -1,0 +1,239 @@
+k0 = 6 t = 7 coordinate D R0 = (0, 0, 0, 0, 0, 111, 1) 
+righe 1500 rango 243 forzato su R0: 1  matrank: Warning: increasing stack size to 16000000.
+  *** matrank: Warning: increasing stack size to 32000000.
+  *** matrank: Warning: increasing stack size to 64000000.
+  *** matrank: Warning: increasing stack size to 128000000.
+  *** _ZM_gauss_worker: Warning: increasing stack size to 256000000.
+k0 = 4 t = 7 coordinate D R0 = (0, 0, 0, 111, 1, 0, 0) 
+righe 1500 rango 238 forzato su R0: 1  matrank: Warning: increasing stack size to 16000000.
+  *** matrank: Warning: increasing stack size to 32000000.
+  *** matrank: Warning: increasing stack size to 64000000.
+  *** matrank: Warning: increasing stack size to 128000000.
+  *** _ZM_gauss_worker: Warning: increasing stack size to 256000000.
+k0 = 2 t = 7 coordinate D R0 = (0, 111, 1, 0, 0, 0, 0) 
+righe 1500 rango 238 forzato su R0: 1  matrank: Warning: increasing stack size to 16000000.
+  *** matrank: Warning: increasing stack size to 32000000.
+  *** matrank: Warning: increasing stack size to 64000000.
+  *** matrank: Warning: increasing stack size to 128000000.
+  *** _ZM_gauss_worker: Warning: increasing stack size to 256000000.
+k0 = 1 t = 7 coordinate D R0 = (111, 1, 0, 0, 0, 0, 0) 
+righe 1500 rango 240 forzato su R0: 1 00.
+  *** matrank: Warning: increasing stack size to 16000000.
+  *** matrank: Warning: increasing stack size to 32000000.
+  *** matrank: Warning: increasing stack size to 64000000.
+  *** matrank: Warning: increasing stack size to 128000000.
+  *** matrank: Warning: increasing stack size to 256000000.
+k0 = 3 t = 7 coordinate D R0 = (0, 0, 111, 1, 0, 0, 0) 
+righe 1500 rango 242 forzato su R0: 1  matrank: Warning: increasing stack size to 16000000.
+  *** matrank: Warning: increasing stack size to 32000000.
+  *** matrank: Warning: increasing stack size to 64000000.
+  *** matrank: Warning: increasing stack size to 128000000.
+  *** _ZM_gauss_worker: Warning: increasing stack size to 256000000.
+k0 = 5 t = 7 coordinate D R0 = (0, 0, 0, 0, 111, 1, 0) 
+righe 1500 rango 245 forzato su R0: 1 00.
+  *** matrank: Warning: increasing stack size to 16000000.
+  *** matrank: Warning: increasing stack size to 32000000.
+  *** matrank: Warning: increasing stack size to 64000000.
+  *** matrank: Warning: increasing stack size to 128000000.
+  *** matrank: Warning: increasing stack size to 256000000.
+k0 = 0 t = 7 coordinate D R0 = (1, 0, 0, 0, 0, 0, 111) 
+righe 1500 rango 247 forzato su R0: 1 00.
+  *** matrank: Warning: increasing stack size to 16000000.
+  *** matrank: Warning: increasing stack size to 32000000.
+  *** matrank: Warning: increasing stack size to 64000000.
+  *** matrank: Warning: increasing stack size to 128000000.
+  *** matrank: Warning: increasing stack size to 256000000.
+k0 = 1 t = 7 coordinate n R0 = (0, 0, 1, 0, 111, 0, 0) 
+righe 1500 rango 270 forzato su R0: 1 00.
+  *** matrank: Warning: increasing stack size to 16000000.
+  *** matrank: Warning: increasing stack size to 32000000.
+  *** matrank: Warning: increasing stack size to 64000000.
+  *** matrank: Warning: increasing stack size to 128000000.
+  *** matrank: Warning: increasing stack size to 256000000.
+k0 = 0 t = 7 coordinate n R0 = (0, 0, 0, 0, 1, 0, 111) 
+righe 1500 rango 275 forzato su R0: 1 00.
+  *** matrank: Warning: increasing stack size to 16000000.
+  *** matrank: Warning: increasing stack size to 32000000.
+  *** matrank: Warning: increasing stack size to 64000000.
+  *** matrank: Warning: increasing stack size to 128000000.
+  *** matrank: Warning: increasing stack size to 256000000.
+k0 = 6 t = 7 coordinate n R0 = (1, 1, 0, 0, 111, 0, 111) 
+righe 1500 rango 273 forzato su R0: 1 *** matrix: Warning: increasing stack size to 16000000.
+  *** matrank: Warning: increasing stack size to 16000000.
+  *** matrank: Warning: increasing stack size to 32000000.
+  *** matrank: Warning: increasing stack size to 64000000.
+  *** matrank: Warning: increasing stack size to 128000000.
+k0 = 5 t = 7 coordinate n R0 = (0, 0, 0, 1, 0, 111, 0) 
+righe 1500 rango 275 forzato su R0: 1 00.
+  *** matrank: Warning: increasing stack size to 16000000.
+  *** matrank: Warning: increasing stack size to 32000000.
+  *** matrank: Warning: increasing stack size to 64000000.
+  *** matrank: Warning: increasing stack size to 128000000.
+  *** matrank: Warning: increasing stack size to 256000000.
+k0 = 3 t = 7 coordinate n R0 = (1, 0, 1, 0, 0, 111, 111) 
+righe 1500 rango 271 forzato su R0: 1 00.
+  *** matrank: Warning: increasing stack size to 16000000.
+  *** matrank: Warning: increasing stack size to 32000000.
+  *** matrank: Warning: increasing stack size to 64000000.
+  *** matrank: Warning: increasing stack size to 128000000.
+  *** matrank: Warning: increasing stack size to 256000000.
+k0 = 2 t = 7 coordinate n R0 = (1, 0, 111, 0, 0, 0, 0) 
+righe 1500 rango 270 forzato su R0: 1 00.
+  *** matrank: Warning: increasing stack size to 16000000.
+  *** matrank: Warning: increasing stack size to 32000000.
+  *** matrank: Warning: increasing stack size to 64000000.
+  *** matrank: Warning: increasing stack size to 128000000.
+  *** matrank: Warning: increasing stack size to 256000000.
+k0 = 4 t = 7 coordinate n R0 = (0, 1, 0, 111, 0, 0, 0) 
+righe 1500 rango 266 forzato su R0: 1 *** matrix: Warning: increasing stack size to 16000000.
+  *** matrank: Warning: increasing stack size to 16000000.
+  *** matrank: Warning: increasing stack size to 32000000.
+  *** matrank: Warning: increasing stack size to 64000000.
+  *** matrank: Warning: increasing stack size to 128000000.
+k0 = 0 t = 11 coordinate D R0 = (1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 219) 
+righe 2000 rango 367 forzato su R0: 1 
+  *** matrank: Warning: increasing stack size to 64000000.
+  *** matrank: Warning: increasing stack size to 128000000.
+  *** matrank: Warning: increasing stack size to 256000000.
+  *** matrank: Warning: increasing stack size to 512000000.
+  *** matrank: Warning: increasing stack size to 1024000000.
+k0 = 1 t = 11 coordinate D R0 = (219, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0) 
+righe 2000 rango 371 forzato su R0: 1 trank: Warning: increasing stack size to 64000000.
+  *** matrank: Warning: increasing stack size to 128000000.
+  *** matrank: Warning: increasing stack size to 256000000.
+  *** matrank: Warning: increasing stack size to 512000000.
+  *** _ZM_gauss_worker: Warning: increasing stack size to 1024000000.
+k0 = 1 t = 11 coordinate n R0 = (1, 1, 0, 0, 0, 0, 0, 0, 219, 219, 0) 
+righe 2000 rango 408 forzato su R0: 1 trank: Warning: increasing stack size to 64000000.
+  *** matrank: Warning: increasing stack size to 128000000.
+  *** matrank: Warning: increasing stack size to 256000000.
+  *** matrank: Warning: increasing stack size to 512000000.
+  *** _ZM_gauss_worker: Warning: increasing stack size to 1024000000.
+k0 = 0 t = 11 coordinate n R0 = (0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 219) 
+righe 2000 rango 411 forzato su R0: 1 trank: Warning: increasing stack size to 64000000.
+  *** matrank: Warning: increasing stack size to 128000000.
+  *** matrank: Warning: increasing stack size to 256000000.
+  *** matrank: Warning: increasing stack size to 512000000.
+  *** _ZM_gauss_worker: Warning: increasing stack size to 1024000000.
+k0 = 3 t = 11 coordinate D R0 = (0, 0, 219, 1, 0, 0, 0, 0, 0, 0, 0) 
+righe 2000 rango 367 forzato su R0: 1 trank: Warning: increasing stack size to 64000000.
+  *** matrank: Warning: increasing stack size to 128000000.
+  *** matrank: Warning: increasing stack size to 256000000.
+  *** matrank: Warning: increasing stack size to 512000000.
+  *** _ZM_gauss_worker: Warning: increasing stack size to 1024000000.
+k0 = 2 t = 11 coordinate D R0 = (0, 219, 1, 0, 0, 0, 0, 0, 0, 0, 0) 
+righe 2000 rango 365 forzato su R0: 1 trank: Warning: increasing stack size to 64000000.
+  *** matrank: Warning: increasing stack size to 128000000.
+  *** matrank: Warning: increasing stack size to 256000000.
+  *** matrank: Warning: increasing stack size to 512000000.
+  *** _ZM_gauss_worker: Warning: increasing stack size to 1024000000.
+k0 = 2 t = 11 coordinate n R0 = (0, 0, 1, 0, 0, 0, 0, 219, 0, 0, 0) 
+righe 2000 rango 400 forzato su R0: 1 trank: Warning: increasing stack size to 64000000.
+  *** matrank: Warning: increasing stack size to 128000000.
+  *** matrank: Warning: increasing stack size to 256000000.
+  *** matrank: Warning: increasing stack size to 512000000.
+  *** _ZM_gauss_worker: Warning: increasing stack size to 1024000000.
+k0 = 3 t = 11 coordinate n R0 = (1, 0, 0, 1, 0, 0, 0, 0, 0, 219, 219) 
+righe 2000 rango 411 forzato su R0: 1 trank: Warning: increasing stack size to 64000000.
+  *** matrank: Warning: increasing stack size to 128000000.
+  *** matrank: Warning: increasing stack size to 256000000.
+  *** matrank: Warning: increasing stack size to 512000000.
+  *** _ZM_gauss_worker: Warning: increasing stack size to 1024000000.
+k0 = 5 t = 11 coordinate D R0 = (0, 0, 0, 0, 219, 1, 0, 0, 0, 0, 0) 
+righe 2000 rango 367 forzato su R0: 1 trank: Warning: increasing stack size to 64000000.
+  *** matrank: Warning: increasing stack size to 128000000.
+  *** matrank: Warning: increasing stack size to 256000000.
+  *** matrank: Warning: increasing stack size to 512000000.
+  *** _ZM_gauss_worker: Warning: increasing stack size to 1024000000.
+k0 = 4 t = 11 coordinate D R0 = (0, 0, 0, 219, 1, 0, 0, 0, 0, 0, 0) 
+righe 2000 rango 371 forzato su R0: 1 trank: Warning: increasing stack size to 64000000.
+  *** matrank: Warning: increasing stack size to 128000000.
+  *** matrank: Warning: increasing stack size to 256000000.
+  *** matrank: Warning: increasing stack size to 512000000.
+  *** _ZM_gauss_worker: Warning: increasing stack size to 1024000000.
+k0 = 4 t = 11 coordinate n R0 = (0, 1, 0, 0, 0, 0, 219, 0, 0, 0, 0) 
+righe 2000 rango 408 forzato su R0: 1 trank: Warning: increasing stack size to 64000000.
+  *** matrank: Warning: increasing stack size to 128000000.
+  *** matrank: Warning: increasing stack size to 256000000.
+  *** matrank: Warning: increasing stack size to 512000000.
+  *** _ZM_gauss_worker: Warning: increasing stack size to 1024000000.
+k0 = 5 t = 11 coordinate n R0 = (1, 0, 1, 0, 0, 0, 0, 0, 219, 0, 219) 
+righe 2000 rango 410 forzato su R0: 1 trank: Warning: increasing stack size to 64000000.
+  *** matrank: Warning: increasing stack size to 128000000.
+  *** matrank: Warning: increasing stack size to 256000000.
+  *** matrank: Warning: increasing stack size to 512000000.
+  *** _ZM_gauss_worker: Warning: increasing stack size to 1024000000.
+k0 = 6 t = 11 coordinate D R0 = (0, 0, 0, 0, 0, 219, 1, 0, 0, 0, 0) 
+righe 2000 rango 365 forzato su R0: 1 trank: Warning: increasing stack size to 64000000.
+  *** matrank: Warning: increasing stack size to 128000000.
+  *** matrank: Warning: increasing stack size to 256000000.
+  *** matrank: Warning: increasing stack size to 512000000.
+  *** _ZM_gauss_worker: Warning: increasing stack size to 1024000000.
+k0 = 7 t = 11 coordinate D R0 = (0, 0, 0, 0, 0, 0, 219, 1, 0, 0, 0) 
+righe 2000 rango 366 forzato su R0: 1 
+  *** matrank: Warning: increasing stack size to 64000000.
+  *** matrank: Warning: increasing stack size to 128000000.
+  *** matrank: Warning: increasing stack size to 256000000.
+  *** matrank: Warning: increasing stack size to 512000000.
+  *** matrank: Warning: increasing stack size to 1024000000.
+k0 = 7 t = 11 coordinate n R0 = (1, 1, 0, 0, 0, 0, 0, 219, 0, 0, 219) 
+righe 2000 rango 411 forzato su R0: 1 trank: Warning: increasing stack size to 64000000.
+  *** matrank: Warning: increasing stack size to 128000000.
+  *** matrank: Warning: increasing stack size to 256000000.
+  *** matrank: Warning: increasing stack size to 512000000.
+  *** _ZM_gauss_worker: Warning: increasing stack size to 1024000000.
+k0 = 6 t = 11 coordinate n R0 = (0, 0, 0, 0, 1, 0, 0, 0, 0, 219, 0) 
+righe 2000 rango 401 forzato su R0: 1 trank: Warning: increasing stack size to 64000000.
+  *** matrank: Warning: increasing stack size to 128000000.
+  *** matrank: Warning: increasing stack size to 256000000.
+  *** matrank: Warning: increasing stack size to 512000000.
+  *** _ZM_gauss_worker: Warning: increasing stack size to 1024000000.
+k0 = 9 t = 11 coordinate D R0 = (0, 0, 0, 0, 0, 0, 0, 0, 219, 1, 0) 
+righe 2000 rango 371 forzato su R0: 1 trank: Warning: increasing stack size to 64000000.
+  *** matrank: Warning: increasing stack size to 128000000.
+  *** matrank: Warning: increasing stack size to 256000000.
+  *** matrank: Warning: increasing stack size to 512000000.
+  *** _ZM_gauss_worker: Warning: increasing stack size to 1024000000.
+k0 = 8 t = 11 coordinate D R0 = (0, 0, 0, 0, 0, 0, 0, 219, 1, 0, 0) 
+righe 2000 rango 366 forzato su R0: 1 trank: Warning: increasing stack size to 64000000.
+  *** matrank: Warning: increasing stack size to 128000000.
+  *** matrank: Warning: increasing stack size to 256000000.
+  *** matrank: Warning: increasing stack size to 512000000.
+  *** _ZM_gauss_worker: Warning: increasing stack size to 1024000000.
+k0 = 9 t = 11 coordinate n R0 = (0, 1, 1, 0, 0, 0, 0, 0, 0, 219, 219) 
+righe 2000 rango 408 forzato su R0: 1 trank: Warning: increasing stack size to 64000000.
+  *** matrank: Warning: increasing stack size to 128000000.
+  *** matrank: Warning: increasing stack size to 256000000.
+  *** matrank: Warning: increasing stack size to 512000000.
+  *** _ZM_gauss_worker: Warning: increasing stack size to 1024000000.
+k0 = 8 t = 11 coordinate n R0 = (0, 0, 0, 1, 0, 0, 0, 0, 219, 0, 0) 
+righe 2000 rango 403 forzato su R0: 1 trank: Warning: increasing stack size to 64000000.
+  *** matrank: Warning: increasing stack size to 128000000.
+  *** matrank: Warning: increasing stack size to 256000000.
+  *** matrank: Warning: increasing stack size to 512000000.
+  *** _ZM_gauss_worker: Warning: increasing stack size to 1024000000.
+k0 = 10 t = 11 coordinate D R0 = (0, 0, 0, 0, 0, 0, 0, 0, 0, 219, 1) 
+righe 2000 rango 364 forzato su R0: 1 trank: Warning: increasing stack size to 64000000.
+  *** matrank: Warning: increasing stack size to 128000000.
+  *** matrank: Warning: increasing stack size to 256000000.
+  *** matrank: Warning: increasing stack size to 512000000.
+  *** _ZM_gauss_worker: Warning: increasing stack size to 1024000000.
+k0 = 10 t = 11 coordinate n R0 = (1, 0, 0, 0, 0, 219, 0, 0, 0, 0, 0) 
+righe 2000 rango 404 forzato su R0: 1 trank: Warning: increasing stack size to 64000000.
+  *** matrank: Warning: increasing stack size to 128000000.
+  *** matrank: Warning: increasing stack size to 256000000.
+  *** matrank: Warning: increasing stack size to 512000000.
+  *** _ZM_gauss_worker: Warning: increasing stack size to 1024000000.
+k0 = 3 t = 7 coordinate n R0 = (2, 0, 1, 0, 0, 111, 111) (CONTROLLO)
+righe 1500 rango 271 forzato su R0: 0 00.
+  *** matrank: Warning: increasing stack size to 16000000.
+  *** matrank: Warning: increasing stack size to 32000000.
+  *** matrank: Warning: increasing stack size to 64000000.
+  *** matrank: Warning: increasing stack size to 128000000.
+  *** matrank: Warning: increasing stack size to 256000000.
+k0 = 5 t = 11 coordinate n R0 = (2, 0, 1, 0, 0, 0, 0, 0, 219, 0, 219) (CONTROLLO)
+righe 2000 rango 410 forzato su R0: 0 trank: Warning: increasing stack size to 64000000.
+  *** matrank: Warning: increasing stack size to 128000000.
+  *** matrank: Warning: increasing stack size to 256000000.
+  *** matrank: Warning: increasing stack size to 512000000.
+  *** _ZM_gauss_worker: Warning: increasing stack size to 1024000000.

@@ -1,0 +1,4 @@
+24 parole a 2 finestre 18000 = 25 * formula: True | per g, mod 5: [2, 4, 1, 3]
+49 parole a 2 finestre 40186125 = 25 * formula: True | per g, mod 5: [2, 4, 1, 3, 0, 2, 4, 1, 3]
+74 parole a 2 finestre 34410804750 = 25 * formula: True | per g, mod 5: [2, 4, 1, 3, 0, 2, 4, 1, 3, 0]
+124 parole a 2 finestre 9728128478790000 = 25 * formula: True | per g, mod 5: [2, 4, 1, 3, 0, 2, 4, 1, 3, 0]

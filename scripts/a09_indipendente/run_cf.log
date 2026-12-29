@@ -1,0 +1,5 @@
+(c) n=49 cells_with_ordered=1639 (1-block 1638, 2-block 1) max_ordered 1-block=1575 (m=3001) 2-block=109302 (m=225150025) max_ratio=0.524825 cells_over_m=0 ordered_total=173525
+(c) n=74 cells_with_ordered=56082 (1-block 47105, 2-block 8977) max_ordered 1-block=1575 (m=3001) 2-block=104794 (m=225150025) max_ratio=0.524825 cells_over_m=0 ordered_total=7089500
+(f) cells_with_ordered=1639 negative_comp=0 sum|C| over them=5751641575 rest=6834627450 rest%25=0
+(f) sum of Comp over cells with ordered, per residue: [230058722, 230058722, 230058722, 230058722, 230058722, 230058722, 230058722, 230058722, 230058722, 230058722, 230058722, 230058722, 230058722, 230058722, 230058722, 230058722, 230058722, 230058722, 230058722, 230058722, 230058722, 230058722, 230058722, 230058722, 230058722]
+(f) class per residue on E_49: [503443820] target (F50-p49)/25 = 503443820.0

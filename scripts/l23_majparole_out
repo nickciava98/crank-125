@@ -1,0 +1,10 @@
+c = 1 n = 9 |E| = 25 nulle: 5135 vive: 5135
+c = 1 n = 14 |E| = 475 nulle: 95 vive: 0
+c = 1 n = 19 |E| = 6275 nulle: 5 vive: 0
+c = 1 n = 24 |E| = 73450 nulle: 0 vive: 0
+c = 1 n = 29 |E| = 827475 nulle: 15 vive: 0
+c = 2 n = 9 |E| = 25 nulle: 5135 vive: 5135
+c = 2 n = 14 |E| = 475 nulle: 95 vive: 0
+c = 2 n = 19 |E| = 6275 nulle: 5 vive: 0
+c = 2 n = 24 |E| = 73450 nulle: 0 vive: 0
+c = 2 n = 29 |E| = 827475 nulle: 5 vive: 0

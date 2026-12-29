@@ -1,0 +1,12 @@
+t = 7 coordinate n R0 = (0, 0, 0, 0, 1, 0, 111) 
+righe 1500 rango 275 forzato su R0: 1
+t = 7 coordinate D R0 = (1, 0, 0, 0, 0, 0, 111) 
+righe 1500 rango 247 forzato su R0: 1
+t = 7 coordinate n R0 = (1, 0, 0, 0, 1, 0, 111) (CONTROLLO)
+righe 1500 rango 275 forzato su R0: 0
+t = 11 coordinate n R0 = (0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 219) 
+righe 2000 rango 411 forzato su R0: 1
+t = 11 coordinate D R0 = (1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 219) 
+righe 2000 rango 367 forzato su R0: 1 
+t = 11 coordinate D R0 = (2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 219) (CONTROLLO)
+righe 2000 rango 367 forzato su R0: 0 

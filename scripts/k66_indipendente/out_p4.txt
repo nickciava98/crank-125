@@ -1,0 +1,3 @@
+(a) discordanze somma diretta vs [q^K]V*P, K<=40, 16 coppie: []
+[q^K]V*C != 0 per K = 2,3,4 mod 5 (K<=40): []
+[q^K]V*C != 0 per K = 0,1 mod 5: numero di coppie per K: {0: 16, 1: 16, 5: 16, 6: 16, 10: 16, 11: 16, 15: 16, 16: 16, 20: 16, 21: 16, 25: 16, 26: 16, 30: 16, 31: 16, 35: 16, 36: 16, 40: 16}

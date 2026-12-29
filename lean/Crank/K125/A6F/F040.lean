@@ -1,0 +1,3 @@
+import CrankSix.A6Facts
+/-! K125, automata with 6 states: `native_decide` on the facts of the transition codes 1741425880..1784961526. -/
+theorem Crank.K125.A6F.f040 : CrankFast.A6Norm.factsRange6 1741425880 43535647 = true := by native_decide

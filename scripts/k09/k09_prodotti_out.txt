@@ -1,0 +1,20 @@
+t^a = 11^2, N = 116, |j| <= 3, |e| <= 3: 59710 products
+  root of order 11 (P = 2147483647): 4 products with D(g) = 0 mod P
+  root of order 121 (P = 2147482591): 0 products with D(g) = 0 mod P
+left after the screen: 0 []
+t^a = 5^4, N = 599, |j| <= 3, |e| <= 3: 59710 products
+  root of order 5 (P = 2147483171): 146 products with D(g) = 0 mod P
+  root of order 25 (P = 2147482951): 0 products with D(g) = 0 mod P
+left after the screen: 0 []
+t^a = 11^3, N = 721, |j| <= 3, |e| <= 3: 59710 products
+  root of order 11 (P = 2147483647): 4 products with D(g) = 0 mod P
+  root of order 121 (P = 2147482591): 0 products with D(g) = 0 mod P
+left after the screen: 0 []
+t^a = 7^4, N = 2301, |j| <= 2, |e| <= 3: 1420 products
+  root of order 7 (P = 2147483647): 3 products with D(g) = 0 mod P
+  root of order 49 (P = 2147479489): 0 products with D(g) = 0 mod P
+left after the screen: 0 []
+t^a = 5^5, N = 2474, |j| <= 2, |e| <= 3: 1420 products
+  root of order 5 (P = 2147483171): 4 products with D(g) = 0 mod P
+  root of order 25 (P = 2147482951): 0 products with D(g) = 0 mod P
+left after the screen: 0 []

@@ -1,0 +1,2 @@
+g(t)/5 ≡ σ3(t) mod 5 per 5∤t, t ≤ 600: discordanze 0 []
+p5(t)/5 ≡ σ3(t) mod 5: discordanze 389 (atteso: no, p5 = g * 1/E5)

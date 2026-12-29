@@ -1,0 +1,3 @@
+n=24: iniettiva su ogni cella True; immagine = A_b ⊔ B su ogni cella True; |A_b| = [62, 62, 62, 62, 62], |B| = 1
+n=49: iniettiva su ogni cella True; immagine = A_b ⊔ B su ogni cella True; |A_b| = [6434, 6434, 6434, 6434, 6434], |B| = 507
+controllo negativo (e = 0) a n = 24: la mappa B esce dalle classi di crank (rifiutata)

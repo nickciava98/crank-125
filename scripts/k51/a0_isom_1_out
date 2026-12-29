@@ -1,0 +1,3 @@
+r=1: |Aut(L'')| = 1920000000 (= 2^13 3^1 5^7 ...), generatori 12
+r=1: parole 2000, elementi di ordine 5 provati 1486, con traslazione intera 0, con statistica lineare 0
+r=1: orbita del centro mod L'': 1875000; |S| = |Aut|/orbita = 1024.0

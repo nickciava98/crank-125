@@ -1,0 +1,19 @@
+t=11: progressione mod t² = 116 (n = 121K + 116), N = 11K + 10, n = 11N + 6
+K=  0 n=  116 N=  10  v(p(n))=2  |A0| mod t=7  |R1| mod t=7  v(|A0|)=0 v(|R1|)=0  3p/t² mod t=4
+K=  1 n=  237 N=  21  v(p(n))=2  |A0| mod t=3  |R1| mod t=3  v(|A0|)=0 v(|R1|)=0  3p/t² mod t=2
+K=  2 n=  358 N=  32  v(p(n))=2  |A0| mod t=7  |R1| mod t=7  v(|A0|)=0 v(|R1|)=0  3p/t² mod t=5
+K=  3 n=  479 N=  43  v(p(n))=2  |A0| mod t=6  |R1| mod t=6  v(|A0|)=0 v(|R1|)=0  3p/t² mod t=6
+K=  4 n=  600 N=  54  v(p(n))=2  |A0| mod t=9  |R1| mod t=9  v(|A0|)=0 v(|R1|)=0  3p/t² mod t=3
+K=  5 n=  721 N=  65  v(p(n))=3  |A0| mod t=10  |R1| mod t=10  v(|A0|)=0 v(|R1|)=0  3p/t² mod t=0
+K=  6 n=  842 N=  76  v(p(n))=2  |A0| mod t=6  |R1| mod t=6  v(|A0|)=0 v(|R1|)=0  3p/t² mod t=10
+K=  7 n=  963 N=  87  v(p(n))=2  |A0| mod t=3  |R1| mod t=3  v(|A0|)=0 v(|R1|)=0  3p/t² mod t=8
+K=  8 n= 1084 N=  98  v(p(n))=2  |A0| mod t=0  |R1| mod t=0  v(|A0|)=1 v(|R1|)=1  3p/t² mod t=8
+K=  9 n= 1205 N= 109  v(p(n))=2  |A0| mod t=7  |R1| mod t=7  v(|A0|)=0 v(|R1|)=0  3p/t² mod t=1
+K= 10 n= 1326 N= 120  v(p(n))=2  |A0| mod t=0  |R1| mod t=0  v(|A0|)=1 v(|R1|)=1  3p/t² mod t=3
+K= 11 n= 1447 N= 131  v(p(n))=2  |A0| mod t=3  |R1| mod t=3  v(|A0|)=0 v(|R1|)=0  3p/t² mod t=5
+K= 12 n= 1568 N= 142  v(p(n))=2  |A0| mod t=4  |R1| mod t=4  v(|A0|)=0 v(|R1|)=0  3p/t² mod t=2
+K= 13 n= 1689 N= 153  v(p(n))=2  |A0| mod t=0  |R1| mod t=0  v(|A0|)=1 v(|R1|)=1  3p/t² mod t=3
+K= 14 n= 1810 N= 164  v(p(n))=2  |A0| mod t=9  |R1| mod t=9  v(|A0|)=0 v(|R1|)=0  3p/t² mod t=3
+K= 15 n= 1931 N= 175  v(p(n))=2  |A0| mod t=2  |R1| mod t=2  v(|A0|)=0 v(|R1|)=0  3p/t² mod t=2
+K= 16 n= 2052 N= 186  v(p(n))=3  |A0| mod t=10  |R1| mod t=10  v(|A0|)=0 v(|R1|)=0  3p/t² mod t=0
+K= 17 n= 2173 N= 197  v(p(n))=2  |A0| mod t=2  |R1| mod t=2  v(|A0|)=0 v(|R1|)=0  3p/t² mod t=3

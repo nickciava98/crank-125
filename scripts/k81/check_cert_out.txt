@@ -1,0 +1,9 @@
+cert_r0H.json r 0 H relazioni 90 non valide 0 orbite discordi 0 -> PASS
+cert_r0G.json r 0 G relazioni 96 non valide 0 orbite discordi 0 -> PASS
+cert_r1H.json r 1 H relazioni 0 non valide 0 orbite discordi 0 -> PASS
+cert_r1G.json r 1 G relazioni 120 non valide 0 orbite discordi 0 -> PASS
+cert_r2H.json r 2 H relazioni 60 non valide 0 orbite discordi 0 -> PASS
+cert_r2G.json r 2 G relazioni 60 non valide 0 orbite discordi 0 -> PASS
+cert_r3H.json r 3 H relazioni 32 non valide 0 orbite discordi 0 -> PASS
+cert_r3G.json r 3 G relazioni 0 non valide 0 orbite discordi 0 -> PASS
+TUTTI PASS

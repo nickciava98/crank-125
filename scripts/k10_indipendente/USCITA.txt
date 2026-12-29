@@ -1,0 +1,14 @@
+Verifica indipendente giro 125 (12/12/2026) - codice in questa cartella, scritto da zero.
+V1 CONFERMATO: p(n) mod 125 fino a 60000 (pentagonale): residui con 125|p(125k+r) = {74,99,124}; per c(n)=F(n+1)-p(n) solo r=124.  [v1.py]
+V2(a) CONFERMATO: enumeratore C (v2enum.c, validato contro ref.py a n=24,49), DFT su F_5^10 mod 2 primi + verifica esatta dei candidati.
+  n=124: p=2841940500, 28 vettori esatti = 7 rette, identiche a quelle dichiarate. n=49: 7 rette (stesse). n=24: 9 rette (le 7 + len+2durfee+4omega+3distinct+3BG+odd+2nlam+2sumsq, len+lam1+3durfee+2omega+distinct+3BG+3odd+3nlam+3sumsq).
+V2(b): metodo = per ogni retta, sollevamento L (coord. 0..4) e tutti i b in F_5^10 via istogramma (u1=floor((L.X mod 25)/5), X mod 5) e DFT mod primo per ogni classe u0 (filtro rigoroso: non zero mod P => non zero).
+  n=24: 0 sollevamenti equidistribuiti mod 25 su tutte le 9 rette. n=49: 0 su tutte le 7 rette. n=124: 0 su tutte le 7 rette (5^10 b per retta, 0 candidati mod P) => V2(b) CONFERMATO.
+V3 CONFERMATO: ricorrenza n f_n = sum b_k f_{n-k}, valutata in zeta_25^t (t=1,5) mod 2 primi P=1 mod 25 per tutti i 59710 e, N=74,99,124.
+  D_e(zeta_25) != 0 mod P per ogni e e ogni N => nessuno equidistribuito mod 25 (rigoroso). Mod 5: 146 candidati a N=74,99,124; a N=124 i 146 verificati esattamente in interi (classi tutte = p(124)/5); 300 non-candidati campione: 0. Crank di Dyson (0,0,1,-1,1,0,0): equidistribuito mod 5, non mod 25. Spot-check esatto mod 25 (20 e, N=74 e 124): coerente col C.
+V4 CONFERMATO: DP esatta su W_n (interi Python) meno parole ordinate (DP a blocchi t non decrescenti), istogramma dei conteggi di transizione mod 5 + stato finale, test di tutti i 5^6 (a,f) per i 16 delta.
+  n=124: |W|=F(125)=59425114757512643212875125, ordinate=2841940500=p(124), 0 soluzioni mod 5 per ogni delta (s=1 incluso come delta con stato 1 irraggiungibile).
+  n=9: |E|=25, soluzioni solo per delta=[[1,1],[1,0]] (delta[q][x-1]), esattamente 500 coppie (a,f) mod 5.
+V5 CONFERMATO: n=24 forza bruta su 1575 partizioni con la regola dell'abaco: |lam|=|c|+5sum m verificata; istogramma (c,m) = modello core x prod p(m_r) (vale anche a n=49).
+  (a) mod 5, (a, multinsieme b): 2860 a n=24 (forza bruta su tutti i b in F_5^5; invarianza per permutazione verificata) e 2860 a n=124 (modello, 1165 5-core).
+  (b) mod 25: 480000 a n=24 e 480000 a n=124, tutti con a = 0 mod 5 (filtro mod-5 rigoroso, test mod 2 primi, poi verifica esatta intera della distribuzione su Z/25).

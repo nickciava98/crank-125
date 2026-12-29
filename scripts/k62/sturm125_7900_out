@@ -1,0 +1,19 @@
+nuclei: taglie <= 39504, discordanze con la formula di a5: 0
+P calcolato (M <= 7900)
+α=1 j=1: K <= 7900 con K ≡ 2,3,4: prima discordanza -1; K con W non nullo 4740
+α=1 j=2: K <= 7900 con K ≡ 2,3,4: prima discordanza -1; K con W non nullo 4740
+α=1 j=3: K <= 7900 con K ≡ 2,3,4: prima discordanza -1; K con W non nullo 4740
+α=1 j=4: K <= 7900 con K ≡ 2,3,4: prima discordanza -1; K con W non nullo 4740
+α=2 j=1: K <= 7900 con K ≡ 2,3,4: prima discordanza -1; K con W non nullo 4740
+α=2 j=2: K <= 7900 con K ≡ 2,3,4: prima discordanza -1; K con W non nullo 4740
+α=2 j=3: K <= 7900 con K ≡ 2,3,4: prima discordanza -1; K con W non nullo 4740
+α=2 j=4: K <= 7900 con K ≡ 2,3,4: prima discordanza -1; K con W non nullo 4740
+α=3 j=1: K <= 7900 con K ≡ 2,3,4: prima discordanza -1; K con W non nullo 4740
+α=3 j=2: K <= 7900 con K ≡ 2,3,4: prima discordanza -1; K con W non nullo 4740
+α=3 j=3: K <= 7900 con K ≡ 2,3,4: prima discordanza -1; K con W non nullo 4740
+α=3 j=4: K <= 7900 con K ≡ 2,3,4: prima discordanza -1; K con W non nullo 4740
+α=4 j=1: K <= 7900 con K ≡ 2,3,4: prima discordanza -1; K con W non nullo 4740
+α=4 j=2: K <= 7900 con K ≡ 2,3,4: prima discordanza -1; K con W non nullo 4740
+α=4 j=3: K <= 7900 con K ≡ 2,3,4: prima discordanza -1; K con W non nullo 4740
+α=4 j=4: K <= 7900 con K ≡ 2,3,4: prima discordanza -1; K con W non nullo 4740
+TOTALE discordanze: 0; controllo con F (K <= 200): bersagli falliti 0, non bersagli costanti 0

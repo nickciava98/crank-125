@@ -1,0 +1,5 @@
+n = 99: nuclei per w [75, 100, 35, 80, 55, 50, 30, 60, 30, 60, 25, 35, 25, 30, 10, 25, 15, 10, 5, 5], totale 760
+controllo legge: 169229875 p(n) = 169229875 OK
+livello 5: 87700 zeri su 5^9, 723 canonici (0.5 s)
+livello 25: 94000 zeri canonici in F_P1 (129.6 s)
+livello 125 su 4 zeri di livello 25: 1406250 sollevamenti canonici, 0 zeri in F_P1, 0 anche in F_P2 (44.4 s)

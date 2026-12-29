@@ -1,0 +1,11 @@
+n=6: 11 coppie (nucleo, peso), peso totale 11 = p(6)
+n=17: 187 coppie (nucleo, peso), peso totale 297 = p(17)
+n=28: 1122 coppie (nucleo, peso), peso totale 3718 = p(28)
+p(n) = sum nuclei11(n-11s)*N11(s) verificata n<=30
+matrice r-vettori dei nuclei di 6: rango 11, nucleo destro dim 0
+permutazioni normalizzate compatibili con l'immagine di R: 362880 su 362880
+classi (mod scalari e +b(1..1)) equidistribuite su 6, 17, 28: 1
+  rappresentante normalizzato: [9, 5, 10, 4, 4, 1, 6, 3, 3, 8, 2]
+GKS mod 11: [0, 5, 7, 9, 9, 10, 1, 2, 2, 4, 6]  equi 6/17/28: True True True
+GKS nella classe di: [([9, 5, 10, 4, 4, 1, 6, 3, 3, 8, 2], 7, 3)]
+numero totale di u in F_11^11 soluzioni: 110

@@ -1,0 +1,16 @@
+#!/usr/bin/env python3
+# launcher: run <dir-relative-to-ricerca-crank>/<name> [args]  -> runs <name>.py (or .gp with gp)
+import os, subprocess, sys, types
+base = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+target = os.path.join(base, sys.argv[1])
+if os.path.exists(target + ".gp"):
+    sys.exit(subprocess.call(["gp", "-q", "-s", "2000000000", target + ".gp"]))
+path = target + ".py"
+os.chdir(os.path.dirname(path))
+sys.path.insert(0, os.path.dirname(path))
+sys.argv = [path] + sys.argv[2:]
+mod = types.ModuleType("__main__")
+mod.__file__ = path
+mod.__builtins__ = __builtins__
+sys.modules["__main__"] = mod
+exec(compile(open(path).read(), path, "exec"), mod.__dict__)

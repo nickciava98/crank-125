@@ -1,0 +1,5 @@
+t = 5 z(t) = 5 | l con t | F(l+1): tutti l+1 multipli di z: True | finestra minima z-1 = 4 contro r_t = 4 : d_t = 0
+t = 7 z(t) = 8 | l con t | F(l+1): tutti l+1 multipli di z: True | finestra minima z-1 = 7 contro r_t = 5 : d_t = 2
+t = 11 z(t) = 10 | l con t | F(l+1): tutti l+1 multipli di z: True | finestra minima z-1 = 9 contro r_t = 6 : d_t = 3
+t = 7 a_t(t i + r) per i = 0.. 15 : [7, 28, 49, 133, 147, 245, 294, 516, 439, 669] ... tutti > 0: True
+t = 11 a_t(t i + r) per i = 0.. 12 : [11, 176, 935, 2749, 7153, 13237, 23316, 32300, 45324, 49759] ... tutti > 0: True

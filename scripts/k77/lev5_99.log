@@ -1,0 +1,20 @@
+tables: 32, sum of table 0 = 169229875
+n=99 zeros=23 ms_tables=1340427 ms_fft=205316
+     1545.76 real      1219.70 user         4.18 sys
+          2843394048  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              173697  page reclaims
+                   7  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   1  voluntary context switches
+              976523  involuntary context switches
+      13641390088557  instructions retired
+       3954571399921  cycles elapsed
+          2818853816  peak memory footprint

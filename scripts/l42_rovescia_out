@@ -1,0 +1,5 @@
+n = 9 classi uguali per: [] {'K/min': [8, 6, 6, 4, 6], 'crank/min': [7, 6, 5, 6, 6], 'rank/min': [6, 7, 6, 5, 6], 'kappa/min': [7, 6, 7, 5, 5]}
+n = 14 classi uguali per: [] {'K/min': [30, 26, 29, 23, 27], 'crank/min': [25, 30, 26, 29, 25], 'rank/min': [27, 30, 27, 27, 24], 'kappa/min': [28, 29, 28, 25, 25]}
+n = 19 classi uguali per: [] {'K/min': [106, 97, 99, 90, 98], 'crank/min': [94, 95, 104, 103, 94], 'rank/min': [98, 100, 99, 96, 97], 'kappa/min': [99, 100, 101, 95, 95]}
+n = 24 classi uguali per: [] {'K/min': [329, 314, 316, 301, 315], 'crank/min': [306, 316, 317, 325, 311], 'rank/min': [316, 319, 315, 314, 311], 'kappa/min': [315, 317, 318, 311, 314]}
+n = 29 classi uguali per: [] {'K/min': [936, 911, 913, 892, 913], 'crank/min': [906, 905, 924, 928, 902], 'rank/min': [915, 916, 912, 909, 913], 'kappa/min': [916, 914, 914, 906, 915]}

@@ -1,0 +1,14 @@
+parole = formula per N <= 20: O = p, H = 1 + somma p, |W| = F(N+1)
+H(23), H(24), H(7), H(13), O(24) = 3507 4509 20 196 1575  c = 8016
+passo 24, Fibonacci e disuguaglianza q>=2: ok
+Lemma G: T*H(N) <= F(N+1) per 48 <= N < 1400 con T = floor(11(N+1)/10)
+t=5 a=1 z=5 T=5 T|F(z)=True un blocco False due blocchi False T*O/F = 5 T*H*O/F^2 = 5
+t=5 a=2 z=25 T=25 T|F(z)=True un blocco True due blocchi True T*O/F = 0.525 T*H*O/F^2 = 0.0315
+t=5 a=3 z=125 T=125 T|F(z)=True un blocco True due blocchi True T*O/F = 5.98e-15 T*H*O/F^2 = 2.17e-30
+t=5 a=4 z=625 T=625 T|F(z)=True un blocco True due blocchi True T*O/F = 5.16e-104 T*H*O/F^2 = 7.81e-209
+t=7 a=1 z=8 T=7 T|F(z)=True un blocco False due blocchi False T*O/F = 5 T*H*O/F^2 = 4.76
+t=7 a=2 z=56 T=49 T|F(z)=True un blocco True due blocchi True T*O/F = 9.79e-05 T*H*O/F^2 = 9.31e-10
+t=7 a=3 z=392 T=343 T|F(z)=True un blocco True due blocchi True T*O/F = 3.52e-61 T*H*O/F^2 = 5.18e-123
+t=11 a=1 z=10 T=11 T|F(z)=True un blocco False due blocchi False T*O/F = 6 T*H*O/F^2 = 5.02
+t=11 a=2 z=110 T=121 T|F(z)=True un blocco True due blocchi True T*O/F = 1.51e-12 T*H*O/F^2 = 1.32e-25
+t=11 a=3 z=1210 T=1331 T|F(z)=True un blocco True due blocchi True T*O/F = 2.54e-215 T*H*O/F^2 = 0

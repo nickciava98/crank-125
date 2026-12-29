@@ -1,0 +1,52 @@
+ 1 r4   1,1,1,1;0,1,2,3;0,0,1,4: classi di A0 con nodi di X' 100, escluse per conteggio 52; NON escluse: [(0, 0, 2), (0, 1, 2), (0, 1, 3), (0, 2, 1), (0, 2, 3), (0, 3, 1)]
+ 2 r4   1,1,1,1;0,1,2,3;0,0,1,1: classi di A0 con nodi di X' 125, escluse per conteggio 125
+ 3 r4   1,1,1,1;0,1,2,3;0,0,1,3: classi di A0 con nodi di X' 125, escluse per conteggio 125
+ 4 r5   1,1,1,1,1;0,1,2,3,4;0,0,1,0,0: classi di A0 con nodi di X' 16, escluse per conteggio 16
+ 5 r5   1,1,1,1,1;0,1,2,3,4;0,0,1,3,4: classi di A0 con nodi di X' 20, escluse per conteggio 14; NON escluse: [(1, 0, 2), (1, 0, 4), (2, 0, 3), (3, 0, 1), (4, 0, 0), (4, 0, 2)]
+ 6 r5   1,1,1,1,1;0,1,2,3,4;0,0,0,1,3: classi di A0 con nodi di X' 20, escluse per conteggio 16; NON escluse: [(1, 0, 1), (1, 0, 2), (4, 0, 0), (4, 0, 1)]
+ 7 r5   1,1,1,1,1;0,1,2,3,4;0,0,1,1,3: classi di A0 con nodi di X' 20, escluse per conteggio 16; NON escluse: [(1, 0, 2), (2, 0, 1), (3, 0, 4), (4, 0, 3)]
+ 8 r5   1,1,1,1,1;0,1,2,3,4;0,0,1,3,1: classi di A0 con nodi di X' 20, escluse per conteggio 20
+ 9 r5   1,1,1,1,1;0,1,2,3,4;0,0,0,1,3;0,0,1,0,0: classi di A0 con nodi di X' 64, escluse per conteggio 30; NON escluse: [(1, 0, 0, 2), (1, 0, 1, 0), (1, 0, 1, 1), (1, 0, 2, 3), (1, 0, 3, 0), (1, 0, 3, 3)]
+10 r5   1,1,1,1,1;0,1,2,3,4;0,0,0,1,1;0,0,1,0,0: classi di A0 con nodi di X' 80, escluse per conteggio 80
+11 r5   1,1,1,1,1;0,1,2,3,4;0,0,0,1,2;0,0,1,0,0: classi di A0 con nodi di X' 80, escluse per conteggio 80
+12 r5   1,1,1,1,1;0,1,2,3,4;0,0,0,1,2;0,0,1,0,3: classi di A0 con nodi di X' 100, escluse per conteggio 90; NON escluse: [(1, 0, 0, 2), (1, 0, 0, 3), (2, 0, 3, 0), (2, 0, 3, 3), (2, 0, 3, 4), (3, 0, 1, 2)]
+13 r5   1,1,1,1,1;0,1,2,3,4;0,0,0,1,4;0,0,1,0,4: classi di A0 con nodi di X' 100, escluse per conteggio 100
+14 kp4  1,0,0,0,0;0,1,1,1,1;0,0,1,2,3;0,0,0,1,4: classi di A0 con nodi di X' 400, escluse per conteggio 208; NON escluse: [(0, 0, 0, 2), (0, 0, 1, 2), (0, 0, 1, 3), (0, 0, 2, 1), (0, 0, 2, 3), (0, 0, 3, 1)]
+15 kp4  1,0,0,0,0;0,1,1,1,1;0,0,1,2,3;0,0,0,1,1: classi di A0 con nodi di X' 500, escluse per conteggio 500
+16 kp4  1,0,0,0,0;0,1,1,1,1;0,0,1,2,3;0,0,0,1,3: classi di A0 con nodi di X' 500, escluse per conteggio 500
+17 kp5  1,0,0,0,0,0;0,1,1,1,1,1;0,0,1,2,3,4;0,0,0,1,0,0: classi di A0 con nodi di X' 16, escluse per conteggio 16
+18 kp5  1,0,0,0,0,0;0,1,1,1,1,1;0,0,1,2,3,4;0,0,0,1,3,4: classi di A0 con nodi di X' 20, escluse per conteggio 14; NON escluse: [(0, 4, 0, 0), (0, 4, 0, 2), (1, 3, 0, 1), (2, 2, 0, 3), (3, 1, 0, 2), (3, 1, 0, 4)]
+19 kp5  1,0,0,0,0,0;0,1,1,1,1,1;0,0,1,2,3,4;0,0,0,0,1,3: classi di A0 con nodi di X' 20, escluse per conteggio 16; NON escluse: [(0, 4, 0, 0), (0, 4, 0, 1), (3, 1, 0, 1), (3, 1, 0, 2)]
+20 kp5  1,0,0,0,0,0;0,1,1,1,1,1;0,0,1,2,3,4;0,0,0,1,1,3: classi di A0 con nodi di X' 20, escluse per conteggio 16; NON escluse: [(0, 4, 0, 3), (1, 3, 0, 4), (2, 2, 0, 1), (3, 1, 0, 2)]
+21 kp5  1,0,0,0,0,0;0,1,1,1,1,1;0,0,1,2,3,4;0,0,0,1,3,1: classi di A0 con nodi di X' 20, escluse per conteggio 20
+22 kp5  1,0,0,0,0,0;0,1,1,1,1,1;0,0,1,2,3,4;0,0,0,0,1,3;0,0,0,1,0,0: classi di A0 con nodi di X' 64, escluse per conteggio 30; NON escluse: [(0, 4, 0, 0, 0), (0, 4, 0, 1, 2), (0, 4, 0, 1, 3), (0, 4, 0, 2, 1), (0, 4, 0, 3, 0), (0, 4, 0, 3, 2)]
+23 kp5  1,0,0,0,0,0;0,1,1,1,1,1;0,0,1,2,3,4;0,0,0,0,1,1;0,0,0,1,0,0: classi di A0 con nodi di X' 80, escluse per conteggio 80
+24 kp5  1,0,0,0,0,0;0,1,1,1,1,1;0,0,1,2,3,4;0,0,0,0,1,2;0,0,0,1,0,0: classi di A0 con nodi di X' 80, escluse per conteggio 80
+25 kp5  1,0,0,0,0,0;0,1,1,1,1,1;0,0,1,2,3,4;0,0,0,0,1,2;0,0,0,1,0,3: classi di A0 con nodi di X' 100, escluse per conteggio 90; NON escluse: [(0, 4, 0, 4, 0), (0, 4, 0, 4, 4), (1, 3, 0, 1, 2), (1, 3, 0, 1, 3), (1, 3, 0, 1, 4), (2, 2, 0, 3, 0)]
+26 kp5  1,0,0,0,0,0;0,1,1,1,1,1;0,0,1,2,3,4;0,0,0,0,1,4;0,0,0,1,0,4: classi di A0 con nodi di X' 100, escluse per conteggio 100
+27 r5   1,1,1,1,1;0,1,2,3,4;0,0,1,2,1: classi di A0 con nodi di X' 20, escluse per conteggio 16; NON escluse: [(1, 0, 2), (2, 0, 2), (3, 0, 0), (4, 0, 0)]
+28 r5   1,1,1,1,1;0,1,2,3,4;0,0,1,2,3: classi di A0 con nodi di X' 16, escluse per conteggio 12; NON escluse: [(1, 0, 4), (2, 0, 4), (3, 0, 4), (4, 0, 4)]
+29 r5   1,1,1,1,1;0,1,2,3,4;0,0,1,1,4: classi di A0 con nodi di X' 20, escluse per conteggio 18; NON escluse: [(1, 0, 3), (4, 0, 0)]
+30 r5   1,1,1,1,1;0,1,2,3,4;0,0,1,4,1: classi di A0 con nodi di X' 20, escluse per conteggio 20
+31 r5   1,1,1,1,1;0,1,2,3,4;0,0,1,4,4: classi di A0 con nodi di X' 20, escluse per conteggio 16; NON escluse: [(2, 0, 1), (2, 0, 3), (3, 0, 1), (3, 0, 4)]
+32 r5   1,1,1,1,1;0,1,2,3,4;0,0,1,4,0: classi di A0 con nodi di X' 20, escluse per conteggio 12; NON escluse: [(1, 0, 1), (1, 0, 2), (1, 0, 3), (1, 0, 4), (4, 0, 1), (4, 0, 2)]
+33 r5   1,1,1,1,1;0,1,2,3,4;0,0,0,1,4;0,0,1,0,0: classi di A0 con nodi di X' 64, escluse per conteggio 36; NON escluse: [(1, 0, 1, 2), (1, 0, 2, 0), (1, 0, 2, 1), (1, 0, 2, 3), (1, 0, 3, 0), (1, 0, 3, 3)]
+34 r5   1,1,1,1,1;0,1,2,3,4;0,0,0,1,0;0,0,1,0,0: classi di A0 con nodi di X' 64, escluse per conteggio 32; NON escluse: [(1, 0, 0, 1), (1, 0, 0, 2), (1, 0, 1, 0), (1, 0, 1, 2), (1, 0, 2, 0), (1, 0, 2, 1)]
+35 r5   1,1,1,1,1;0,1,2,3,4;0,0,0,1,1;0,0,1,0,1: classi di A0 con nodi di X' 80, escluse per conteggio 80
+36 r5   1,1,1,1,1;0,1,2,3,4;0,0,0,1,4;0,0,1,0,2: classi di A0 con nodi di X' 96, escluse per conteggio 88; NON escluse: [(1, 0, 2, 4), (1, 0, 4, 0), (2, 0, 3, 3), (2, 0, 4, 1), (3, 0, 1, 3), (3, 0, 2, 1)]
+37 r5   1,1,1,1,1;0,1,2,3,4;0,0,0,1,3;0,0,1,0,2: classi di A0 con nodi di X' 80, escluse per conteggio 80
+38 r5   1,1,1,1,1;0,1,2,3,4;0,0,0,1,3;0,0,1,0,3: classi di A0 con nodi di X' 92, escluse per conteggio 84; NON escluse: [(1, 0, 3, 0), (1, 0, 3, 1), (2, 0, 0, 1), (2, 0, 0, 4), (3, 0, 2, 1), (3, 0, 2, 3)]
+39 kp5  1,0,0,0,0,0;0,1,1,1,1,1;0,0,1,2,3,4;0,0,0,1,2,1: classi di A0 con nodi di X' 20, escluse per conteggio 16; NON escluse: [(0, 4, 0, 0), (1, 3, 0, 0), (2, 2, 0, 2), (3, 1, 0, 2)]
+40 kp5  1,0,0,0,0,0;0,1,1,1,1,1;0,0,1,2,3,4;0,0,0,1,2,3: classi di A0 con nodi di X' 16, escluse per conteggio 12; NON escluse: [(0, 4, 0, 4), (1, 3, 0, 4), (2, 2, 0, 4), (3, 1, 0, 4)]
+41 kp5  1,0,0,0,0,0;0,1,1,1,1,1;0,0,1,2,3,4;0,0,0,1,1,4: classi di A0 con nodi di X' 20, escluse per conteggio 18; NON escluse: [(0, 4, 0, 0), (3, 1, 0, 3)]
+42 kp5  1,0,0,0,0,0;0,1,1,1,1,1;0,0,1,2,3,4;0,0,0,1,4,1: classi di A0 con nodi di X' 20, escluse per conteggio 20
+43 kp5  1,0,0,0,0,0;0,1,1,1,1,1;0,0,1,2,3,4;0,0,0,1,4,4: classi di A0 con nodi di X' 20, escluse per conteggio 16; NON escluse: [(1, 3, 0, 1), (1, 3, 0, 4), (2, 2, 0, 1), (2, 2, 0, 3)]
+44 kp5  1,0,0,0,0,0;0,1,1,1,1,1;0,0,1,2,3,4;0,0,0,1,4,0: classi di A0 con nodi di X' 20, escluse per conteggio 12; NON escluse: [(0, 4, 0, 1), (0, 4, 0, 2), (0, 4, 0, 3), (0, 4, 0, 4), (3, 1, 0, 1), (3, 1, 0, 2)]
+45 kp5  1,0,0,0,0,0;0,1,1,1,1,1;0,0,1,2,3,4;0,0,0,0,1,4;0,0,0,1,0,0: classi di A0 con nodi di X' 64, escluse per conteggio 36; NON escluse: [(0, 4, 0, 1, 2), (0, 4, 0, 2, 0), (0, 4, 0, 2, 3), (0, 4, 0, 3, 0), (0, 4, 0, 3, 2), (0, 4, 0, 3, 3)]
+46 kp5  1,0,0,0,0,0;0,1,1,1,1,1;0,0,1,2,3,4;0,0,0,0,1,0;0,0,0,1,0,0: classi di A0 con nodi di X' 64, escluse per conteggio 32; NON escluse: [(0, 4, 0, 0, 1), (0, 4, 0, 1, 0), (0, 4, 0, 1, 2), (0, 4, 0, 1, 3), (0, 4, 0, 2, 1), (0, 4, 0, 2, 3)]
+47 kp5  1,0,0,0,0,0;0,1,1,1,1,1;0,0,1,2,3,4;0,0,0,0,1,1;0,0,0,1,0,1: classi di A0 con nodi di X' 80, escluse per conteggio 80
+48 kp5  1,0,0,0,0,0;0,1,1,1,1,1;0,0,1,2,3,4;0,0,0,0,1,4;0,0,0,1,0,2: classi di A0 con nodi di X' 96, escluse per conteggio 88; NON escluse: [(0, 4, 0, 1, 4), (0, 4, 0, 3, 0), (1, 3, 0, 1, 3), (1, 3, 0, 2, 1), (2, 2, 0, 3, 3), (2, 2, 0, 4, 1)]
+49 kp5  1,0,0,0,0,0;0,1,1,1,1,1;0,0,1,2,3,4;0,0,0,0,1,3;0,0,0,1,0,2: classi di A0 con nodi di X' 80, escluse per conteggio 80
+50 kp5  1,0,0,0,0,0;0,1,1,1,1,1;0,0,1,2,3,4;0,0,0,0,1,3;0,0,0,1,0,3: classi di A0 con nodi di X' 92, escluse per conteggio 84; NON escluse: [(0, 4, 0, 4, 1), (0, 4, 0, 4, 2), (1, 3, 0, 2, 1), (1, 3, 0, 2, 3), (2, 2, 0, 0, 1), (2, 2, 0, 0, 4)]
+
+totale: classi 3974, escluse per conteggio 3422, restano 552

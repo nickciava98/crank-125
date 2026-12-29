@@ -1,0 +1,21 @@
+nb=5 pesi=None indice 125: |Aut(L)| = 3200000 = {2: 10, 5: 5}, generatori 8
+classe (4, 0, 0): orbita del centro 50000, stabilizzatore di ordine 64 = {2: 6}
+classe (3, 0, 0): orbita del centro 50000, stabilizzatore di ordine 64 = {2: 6}
+classe (2, 0, 0): orbita del centro 50000, stabilizzatore di ordine 64 = {2: 6}
+classe (1, 0, 0): orbita del centro 50000, stabilizzatore di ordine 64 = {2: 6}
+classe (3, 0, 1): orbita del centro 50000, stabilizzatore di ordine 64 = {2: 6}
+classe (2, 0, 1): orbita del centro 50000, stabilizzatore di ordine 64 = {2: 6}
+classe (1, 0, 1): orbita del centro 50000, stabilizzatore di ordine 64 = {2: 6}
+classe (4, 0, 1): orbita del centro 50000, stabilizzatore di ordine 64 = {2: 6}
+classe (1, 0, 2): orbita del centro 50000, stabilizzatore di ordine 64 = {2: 6}
+classe (4, 0, 2): orbita del centro 50000, stabilizzatore di ordine 64 = {2: 6}
+classe (3, 0, 2): orbita del centro 50000, stabilizzatore di ordine 64 = {2: 6}
+classe (2, 0, 2): orbita del centro 50000, stabilizzatore di ordine 64 = {2: 6}
+classe (4, 0, 3): orbita del centro 50000, stabilizzatore di ordine 64 = {2: 6}
+classe (3, 0, 3): orbita del centro 50000, stabilizzatore di ordine 64 = {2: 6}
+classe (2, 0, 3): orbita del centro 50000, stabilizzatore di ordine 64 = {2: 6}
+classe (1, 0, 3): orbita del centro 50000, stabilizzatore di ordine 64 = {2: 6}
+classe (2, 0, 4): orbita del centro 50000, stabilizzatore di ordine 64 = {2: 6}
+classe (1, 0, 4): orbita del centro 50000, stabilizzatore di ordine 64 = {2: 6}
+classe (4, 0, 4): orbita del centro 50000, stabilizzatore di ordine 64 = {2: 6}
+classe (3, 0, 4): orbita del centro 50000, stabilizzatore di ordine 64 = {2: 6}
