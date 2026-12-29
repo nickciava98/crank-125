@@ -64,4 +64,5 @@ The article describes how the models were used and how the results were checked.
 
 ## Licence and citation
 
-Apache License 2.0, see `LICENSE`. Citation data are in `CITATION.cff`.
+Apache License 2.0, see `LICENSE`. Citation data are in `CITATION.cff`. An archived copy is on Zenodo,
+[doi:10.5281/zenodo.25764926](https://doi.org/10.5281/zenodo.25764926).
